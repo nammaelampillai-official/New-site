@@ -2,25 +2,171 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #1a1a1a;
+  --primary: #D4AF37; /* Luxury Gold */
+  --primary-dark: #b5952f;
+  --silk: #F8F4F0; /* Light ivory silk */
+  --silk-light: #FDFBF9;
+}
+
+.dark {
+  --background: #0a0a0a;
+  --foreground: #ffffff;
+  --silk: #1A050A; /* Deep dark maroon / silk */
+  --silk-light: #2A0812;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-primary: var(--primary);
+  --color-primary-dark: var(--primary-dark);
+  --color-silk: var(--silk);
+  --color-silk-light: var(--silk-light);
+  --font-sans: var(--font-inter);
+  --font-serif: var(--font-playfair);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom utilities */
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.dark .glass {
+  background: rgba(10, 10, 10, 0.7);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.text-gradient {
+  background: linear-gradient(to right, #1a1a1a, #666666);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.dark .text-gradient {
+  background: linear-gradient(to right, #ffffff, #a3a3a3);
+}
+
+.text-gold-gradient {
+  background: linear-gradient(to right, #F9D423, #FF4E50);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.exclusive-title-gradient {
+  background: linear-gradient(to right, #4A0E1B, #800A23);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.dark .exclusive-title-gradient {
+  background: linear-gradient(to right, #F9D423, #FF4E50);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.smoky-silk-light-bg {
+  background: radial-gradient(circle at 10% 20%, rgba(248, 244, 240, 0.98), transparent 70%),
+              radial-gradient(circle at 90% 80%, rgba(253, 251, 249, 0.98), transparent 70%),
+              radial-gradient(circle at 50% 50%, rgba(212, 175, 55, 0.08), transparent 60%),
+              radial-gradient(circle at 80% 10%, rgba(245, 235, 224, 0.9), transparent 60%),
+              #ffffff;
+  background-size: 240% 240%;
+  animation: smoky-flow 18s ease-in-out infinite alternate;
+}
+
+.dark .smoky-silk-light-bg {
+  background: #0a0a0a;
+  animation: none;
+}
+
+@keyframes smoky-flow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.silk-gradient {
+  background: linear-gradient(135deg, var(--silk) 0%, #0a0a0a 100%);
+}
+
+@keyframes fade-in-up {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 1s ease-out forwards;
+  opacity: 0;
+}
+
+@keyframes slow-zoom {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.1); }
+}
+
+.animate-slow-zoom {
+  animation: slow-zoom 20s ease-in-out infinite alternate;
+}
+
+/* Custom Interaction */
+.luxury-click {
+  transition: transform 0.2s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+              box-shadow 0.2s ease,
+              background-color 0.3s ease;
+}
+
+.luxury-click:active {
+  transform: scale(0.95);
+}
+
+.hover-glow {
+  transition: box-shadow 0.4s ease;
+}
+
+.hover-glow:hover {
+  box-shadow: 0 0 30px rgba(212, 175, 55, 0.4);
+}
+
+.image-hover-zoom {
+  overflow: hidden;
+}
+
+.image-hover-zoom img {
+  transition: transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.image-hover-zoom:hover img {
+  transform: scale(1.08);
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
 }

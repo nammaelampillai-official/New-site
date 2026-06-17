@@ -1,0 +1,296 @@
+{
+  "settings": {
+    "whatsAppNumber": "919025816997",
+    "logoText": "Namma Elampillai",
+    "heroTitle": "Elegance That",
+    "heroTitleHighlight": "Transcends Time.",
+    "heroSubtitle": "Heritage Woven in Silk",
+    "heroDescription": "Discover the masterful artistry of Namma Elampillai. Each thread tells a story of tradition, luxury, and unparalleled craftsmanship.",
+    "heroImage": "/hero-saree.png",
+    "marqueeTexts": [
+      { "label": "Seer Sarees", "href": "#" },
+      { "label": "Relatives Collection", "href": "#" },
+      { "label": "Free Shipping Orders Over ₹1000", "href": "#" },
+      { "label": "Today's Offers", "href": "#" }
+    ],
+    "copyrightText": "© 2026 Namma Elampillai. All rights reserved.",
+    "instagram": "https://instagram.com/placeholder",
+    "facebook": "https://facebook.com/placeholder",
+    "pinterest": "https://pinterest.com/placeholder",
+    "youtube": "https://youtube.com/@placeholder",
+    "twitter": "https://x.com/placeholder",
+    "youtubeVideoIds": ["dQw4w9WgXcQ"],
+    "enquiryEmail": "info.nammaelampillai@gmail.com",
+    "sectionVisibility": {
+      "showResellers": true,
+      "showReviews": true,
+      "showBlog": true,
+      "showNewsletter": true,
+      "showFAQ": true,
+      "showSocialHub": true,
+      "showGallery": true
+    }
+  },
+  "products": [
+    {
+      "id": 1,
+      "name": "Varanasi Rust Orange Checked Saree VN90",
+      "price": 15200,
+      "image": "/hero-saree.png",
+      "category": "Pure Silk",
+      "badge": "LIVE",
+      "description": "Exquisite Varanasi checked design in premium rust orange. Woven meticulously by hand using fine quality silk threads.",
+      "isLive": true,
+      "isTrending": false,
+      "isExclusive": false
+    },
+    {
+      "id": 2,
+      "name": "Kamali Soft Silk KMA14",
+      "price": 8500,
+      "image": "/hero-saree.png",
+      "category": "Soft Silk",
+      "badge": "",
+      "description": "Elegant Kamali soft silk with modern borderless aesthetics. A comfortable and extremely graceful drape for modern occasions.",
+      "isLive": true,
+      "isTrending": false,
+      "isExclusive": false
+    },
+    {
+      "id": 3,
+      "name": "Meenakshi Soft Silk MKS04",
+      "price": 12000,
+      "image": "/hero-saree.png",
+      "category": "Soft Silk",
+      "badge": "",
+      "description": "Rich Meenakshi soft silk embellished with delicate motifs. Perfect weight and drape for weddings and festivals.",
+      "isLive": true,
+      "isTrending": false,
+      "isExclusive": false
+    },
+    {
+      "id": 4,
+      "name": "Vairaoosi Sarees VAS05",
+      "price": 18900,
+      "image": "/hero-saree.png",
+      "category": "Pure Silk",
+      "badge": "Today Dispatch",
+      "description": "Traditional Vairaoosi checks running along the body. An iconic masterpiece symbolizing prosperity and tradition.",
+      "isLive": true,
+      "isTrending": false,
+      "isExclusive": false
+    },
+    {
+      "id": 5,
+      "name": "Royal Maroon Kanchipuram VN91",
+      "price": 24500,
+      "image": "/hero-saree.png",
+      "category": "Pure Silk",
+      "badge": "Trending",
+      "description": "A stunning bridal masterpiece in royal maroon with authentic gold zari border. The pride of Tamil Nadu looms.",
+      "isLive": false,
+      "isTrending": true,
+      "isExclusive": false
+    },
+    {
+      "id": 6,
+      "name": "Golden Mustard Kanchipuram VN92",
+      "price": 22500,
+      "image": "/hero-saree.png",
+      "category": "Pure Silk",
+      "badge": "Trending",
+      "description": "Exquisite mustard gold saree with floral pattern zari weave. Reflects natural luster and unparalleled grandeur.",
+      "isLive": false,
+      "isTrending": true,
+      "isExclusive": false
+    },
+    {
+      "id": 7,
+      "name": "Emerald Green Kanchipuram VN93",
+      "price": 28000,
+      "image": "/hero-saree.png",
+      "category": "Pure Silk",
+      "badge": "Trending",
+      "description": "Luxurious emerald green saree with traditional temple borders and heavy pallu weave in pure gold thread.",
+      "isLive": false,
+      "isTrending": true,
+      "isExclusive": false
+    },
+    {
+      "id": 8,
+      "name": "The Royal Gold Issue",
+      "price": 35000,
+      "image": "/hero-saree.png",
+      "category": "Pure Silk",
+      "badge": "1 of 50",
+      "description": "Limited signature series of only 50 sarees. Heavy zari weaving, taking over 3 months of manual loom mastery.",
+      "isLive": false,
+      "isTrending": false,
+      "isExclusive": true
+    },
+    {
+      "id": 9,
+      "name": "The Queen's Silk Issue",
+      "price": 38500,
+      "image": "/hero-saree.png",
+      "category": "Pure Silk",
+      "badge": "1 of 50",
+      "description": "An exclusive design featuring intricate historical motifs and premium silk material selected for ultimate royalty.",
+      "isLive": false,
+      "isTrending": false,
+      "isExclusive": true
+    }
+  ],
+  "categories": [
+    { "id": 1, "name": "Pure Silk", "color": "bg-[#4A0E1B]", "textColor": "text-[#D4AF37]" },
+    { "id": 2, "name": "Soft Silk", "color": "bg-[#2A2A2A]", "textColor": "text-gray-300" },
+    { "id": 3, "name": "Cotton Silk", "color": "bg-[#1A1A1A]", "textColor": "text-gray-400" },
+    { "id": 4, "name": "Art Silk", "color": "bg-[#0B1D2A]", "textColor": "text-[#D4AF37]" }
+  ],
+  "banners": [
+    {
+      "id": "bridal",
+      "title": "MASSIVE BRIDAL SALE",
+      "subtitle": "LIMITED TIME OFFERS",
+      "desc": "Heirloom Kanchipuram pieces woven with pure gold zari. Secure your legacy today.",
+      "image": "/hero-saree.png",
+      "theme": "from-[#4A0E1B] via-[#730F23] to-[#8C132E]",
+      "buttonColor": "bg-[#D4AF37] hover:bg-[#C59B27] !text-slate-950 font-bold",
+      "path": "/offers/bridal",
+      "isActive": true
+    },
+    {
+      "id": "relative",
+      "title": "FAMILY CELEBRATION",
+      "subtitle": "UP TO 30% OFF",
+      "desc": "Coordinated elegance for the entire family. Celebrate together in harmony.",
+      "image": "/hero-saree.png",
+      "theme": "from-[#0B1D2A] via-[#103049] to-[#154668]",
+      "buttonColor": "bg-[#D4AF37] hover:bg-[#C59B27] !text-slate-950 font-bold",
+      "path": "/offers/family",
+      "isActive": true
+    },
+    {
+      "id": "seer",
+      "title": "SEER VARISAI SAREES",
+      "subtitle": "EXCLUSIVE BUNDLES",
+      "desc": "Traditional gifting sarees that honor our deep-rooted customs.",
+      "image": "/hero-saree.png",
+      "theme": "from-[#052618] via-[#0B442B] to-[#135A3B]",
+      "buttonColor": "bg-[#D4AF37] hover:bg-[#C59B27] !text-slate-950 font-bold",
+      "path": "/offers/seer",
+      "isActive": true
+    }
+  ],
+  "faqs": [
+    {
+      "id": 1,
+      "q": "How do I know the silk is pure?",
+      "a": "Every pure silk saree from Namma Elampillai comes with a Silk Mark Certification, ensuring 100% authenticity of the silk and zari used."
+    },
+    {
+      "id": 2,
+      "q": "Do you offer international shipping?",
+      "a": "Yes, we ship globally via premium courier partners. Shipping costs and timelines vary by destination and will be calculated at checkout or via WhatsApp consultation."
+    },
+    {
+      "id": 3,
+      "q": "Can I customize a saree?",
+      "a": "We offer bespoke weaving services for bridal and bulk orders. Please contact our support team via WhatsApp to discuss your vision with our master weavers."
+    },
+    {
+      "id": 4,
+      "q": "What is your return policy?",
+      "a": "Due to the exclusive and delicate nature of our handwoven silk, we only accept returns if the product is defective upon arrival. Please record an unboxing video for claims."
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "name": "Priya Ramesh",
+      "location": "Chennai",
+      "text": "The bridal Kanchipuram I bought from Namma Elampillai was absolutely breathtaking. The quality of the silk and the intricacies of the zari work made my wedding day even more special. Truly heirloom quality.",
+      "rating": 5
+    },
+    {
+      "id": 2,
+      "name": "Ananya S.",
+      "location": "Bangalore",
+      "text": "I was looking for a very specific shade of maroon for my sister's wedding. The team was incredibly helpful on WhatsApp, showing me various options. The saree arrived in pristine packaging and felt luxurious.",
+      "rating": 5
+    },
+    {
+      "id": 3,
+      "name": "Meenakshi K.",
+      "location": "Coimbatore",
+      "text": "You can feel the authenticity and the history in these weaves. I have purchased from many reputed stores, but the pure silk from Namma Elampillai stands apart in its weight and drape.",
+      "rating": 5
+    }
+  ],
+  "heritageStats": [
+    { "id": 1, "value": "500+", "label": "Master Weavers" },
+    { "id": 2, "value": "10k+", "label": "Happy Brides" },
+    { "id": 3, "value": "1964", "label": "Established" }
+  ],
+  "heritageContent": {
+    "title": "Six Decades of",
+    "titleHighlight": "Masterful Weaving.",
+    "intro": "Nestled in the heart of Tamil Nadu, Elampillai has been the cradle of silk weaving for generations. Namma Elampillai was born from a desire to preserve this sacred art form while bringing it to the modern connoisseur.",
+    "paragraphs": [
+      "Our journey began in 1964 with a single handloom. Today, we support a community of over 500 master weavers, ensuring that the ancient techniques of Zari intertwining and pure silk processing are passed down.",
+      "When you drape a Namma Elampillai saree, you are not just wearing a garment; you are wrapped in the history, passion, and soul of a village dedicated to the loom."
+    ]
+  },
+  "galleryItems": [
+    {
+      "id": 1,
+      "title": "Pure Gold Zari Closeup",
+      "category": "Material Craft",
+      "image": "/hero-saree.png",
+      "desc": "Delicately spun real gold threads woven tightly into hand-woven silk, depicting intricate floral vines.",
+      "gridSpan": "md:col-span-2 md:row-span-2 h-[500px]"
+    },
+    {
+      "id": 2,
+      "title": "Handloom Warp Preparation",
+      "category": "Heritage Process",
+      "image": "/hero-saree.png",
+      "desc": "Arranging over 10,000 distinct fine silk threads on the wooden loom to form the canvas for bridal sarees.",
+      "gridSpan": "h-[240px]"
+    },
+    {
+      "id": 3,
+      "title": "Bridal Pleat Drape",
+      "category": "Drape Artistry",
+      "image": "/hero-saree.png",
+      "desc": "Clean, geometric pleats showcasing the heavy self-designed pallu fall, perfect for grand traditional ceremonies.",
+      "gridSpan": "h-[240px]"
+    },
+    {
+      "id": 4,
+      "title": "Elampillai Jacquard Motifs",
+      "category": "Signature Design",
+      "image": "/hero-saree.png",
+      "desc": "Modern meets traditional with our custom geometric templates giving life to majestic twin peacock borders.",
+      "gridSpan": "md:col-span-2 h-[240px]"
+    }
+  ],
+  "orders": [],
+  "blogs": [],
+  "pages": [],
+  "subscribers": [],
+  "resellersContent": {
+    "title": "Become a",
+    "titleHighlight": "Reseller Partner",
+    "subtitle": "Bulk & Wholesale",
+    "description": "Join our exclusive reseller network and bring the heritage of Elampillai silk to your city. We offer competitive wholesale pricing, authentic quality, and dedicated support.",
+    "features": [
+      { "icon": "📦", "title": "Bulk Pricing", "desc": "Special wholesale rates for orders above 10 sarees" },
+      { "icon": "🚚", "title": "Direct Dispatch", "desc": "Factory-to-door shipping across India" },
+      { "icon": "🤝", "title": "Dedicated Support", "desc": "Personal account manager on WhatsApp" },
+      { "icon": "🏆", "title": "Authenticity", "desc": "Silk Mark certified, 100% genuine products" }
+    ],
+    "ctaText": "Enquire on WhatsApp",
+    "ctaNote": "Minimum order: 10 sarees. Custom branding available."
+  }
+}
