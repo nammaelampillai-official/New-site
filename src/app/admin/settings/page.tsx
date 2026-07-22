@@ -1,7 +1,10 @@
 import { readDb } from "@/lib/db";
 import { updateSettings, updateResellersContent } from "@/app/actions/db";
 import CategoryManager from "./CategoryManager";
-import { Mail, Settings as SettingsIcon, HelpCircle, Eye, EyeOff, LayoutGrid } from "lucide-react";
+import MarqueeManager from "./MarqueeManager";
+import EmailSettingsManager from "./EmailSettingsManager";
+import ThemeSettingsManager from "./ThemeSettingsManager";
+import { Settings as SettingsIcon, HelpCircle, LayoutGrid, Palette, Mail, Megaphone } from "lucide-react";
 
 export const dynamic = "force-dynamic";
 
@@ -10,7 +13,7 @@ export default async function AdminSettingsPage() {
   const settings = db.settings;
   const resellers = db.resellersContent;
 
-  // Server Action handler to process settings form submissions
+  // Server Action handler to process basic brand & visibility form submissions
   async function handleSettingsSubmit(formData: FormData) {
     "use server";
 
@@ -39,19 +42,6 @@ export default async function AdminSettingsPage() {
     const showSocialHub = formData.get("showSocialHub") === "on";
     const showGallery = formData.get("showGallery") === "on";
 
-    // Read marquee inputs
-    const marquee1Label = formData.get("marquee1Label") as string;
-    const marquee2Label = formData.get("marquee2Label") as string;
-    const marquee3Label = formData.get("marquee3Label") as string;
-    const marquee4Label = formData.get("marquee4Label") as string;
-
-    const marqueeTexts = [
-      { label: marquee1Label || "Seer Sarees", href: "#" },
-      { label: marquee2Label || "Relatives Collection", href: "#" },
-      { label: marquee3Label || "Free Shipping Orders Over ₹1000", href: "#" },
-      { label: marquee4Label || "Today's Offers", href: "#" },
-    ].filter((m) => m.label.trim() !== "");
-
     await updateSettings({
       logoText,
       whatsAppNumber,
@@ -67,7 +57,6 @@ export default async function AdminSettingsPage() {
       heroSubtitle,
       heroDescription,
       heroImage: heroImage || "/hero-saree.png",
-      marqueeTexts,
       sectionVisibility: {
         showResellers,
         showReviews,
@@ -137,13 +126,22 @@ export default async function AdminSettingsPage() {
   return (
     <div className="space-y-8 font-sans pb-16">
       <div>
-        <h1 className="font-serif text-3xl text-slate-800 font-bold">Global Settings</h1>
+        <h1 className="font-serif text-3xl text-slate-800 font-bold">Global Settings & Customization</h1>
         <p className="text-slate-500 text-sm mt-1">
-          Configure announce marquees, contact support channels, website section visibility flags, social accounts, and SMTP email profiles.
+          Configure announce marquees, contact support channels, website section visibility flags, social accounts, website theme colors, and SMTP email profiles.
         </p>
       </div>
 
-      {/* SMTP Configuration Help Panel */}
+      {/* 1. Full Website Theme & Color Customizer */}
+      <ThemeSettingsManager initialTheme={settings.themeCustomization} />
+
+      {/* 2. Scrolling Marquee Manager */}
+      <MarqueeManager initialMarquees={settings.marqueeTexts} />
+
+      {/* 3. Email Template & Subject Customizer */}
+      <EmailSettingsManager initialConfig={settings.emailCustomization} />
+
+      {/* 4. SMTP Configuration Help Panel */}
       <div className="bg-gradient-to-r from-amber-500/10 to-amber-600/5 border border-amber-500/20 rounded-xl p-6 flex flex-col md:flex-row items-start gap-4">
         <div className="w-10 h-10 rounded-full bg-amber-500/15 flex items-center justify-center shrink-0 text-amber-700">
           <HelpCircle className="w-5 h-5" />
@@ -157,7 +155,7 @@ export default async function AdminSettingsPage() {
             <li>Ensure your target Gmail account has <strong className="text-amber-800">2-Step Verification</strong> enabled.</li>
             <li>Go to: <strong className="text-slate-800">Google Account → Security → 2-Step Verification → App Passwords</strong>.</li>
             <li>Generate a new App Password named <strong className="text-slate-800">"Mail"</strong>.</li>
-            <li>Create or edit the file <strong className="font-mono text-slate-900 bg-slate-100 px-1 py-0.5 rounded">.env.local</strong> in the root folder, and set:
+            <li>Create or edit the file <strong className="font-mono text-slate-900 bg-slate-100 px-1 py-0.5 rounded">.env.local</strong> in the project root directory, and set:
               <br />
               <code className="font-mono bg-slate-100 text-amber-850 px-1 py-0.5 rounded block my-1">
                 EMAIL_USER=info.nammaelampillai@gmail.com
@@ -385,56 +383,6 @@ export default async function AdminSettingsPage() {
                 required
               />
               <span className="text-slate-400 text-[10px] mt-1 block">Default local asset path is `/hero-saree.png`</span>
-            </div>
-          </div>
-        </div>
-
-        {/* Announcement Marquee Editor */}
-        <div className="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
-          <div className="p-6 border-b border-slate-100">
-            <h3 className="font-serif text-lg text-slate-800 font-bold">Announcements Scrolling Marquee</h3>
-            <p className="text-slate-400 text-xs mt-1">Configure scrolling banners flashing across the top of the store marquee bar.</p>
-          </div>
-          <div className="p-6 grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div>
-              <label className="block text-slate-700 text-sm font-bold mb-2">Marquee Link 1</label>
-              <input 
-                type="text" 
-                name="marquee1Label"
-                defaultValue={settings.marqueeTexts[0]?.label}
-                className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
-                required
-              />
-            </div>
-            <div>
-              <label className="block text-slate-700 text-sm font-bold mb-2">Marquee Link 2</label>
-              <input 
-                type="text" 
-                name="marquee2Label"
-                defaultValue={settings.marqueeTexts[1]?.label}
-                className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
-                required
-              />
-            </div>
-            <div>
-              <label className="block text-slate-700 text-sm font-bold mb-2">Marquee Link 3</label>
-              <input 
-                type="text" 
-                name="marquee3Label"
-                defaultValue={settings.marqueeTexts[2]?.label}
-                className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
-                required
-              />
-            </div>
-            <div>
-              <label className="block text-slate-700 text-sm font-bold mb-2">Marquee Link 4</label>
-              <input 
-                type="text" 
-                name="marquee4Label"
-                defaultValue={settings.marqueeTexts[3]?.label}
-                className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
-                required
-              />
             </div>
           </div>
         </div>

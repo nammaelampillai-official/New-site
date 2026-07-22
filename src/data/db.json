@@ -1,6 +1,6 @@
 {
   "settings": {
-    "whatsAppNumber": "919025816997",
+    "whatsAppNumber": "919489722183",
     "logoText": "Namma Elampillai",
     "heroTitle": "Elegance That",
     "heroTitleHighlight": "Transcends Time.",
@@ -8,10 +8,22 @@
     "heroDescription": "Discover the masterful artistry of Namma Elampillai. Each thread tells a story of tradition, luxury, and unparalleled craftsmanship.",
     "heroImage": "/hero-saree.png",
     "marqueeTexts": [
-      { "label": "Seer Sarees", "href": "#" },
-      { "label": "Relatives Collection", "href": "#" },
-      { "label": "Free Shipping Orders Over ₹1000", "href": "#" },
-      { "label": "Today's Offers", "href": "#" }
+      {
+        "label": "Seer Sarees",
+        "href": "#"
+      },
+      {
+        "label": "Relatives Collection",
+        "href": "#"
+      },
+      {
+        "label": "Free Shipping Orders Over ₹1000",
+        "href": "#"
+      },
+      {
+        "label": "Today's Offers",
+        "href": "#"
+      }
     ],
     "copyrightText": "© 2026 Namma Elampillai. All rights reserved.",
     "instagram": "https://instagram.com/placeholder",
@@ -19,7 +31,9 @@
     "pinterest": "https://pinterest.com/placeholder",
     "youtube": "https://youtube.com/@placeholder",
     "twitter": "https://x.com/placeholder",
-    "youtubeVideoIds": ["dQw4w9WgXcQ"],
+    "youtubeVideoIds": [
+      "dQw4w9WgXcQ"
+    ],
     "enquiryEmail": "info.nammaelampillai@gmail.com",
     "sectionVisibility": {
       "showResellers": true,
@@ -142,10 +156,30 @@
     }
   ],
   "categories": [
-    { "id": 1, "name": "Pure Silk", "color": "bg-[#4A0E1B]", "textColor": "text-[#D4AF37]" },
-    { "id": 2, "name": "Soft Silk", "color": "bg-[#2A2A2A]", "textColor": "text-gray-300" },
-    { "id": 3, "name": "Cotton Silk", "color": "bg-[#1A1A1A]", "textColor": "text-gray-400" },
-    { "id": 4, "name": "Art Silk", "color": "bg-[#0B1D2A]", "textColor": "text-[#D4AF37]" }
+    {
+      "id": 1,
+      "name": "Pure Silk",
+      "color": "bg-[#4A0E1B]",
+      "textColor": "text-[#D4AF37]"
+    },
+    {
+      "id": 2,
+      "name": "Soft Silk",
+      "color": "bg-[#2A2A2A]",
+      "textColor": "text-gray-300"
+    },
+    {
+      "id": 3,
+      "name": "Cotton Silk",
+      "color": "bg-[#1A1A1A]",
+      "textColor": "text-gray-400"
+    },
+    {
+      "id": 4,
+      "name": "Art Silk",
+      "color": "bg-[#0B1D2A]",
+      "textColor": "text-[#D4AF37]"
+    }
   ],
   "banners": [
     {
@@ -228,9 +262,21 @@
     }
   ],
   "heritageStats": [
-    { "id": 1, "value": "500+", "label": "Master Weavers" },
-    { "id": 2, "value": "10k+", "label": "Happy Brides" },
-    { "id": 3, "value": "1964", "label": "Established" }
+    {
+      "id": 1,
+      "value": "500+",
+      "label": "Master Weavers"
+    },
+    {
+      "id": 2,
+      "value": "10k+",
+      "label": "Happy Brides"
+    },
+    {
+      "id": 3,
+      "value": "1964",
+      "label": "Established"
+    }
   ],
   "heritageContent": {
     "title": "Six Decades of",
@@ -275,7 +321,31 @@
       "gridSpan": "md:col-span-2 h-[240px]"
     }
   ],
-  "orders": [],
+  "orders": [
+    {
+      "customerName": "ragavan",
+      "customerEmail": "ragavan.r@gktech.ai",
+      "customerPhone": "9360797119",
+      "address": "9/383, yelumathanoor, elampillai, salem",
+      "city": "salem",
+      "zip": "637502",
+      "items": [
+        {
+          "name": "Varanasi Rust Orange Checked Saree VN90",
+          "quantity": 1,
+          "price": 15200,
+          "image": "/hero-saree.png"
+        }
+      ],
+      "total": 15200,
+      "status": "confirmed",
+      "shippingMethod": "standard",
+      "paymentMethod": "cod",
+      "id": "NE-1784697456338-992",
+      "createdAt": "2026-07-22T05:17:36.338Z",
+      "updatedAt": "2026-07-22T05:17:36.338Z"
+    }
+  ],
   "blogs": [],
   "pages": [],
   "subscribers": [],
@@ -285,10 +355,26 @@
     "subtitle": "Bulk & Wholesale",
     "description": "Join our exclusive reseller network and bring the heritage of Elampillai silk to your city. We offer competitive wholesale pricing, authentic quality, and dedicated support.",
     "features": [
-      { "icon": "📦", "title": "Bulk Pricing", "desc": "Special wholesale rates for orders above 10 sarees" },
-      { "icon": "🚚", "title": "Direct Dispatch", "desc": "Factory-to-door shipping across India" },
-      { "icon": "🤝", "title": "Dedicated Support", "desc": "Personal account manager on WhatsApp" },
-      { "icon": "🏆", "title": "Authenticity", "desc": "Silk Mark certified, 100% genuine products" }
+      {
+        "icon": "📦",
+        "title": "Bulk Pricing",
+        "desc": "Special wholesale rates for orders above 10 sarees"
+      },
+      {
+        "icon": "🚚",
+        "title": "Direct Dispatch",
+        "desc": "Factory-to-door shipping across India"
+      },
+      {
+        "icon": "🤝",
+        "title": "Dedicated Support",
+        "desc": "Personal account manager on WhatsApp"
+      },
+      {
+        "icon": "🏆",
+        "title": "Authenticity",
+        "desc": "Silk Mark certified, 100% genuine products"
+      }
     ],
     "ctaText": "Enquire on WhatsApp",
     "ctaNote": "Minimum order: 10 sarees. Custom branding available."

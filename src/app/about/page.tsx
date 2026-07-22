@@ -26,25 +26,26 @@ export default async function AboutPage() {
       <Navbar />
 
       {/* Hero Header Section */}
-      <section className="relative pt-52 md:pt-60 pb-28 px-6 overflow-hidden bg-gradient-to-b from-[#1a050a] to-background text-white">
-        <div className="absolute inset-0 opacity-20 pointer-events-none z-0">
+      <section className="relative pt-52 md:pt-60 pb-28 px-6 overflow-hidden bg-slate-950 text-white">
+        <div className="absolute inset-0 opacity-50 pointer-events-none z-0">
           <Image 
             src="/hero-saree.png" 
             alt="Intricate Silk Weave Details"
             fill
             className="object-cover animate-slow-zoom"
+            priority
           />
         </div>
-        <div className="absolute inset-0 bg-gradient-to-t from-background via-black/80 to-transparent z-0"></div>
+        <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/70 to-transparent z-0"></div>
 
         <div className="max-w-4xl mx-auto text-center relative z-10 space-y-6">
           <span className="text-primary font-sans text-xs tracking-[0.4em] uppercase font-bold">Our Sacred Legacy</span>
-          <h1 className="font-serif text-5xl md:text-7xl font-bold leading-tight tracking-wide">
+          <h1 className="font-serif text-5xl md:text-7xl font-bold leading-tight tracking-wide text-white">
             Six Decades of <br />
             <span className="text-primary italic font-light font-serif capitalize">Masterful Weaving</span>
           </h1>
           <div className="w-24 h-0.5 bg-primary mx-auto my-6"></div>
-          <p className="font-sans text-neutral-300 max-w-xl mx-auto text-sm md:text-base leading-relaxed">
+          <p className="font-sans text-neutral-200 max-w-xl mx-auto text-sm md:text-base leading-relaxed">
             Preserving the divine craftsmanship of Elampillai since 1964. Each saree is a living testament to patience, heritage, and pure luxury.
           </p>
         </div>
@@ -82,16 +83,16 @@ export default async function AboutPage() {
           </div>
 
           {/* Luxury Visual Composition */}
-          <div className="relative h-[550px] w-full border border-black/5 dark:border-primary/20 rounded-xl overflow-hidden shadow-2xl group bg-silk/10 bg-neutral-100 dark:bg-neutral-900">
+          <div className="relative h-[550px] w-full border border-black/10 dark:border-primary/20 rounded-xl overflow-hidden shadow-2xl group bg-slate-900">
             <Image 
               src="/heritage-weaving.png" 
               alt="Artisan weaving silk saree on loom"
               fill
-              className="object-cover object-center group-hover:scale-105 transition-transform duration-700 opacity-95 group-hover:opacity-100"
+              className="object-cover object-center group-hover:scale-105 transition-transform duration-700 opacity-100"
             />
             {/* Visual Gold frame */}
-            <div className="absolute inset-6 border border-primary/20 pointer-events-none z-20 transition-all duration-300 group-hover:inset-4"></div>
-            <div className="absolute bottom-10 left-10 right-10 bg-black/80 backdrop-blur-md p-6 border border-white/10 z-30 text-left">
+            <div className="absolute inset-6 border border-primary/40 pointer-events-none z-20 transition-all duration-300 group-hover:inset-4"></div>
+            <div className="absolute bottom-10 left-10 right-10 bg-black/85 backdrop-blur-md p-6 border border-white/10 z-30 text-left">
               <span className="text-[10px] text-primary tracking-widest font-bold uppercase">Featured loom masterpiece</span>
               <p className="text-white font-serif text-lg font-bold mt-1">Authentic Pure Silk Zari Weaving Process</p>
             </div>

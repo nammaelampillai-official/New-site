@@ -4,6 +4,7 @@ import "./globals.css";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import { CurrencyProvider } from "@/components/CurrencyProvider";
 import { CartProvider } from "@/components/CartContext";
+import { ThemeInjector } from "@/components/ThemeInjector";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -32,6 +33,7 @@ export default function RootLayout({
       suppressHydrationWarning
     >
       <body className="min-h-full flex flex-col bg-white dark:bg-background transition-colors duration-300">
+        <ThemeInjector />
         <ThemeProvider
           attribute="class"
           defaultTheme="dark"

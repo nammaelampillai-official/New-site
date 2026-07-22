@@ -30,6 +30,23 @@ export interface Database {
       showSocialHub: boolean;
       showGallery: boolean;
     };
+    emailCustomization?: {
+      headerTitle?: string;
+      headerSubtitle?: string;
+      primaryColor?: string;
+      headerBgStart?: string;
+      headerBgEnd?: string;
+      orderEmailSubject?: string;
+      statusEmailSubject?: string;
+      enquiryEmailSubject?: string;
+    };
+    themeCustomization?: {
+      primaryColor?: string;
+      primaryDarkColor?: string;
+      lightBgColor?: string;
+      darkBgColor?: string;
+      customPageColors?: Record<string, { primary?: string; bg?: string }>;
+    };
   };
   products: Array<{
     id: number;

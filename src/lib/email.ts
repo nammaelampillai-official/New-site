@@ -1,4 +1,5 @@
 import nodemailer from "nodemailer";
+import { readDb } from "@/lib/db";
 
 const transporter = nodemailer.createTransport({
   service: "gmail",
@@ -43,11 +44,27 @@ const STATUS_LABELS: Record<string, { label: string; icon: string; color: string
 
 const TIMELINE_STEPS = ["confirmed", "dispatched", "shipped", "out_for_delivery", "delivered"];
 
-function brandHeader() {
+async function getEmailConfig() {
+  try {
+    const db = await readDb();
+    return db.settings?.emailCustomization || {};
+  } catch {
+    return {};
+  }
+}
+
+async function brandHeader() {
+  const cfg = await getEmailConfig();
+  const title = cfg.headerTitle || "Namma Elampillai";
+  const subtitle = cfg.headerSubtitle || "Heritage Woven in Silk";
+  const primary = cfg.primaryColor || "#D4AF37";
+  const bgStart = cfg.headerBgStart || "#4A0E1B";
+  const bgEnd = cfg.headerBgEnd || "#8C132E";
+
   return `
-    <div style="background:linear-gradient(135deg,#4A0E1B,#8C132E);padding:32px 24px;text-align:center;border-radius:12px 12px 0 0;">
-      <h1 style="color:#D4AF37;font-family:Georgia,serif;font-size:28px;margin:0;letter-spacing:2px;">Namma Elampillai</h1>
-      <p style="color:rgba(212,175,55,0.7);margin:6px 0 0;font-size:12px;letter-spacing:3px;font-family:Arial,sans-serif;text-transform:uppercase;">Heritage Woven in Silk</p>
+    <div style="background:linear-gradient(135deg,${bgStart},${bgEnd});padding:32px 24px;text-align:center;border-radius:12px 12px 0 0;">
+      <h1 style="color:${primary};font-family:Georgia,serif;font-size:28px;margin:0;letter-spacing:2px;">${title}</h1>
+      <p style="color:${primary};opacity:0.8;margin:6px 0 0;font-size:12px;letter-spacing:3px;font-family:Arial,sans-serif;text-transform:uppercase;">${subtitle}</p>
     </div>`;
 }
 
@@ -99,9 +116,14 @@ function itemsTable(items: OrderItem[], total: number) {
 export async function sendOrderConfirmation(order: Order) {
   if (!process.env.EMAIL_USER || !order.customerEmail) return;
 
+  const cfg = await getEmailConfig();
+  const header = await brandHeader();
+  const subjectTemplate = cfg.orderEmailSubject || "Order Confirmed: {orderId} — Namma Elampillai";
+  const subject = subjectTemplate.replace("{orderId}", order.id).replace("{customerName}", order.customerName);
+
   const html = `
     <div style="max-width:600px;margin:0 auto;font-family:Arial,sans-serif;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 4px 24px rgba(0,0,0,0.08);">
-      ${brandHeader()}
+      ${header}
       <div style="padding:28px 24px 8px;">
         <h2 style="font-family:Georgia,serif;color:#4A0E1B;font-size:22px;margin:0 0 6px;">Order Confirmed! 🎉</h2>
         <p style="color:#6b7280;font-size:14px;margin:0 0 20px;">Thank you, <strong>${order.customerName}</strong>! Your order has been placed successfully.</p>
@@ -135,7 +157,7 @@ export async function sendOrderConfirmation(order: Order) {
   await transporter.sendMail({
     from: process.env.EMAIL_FROM || `"Namma Elampillai" <${process.env.EMAIL_USER}>`,
     to: order.customerEmail,
-    subject: `Order Confirmed: ${order.id} — Namma Elampillai`,
+    subject,
     html,
   });
 }
@@ -144,10 +166,17 @@ export async function sendStatusUpdate(order: Order, newStatus: string) {
   if (!process.env.EMAIL_USER || !order.customerEmail) return;
 
   const statusInfo = STATUS_LABELS[newStatus] || { label: newStatus, icon: "📋", color: "#4A0E1B" };
+  const cfg = await getEmailConfig();
+  const header = await brandHeader();
+  const subjectTemplate = cfg.statusEmailSubject || "{statusIcon} Order {statusLabel}: {orderId} — Namma Elampillai";
+  const subject = subjectTemplate
+    .replace("{orderId}", order.id)
+    .replace("{statusLabel}", statusInfo.label)
+    .replace("{statusIcon}", statusInfo.icon);
 
   const html = `
     <div style="max-width:600px;margin:0 auto;font-family:Arial,sans-serif;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 4px 24px rgba(0,0,0,0.08);">
-      ${brandHeader()}
+      ${header}
       ${timelineHtml(newStatus)}
       <div style="padding:28px 24px 8px;">
         <div style="text-align:center;margin-bottom:20px;">
@@ -182,7 +211,7 @@ export async function sendStatusUpdate(order: Order, newStatus: string) {
   await transporter.sendMail({
     from: process.env.EMAIL_FROM || `"Namma Elampillai" <${process.env.EMAIL_USER}>`,
     to: order.customerEmail,
-    subject: `${statusInfo.icon} Order ${statusInfo.label}: ${order.id} — Namma Elampillai`,
+    subject,
     html,
   });
 }
@@ -196,9 +225,14 @@ export async function sendEnquiryNotification(data: {
 }) {
   if (!process.env.EMAIL_USER) return;
 
+  const cfg = await getEmailConfig();
+  const header = await brandHeader();
+  const subjectTemplate = cfg.enquiryEmailSubject || "New Enquiry from {name} — Namma Elampillai";
+  const subject = subjectTemplate.replace("{name}", data.name).replace("{email}", data.email);
+
   const html = `
     <div style="max-width:560px;margin:0 auto;font-family:Arial,sans-serif;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,0.1);">
-      ${brandHeader()}
+      ${header}
       <div style="padding:24px;">
         <h2 style="font-family:Georgia,serif;color:#4A0E1B;margin:0 0 16px;">New Enquiry Received 📩</h2>
         <table style="width:100%;">
@@ -219,7 +253,7 @@ export async function sendEnquiryNotification(data: {
     from: process.env.EMAIL_FROM || `"Namma Elampillai" <${process.env.EMAIL_USER}>`,
     to: data.toEmail,
     replyTo: data.email,
-    subject: `New Enquiry from ${data.name} — Namma Elampillai`,
+    subject,
     html,
   });
 }
@@ -227,9 +261,11 @@ export async function sendEnquiryNotification(data: {
 export async function sendNewOrderNotificationToOwner(order: Order, toEmail: string) {
   if (!process.env.EMAIL_USER) return;
 
+  const header = await brandHeader();
+
   const html = `
     <div style="max-width:600px;margin:0 auto;font-family:Arial,sans-serif;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 4px 24px rgba(0,0,0,0.08);">
-      ${brandHeader()}
+      ${header}
       <div style="padding:28px 24px 8px;">
         <h2 style="font-family:Georgia,serif;color:#4A0E1B;font-size:22px;margin:0 0 6px;">New Saree Order Received! 🛍️</h2>
         <p style="color:#6b7280;font-size:14px;margin:0 0 20px;">Master Weaver, a new order has been authorized on the website.</p>
