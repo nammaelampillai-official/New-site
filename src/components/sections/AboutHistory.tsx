@@ -33,12 +33,12 @@ export default async function AboutHistory() {
           <span className="text-primary font-sans tracking-[0.2em] uppercase text-sm mb-4 block font-bold">Our Heritage</span>
           <h2 className="font-serif text-4xl md:text-5xl text-foreground dark:text-white mb-4 leading-tight font-semibold">
             {title} <br/>
-            <span className="italic text-neutral-500 dark:text-gray-400">{titleHighlight}</span>
+            <span className="italic text-slate-950 dark:text-white dark:text-slate-200 dark:text-slate-200">{titleHighlight}</span>
           </h2>
           <div className="w-16 h-0.5 bg-primary mb-8"></div>
           
-          <div className="space-y-6 font-sans text-neutral-600 dark:text-gray-300 leading-relaxed text-lg">
-            <p className="font-semibold text-neutral-800 dark:text-white">
+          <div className="space-y-6 font-sans text-slate-900 dark:text-slate-100 dark:text-slate-100 leading-relaxed text-lg">
+            <p className="font-semibold text-slate-950 dark:text-white dark:text-white">
               {intro}
             </p>
             {paragraphs.map((para, i) => (
@@ -50,7 +50,7 @@ export default async function AboutHistory() {
             {stats.map((stat) => (
               <div key={stat.id}>
                 <h4 className="font-serif text-4xl text-primary mb-1 font-bold">{stat.value}</h4>
-                <p className="font-sans text-xs uppercase tracking-widest text-neutral-500 dark:text-gray-500 font-bold">{stat.label}</p>
+                <p className="font-sans text-xs uppercase tracking-widest text-slate-950 dark:text-white dark:text-slate-200 dark:text-slate-950 dark:text-white dark:text-slate-200 font-bold">{stat.label}</p>
               </div>
             ))}
           </div>

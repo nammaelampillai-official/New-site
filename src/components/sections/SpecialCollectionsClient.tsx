@@ -46,7 +46,7 @@ export default function SpecialCollectionsClient({ banners, whatsAppNumber }: Sp
     <section className="py-24 bg-background relative overflow-hidden transition-colors duration-300">
       <div className="max-w-7xl mx-auto px-6 mb-12 text-center">
         <h2 className="font-serif text-4xl md:text-5xl text-foreground dark:text-white mb-4 font-semibold">Occasions & Offers</h2>
-        <p className="font-sans text-neutral-600 dark:text-gray-400">Exclusive limited-time banners for your special moments.</p>
+        <p className="font-sans text-slate-900 dark:text-slate-100 dark:text-slate-200">Exclusive limited-time banners for your special moments.</p>
       </div>
 
       <div className="max-w-7xl mx-auto px-6 relative">

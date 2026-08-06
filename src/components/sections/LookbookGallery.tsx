@@ -60,7 +60,7 @@ export default function LookbookGallery({ items = [] }: LookbookGalleryProps) {
           <span className="text-primary font-sans tracking-[0.3em] text-xs uppercase mb-2 block font-bold">The Lookbook</span>
           <h2 className="font-serif text-4xl md:text-5xl text-foreground dark:text-white mb-2 font-semibold">Weaving Art Gallery</h2>
           <div className="w-16 h-0.5 bg-primary mx-auto mb-4"></div>
-          <p className="font-sans text-neutral-600 dark:text-gray-400 max-w-xl mx-auto text-sm md:text-base">
+          <p className="font-sans text-slate-900 dark:text-slate-100 dark:text-slate-200 max-w-xl mx-auto text-sm md:text-base">
             Take a closer look at the intricate thread work, hand-crafted looms, and timeless drapes that define Namma Elampillai.
           </p>
         </div>
@@ -111,7 +111,7 @@ export default function LookbookGallery({ items = [] }: LookbookGalleryProps) {
           >
             <button
               onClick={() => setActiveItem(null)}
-              className="absolute top-4 right-4 p-2 bg-black/10 dark:bg-white/5 hover:bg-black/20 dark:hover:bg-white/10 text-neutral-800 dark:text-white rounded-full transition-colors z-40 border border-black/5 dark:border-white/5 shadow-sm"
+              className="absolute top-4 right-4 p-2 bg-black/10 dark:bg-white/5 hover:bg-black/20 dark:hover:bg-white/10 text-slate-950 dark:text-white dark:text-white rounded-full transition-colors z-40 border border-black/5 dark:border-white/5 shadow-sm"
             >
               <X className="w-5 h-5" />
             </button>
@@ -128,7 +128,7 @@ export default function LookbookGallery({ items = [] }: LookbookGalleryProps) {
               </div>
               <h3 className="font-serif text-2xl md:text-3xl text-neutral-900 dark:text-white font-bold leading-tight pt-1">{activeItem.title}</h3>
               <div className="w-12 h-0.5 bg-primary"></div>
-              <p className="font-sans text-neutral-600 dark:text-gray-300 text-xs md:text-sm leading-relaxed pt-2">{activeItem.desc}</p>
+              <p className="font-sans text-slate-900 dark:text-slate-100 dark:text-slate-100 text-xs md:text-sm leading-relaxed pt-2">{activeItem.desc}</p>
 
               <div className="pt-4">
                 <button

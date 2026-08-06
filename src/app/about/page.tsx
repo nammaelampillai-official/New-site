@@ -57,17 +57,17 @@ export default async function AboutPage() {
           
           {/* Legacy Narrative Text */}
           <div className="space-y-6">
-            <span className="text-neutral-500 dark:text-white/50 text-xs tracking-widest uppercase font-bold">The loom of time</span>
+            <span className="text-slate-950 dark:text-white dark:text-slate-200 dark:text-white/50 text-xs tracking-widest uppercase font-bold">The loom of time</span>
             <h2 className="font-serif text-3xl md:text-4xl text-slate-900 dark:text-white font-bold leading-snug">
               Woven in Tradition, <br />
               <span className="text-primary italic font-light">Tailored for Connoisseurs</span>
             </h2>
             <div className="w-12 h-0.5 bg-primary"></div>
             
-            <p className="text-neutral-600 dark:text-gray-300 text-sm md:text-base leading-relaxed">
+            <p className="text-slate-900 dark:text-slate-100 dark:text-slate-100 text-sm md:text-base leading-relaxed">
               Elampillai, a historic hamlet nestled in Tamil Nadu, India, has been the beating heart of Southern handloom weaving for generations. It is here that raw mulberry threads are spun, dyed, and interlaced with pure gold-plated metallic Zari thread under the guidance of heritage loom masters.
             </p>
-            <p className="text-neutral-600 dark:text-gray-300 text-sm md:text-base leading-relaxed">
+            <p className="text-slate-900 dark:text-slate-100 dark:text-slate-100 text-sm md:text-base leading-relaxed">
               Founded in 1964 as a single standalone family loom, <strong>Namma Elampillai</strong> has grown into an ethical artisan collective. We support a guild of over 500 local weaver families, providing sustainable wages while keeping ancient jacquard and pit-loom techniques alive in the digital age.
             </p>
 
@@ -110,7 +110,7 @@ export default async function AboutPage() {
                 {stat.icon}
               </div>
               <span className="font-serif text-3xl md:text-4xl text-slate-900 dark:text-white font-bold">{stat.value}</span>
-              <span className="text-[11px] text-neutral-500 dark:text-white/40 tracking-wider uppercase font-bold mt-2 font-sans">{stat.label}</span>
+              <span className="text-[11px] text-slate-950 dark:text-white dark:text-slate-200 dark:text-white/40 tracking-wider uppercase font-bold mt-2 font-sans">{stat.label}</span>
             </div>
           ))}
         </div>

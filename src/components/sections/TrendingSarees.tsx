@@ -35,7 +35,7 @@ export default function TrendingSarees({ products, whatsAppNumber }: TrendingSar
           Trending <span className="text-primary italic font-light">Masterpieces</span>
         </h2>
         <div className="w-16 h-0.5 bg-primary mx-auto mb-6"></div>
-        <p className="font-sans text-neutral-600 dark:text-gray-400 max-w-xl mx-auto">The most coveted designs currently capturing the hearts of our patrons.</p>
+        <p className="font-sans text-slate-900 dark:text-slate-100 dark:text-slate-200 max-w-xl mx-auto">The most coveted designs currently capturing the hearts of our patrons.</p>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -73,12 +73,12 @@ export default function TrendingSarees({ products, whatsAppNumber }: TrendingSar
                   <h3 className="font-serif text-xl text-foreground dark:text-white mb-2 group-hover:text-primary transition-colors font-semibold">
                     {product.name}
                   </h3>
-                  <p className="font-sans text-neutral-500 dark:text-gray-400 text-xs mb-4">Handwoven • Authentic Zari Borders</p>
+                  <p className="font-sans text-slate-950 dark:text-white dark:text-slate-200 dark:text-slate-200 text-xs mb-4">Handwoven • Authentic Zari Borders</p>
                 </div>
                 
                 <div className="mt-auto pt-4 border-t border-black/5 dark:border-white/5">
                   <div className="flex justify-between items-center mb-3">
-                    <span className="text-[11px] text-neutral-400 dark:text-neutral-500 uppercase tracking-widest font-bold">Showroom Price</span>
+                    <span className="text-[11px] text-neutral-400 dark:text-slate-950 dark:text-white dark:text-slate-200 uppercase tracking-widest font-bold">Showroom Price</span>
                     <span className="font-sans text-foreground dark:text-white font-black text-lg">
                       {formattedPrice}
                     </span>

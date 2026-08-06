@@ -93,7 +93,7 @@ export default function CheckoutPage() {
             <ShoppingBag className="w-10 h-10 text-primary" />
           </div>
           <h1 className="font-serif text-3xl font-bold">Your Bag is Empty</h1>
-          <p className="text-neutral-500 max-w-sm">You cannot proceed with checking out since there are no saree items inside your active basket.</p>
+          <p className="text-slate-950 dark:text-white dark:text-slate-200 max-w-sm">You cannot proceed with checking out since there are no saree items inside your active basket.</p>
           <Link href="/collections" className="px-8 py-3 bg-primary text-black font-sans text-xs uppercase tracking-widest font-bold hover:bg-primary-dark transition-all rounded shadow">
             Browse Saree Loom Catalog
           </Link>
@@ -205,12 +205,12 @@ export default function CheckoutPage() {
             <h1 className="font-serif text-3xl font-bold tracking-wide text-neutral-900 dark:text-white">
               Order Placed Successfully!
             </h1>
-            <p className="text-sm text-neutral-500 dark:text-gray-400 max-w-sm mx-auto leading-relaxed">
+            <p className="text-sm text-slate-950 dark:text-white dark:text-slate-200 dark:text-slate-200 max-w-sm mx-auto leading-relaxed">
               We have securely authorized your card payment. Your weavers at Elampillai have begun packaging your heritage silk weaves!
             </p>
 
             {/* Invoice Metadata */}
-            <div className="bg-neutral-50 dark:bg-black/35 rounded-lg p-5 border border-neutral-100 dark:border-white/5 space-y-2 text-left text-xs font-semibold uppercase tracking-wider text-neutral-700 dark:text-gray-300">
+            <div className="bg-neutral-50 dark:bg-black/35 rounded-lg p-5 border border-neutral-100 dark:border-white/5 space-y-2 text-left text-xs font-semibold uppercase tracking-wider text-neutral-700 dark:text-slate-100">
               <div className="flex justify-between">
                 <span className="opacity-60">Order Reference:</span>
                 <span className="font-bold text-primary font-sans">{orderId}</span>
@@ -238,7 +238,7 @@ export default function CheckoutPage() {
               
               <Link 
                 href="/collections"
-                className="w-full py-4 border border-slate-200 dark:border-white/10 hover:bg-slate-100 dark:hover:bg-white/5 text-neutral-800 dark:text-white font-sans font-bold text-xs uppercase tracking-widest transition-colors flex items-center justify-center gap-2 rounded"
+                className="w-full py-4 border border-slate-200 dark:border-white/10 hover:bg-slate-100 dark:hover:bg-white/5 text-slate-950 dark:text-white dark:text-white font-sans font-bold text-xs uppercase tracking-widest transition-colors flex items-center justify-center gap-2 rounded"
               >
                 Return to Showroom
               </Link>
@@ -360,7 +360,7 @@ export default function CheckoutPage() {
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                     <label className={`border p-4 rounded-lg cursor-pointer flex flex-col justify-between transition-all ${formData.shippingMethod === 'standard' ? 'border-primary bg-primary/5' : 'border-slate-200 dark:border-white/15 hover:bg-slate-50 dark:hover:bg-white/5'}`}>
                       <div className="flex justify-between items-center w-full">
-                        <span className="text-xs font-bold text-neutral-800 dark:text-gray-200">Standard Handloom Dispatch</span>
+                        <span className="text-xs font-bold text-slate-950 dark:text-white dark:text-gray-200">Standard Handloom Dispatch</span>
                         <input 
                           type="radio" 
                           name="shippingMethod" 
@@ -370,13 +370,13 @@ export default function CheckoutPage() {
                           className="text-primary focus:ring-primary h-4 w-4 border-slate-300"
                         />
                       </div>
-                      <span className="text-[10px] text-neutral-400 dark:text-neutral-500 font-sans mt-2">Arrives in 4-7 weaving days</span>
+                      <span className="text-[10px] text-neutral-400 dark:text-slate-950 dark:text-white dark:text-slate-200 font-sans mt-2">Arrives in 4-7 weaving days</span>
                       <span className="text-xs font-bold text-primary mt-1">Complimentary (Free)</span>
                     </label>
 
                     <label className={`border p-4 rounded-lg cursor-pointer flex flex-col justify-between transition-all ${formData.shippingMethod === 'express' ? 'border-primary bg-primary/5' : 'border-slate-200 dark:border-white/15 hover:bg-slate-50 dark:hover:bg-white/5'}`}>
                       <div className="flex justify-between items-center w-full">
-                        <span className="text-xs font-bold text-neutral-800 dark:text-gray-200">Express Silk-Safe Carriage</span>
+                        <span className="text-xs font-bold text-slate-950 dark:text-white dark:text-gray-200">Express Silk-Safe Carriage</span>
                         <input 
                           type="radio" 
                           name="shippingMethod" 
@@ -386,7 +386,7 @@ export default function CheckoutPage() {
                           className="text-primary focus:ring-primary h-4 w-4 border-slate-300"
                         />
                       </div>
-                      <span className="text-[10px] text-neutral-400 dark:text-neutral-500 font-sans mt-2">Arrives in 2-3 packing days</span>
+                      <span className="text-[10px] text-neutral-400 dark:text-slate-950 dark:text-white dark:text-slate-200 font-sans mt-2">Arrives in 2-3 packing days</span>
                       <span className="text-xs font-bold text-primary mt-1">+{formatPrice(currency.code === "INR" ? 250 : 3)}</span>
                     </label>
                   </div>
@@ -404,7 +404,7 @@ export default function CheckoutPage() {
                         key={method}
                         type="button"
                         onClick={() => setFormData({ ...formData, paymentMethod: method })}
-                        className={`py-2 px-3 rounded text-[10px] uppercase font-bold tracking-widest transition-all ${formData.paymentMethod === method ? 'bg-white dark:bg-neutral-800 text-primary shadow-sm' : 'text-slate-500 hover:text-slate-900 dark:hover:text-white'}`}
+                        className={`py-2 px-3 rounded text-[10px] uppercase font-bold tracking-widest transition-all ${formData.paymentMethod === method ? 'bg-white dark:bg-neutral-800 text-primary shadow-sm' : 'text-slate-950 dark:text-white dark:text-slate-200 hover:text-slate-900 dark:hover:text-white'}`}
                       >
                         {method === "card" && "Credit Card"}
                         {method === "upi" && "UPI QR-Code"}
@@ -469,7 +469,7 @@ export default function CheckoutPage() {
                     <div className="p-5 bg-slate-50 dark:bg-black/35 rounded-lg border border-slate-200 dark:border-white/10 text-center flex flex-col items-center justify-center space-y-4 animate-fade-in">
                       <QrCode className="w-24 h-24 text-primary animate-pulse" />
                       <h4 className="font-serif text-sm font-semibold">Simulated Weaving Guild QR Code</h4>
-                      <p className="text-[10px] text-neutral-500 max-w-xs">
+                      <p className="text-[10px] text-slate-950 dark:text-white dark:text-slate-200 max-w-xs">
                         Open GooglePay, PhonePe, or WhatsApp UPI on your phone to scan the gold weaver seal to settle the transaction upon authorization.
                       </p>
                     </div>
@@ -478,10 +478,10 @@ export default function CheckoutPage() {
                   {formData.paymentMethod === "cod" && (
                     /* CASH ON DELIVERY */
                     <div className="p-4 bg-slate-50 dark:bg-black/35 rounded-lg border border-slate-200 dark:border-white/10 space-y-1 animate-fade-in">
-                      <p className="text-xs font-semibold text-neutral-700 dark:text-gray-300">
+                      <p className="text-xs font-semibold text-neutral-700 dark:text-slate-100">
                         📦 Cash on Delivery (COD) Selected.
                       </p>
-                      <p className="text-[10px] text-neutral-500 leading-relaxed">
+                      <p className="text-[10px] text-slate-950 dark:text-white dark:text-slate-200 leading-relaxed">
                         Settle your invoice directly in cash with the express dispatch rider once they present your certified Elampillai gift chest.
                       </p>
                     </div>
@@ -543,17 +543,17 @@ export default function CheckoutPage() {
                         <Image src={item.image} alt={item.name} fill className="object-cover" />
                       </div>
                       <div>
-                        <h4 className="text-xs font-bold text-neutral-800 dark:text-gray-200 line-clamp-1 max-w-[150px]">{item.name}</h4>
+                        <h4 className="text-xs font-bold text-slate-950 dark:text-white dark:text-gray-200 line-clamp-1 max-w-[150px]">{item.name}</h4>
                         <span className="text-[10px] text-neutral-400 font-sans mt-0.5 block">{item.quantity} x {formatPrice(item.price)}</span>
                       </div>
                     </div>
-                    <span className="text-xs font-bold text-neutral-800 dark:text-gray-200">{formatPrice(item.price * item.quantity)}</span>
+                    <span className="text-xs font-bold text-slate-950 dark:text-white dark:text-gray-200">{formatPrice(item.price * item.quantity)}</span>
                   </div>
                 ))}
               </div>
 
               {/* Receipts parameters */}
-              <div className="pt-4 border-t border-neutral-100 dark:border-white/10 space-y-2.5 text-xs font-semibold uppercase tracking-wider text-neutral-600 dark:text-gray-400">
+              <div className="pt-4 border-t border-neutral-100 dark:border-white/10 space-y-2.5 text-xs font-semibold uppercase tracking-wider text-slate-900 dark:text-slate-100 dark:text-slate-200">
                 <div className="flex justify-between">
                   <span className="opacity-60">Saree Subtotal</span>
                   <span className="font-bold text-neutral-950 dark:text-white font-sans">{formatPrice(subtotal)}</span>
@@ -574,8 +574,8 @@ export default function CheckoutPage() {
               <div className="p-4 bg-slate-50 dark:bg-black/35 rounded border border-neutral-100 dark:border-white/10 flex items-center gap-3">
                 <ShieldCheck className="w-8 h-8 text-primary shrink-0" />
                 <div>
-                  <h4 className="text-[10px] font-bold uppercase tracking-wider text-neutral-800 dark:text-gray-200">100% Certified Handlooms</h4>
-                  <p className="text-[9px] text-neutral-500 leading-normal">
+                  <h4 className="text-[10px] font-bold uppercase tracking-wider text-slate-950 dark:text-white dark:text-gray-200">100% Certified Handlooms</h4>
+                  <p className="text-[9px] text-slate-950 dark:text-white dark:text-slate-200 leading-normal">
                     This order is verified under the Silk Mark Certification of India. Secure SSL tokenizations are active.
                   </p>
                 </div>

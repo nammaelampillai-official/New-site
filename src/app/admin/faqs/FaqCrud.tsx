@@ -110,7 +110,7 @@ export default function FaqCrud({ initialFaqs }: FaqCrudProps) {
             placeholder="Search questions or answers..."
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
-            className="w-full bg-slate-50 border border-slate-200 rounded p-2.5 pl-10 text-slate-800 text-sm outline-none focus:border-primary"
+            className="w-full bg-slate-50 border border-slate-200 rounded p-2.5 pl-10 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
           />
         </div>
         <button
@@ -142,11 +142,11 @@ export default function FaqCrud({ initialFaqs }: FaqCrudProps) {
               ) : (
                 filteredFaqs.map((faq) => (
                   <tr key={faq.id} className="hover:bg-slate-50/50 transition-colors text-slate-700">
-                    <td className="p-4 pl-6 font-serif font-bold text-slate-800 align-top">
+                    <td className="p-4 pl-6 font-serif font-bold text-slate-950 dark:text-white align-top">
                       {faq.q}
                     </td>
                     
-                    <td className="p-4 text-slate-500 text-sm leading-relaxed align-top">
+                    <td className="p-4 text-slate-950 dark:text-white dark:text-slate-200 text-sm leading-relaxed align-top">
                       {faq.a}
                     </td>
 
@@ -186,12 +186,12 @@ export default function FaqCrud({ initialFaqs }: FaqCrudProps) {
               
               {/* Header */}
               <div className="p-6 border-b border-slate-100 flex items-center justify-between">
-                <h3 className="font-serif text-xl text-slate-800 font-bold">
+                <h3 className="font-serif text-xl text-slate-950 dark:text-white font-bold">
                   {editingFaq ? "Edit FAQ Details" : "Add FAQ Question"}
                 </h3>
                 <button
                   onClick={() => setIsOpen(false)}
-                  className="p-2 hover:bg-slate-100 rounded text-slate-400 hover:text-slate-600"
+                  className="p-2 hover:bg-slate-100 rounded text-slate-400 hover:text-slate-900 dark:text-slate-100"
                 >
                   <X className="w-5 h-5" />
                 </button>
@@ -224,7 +224,7 @@ export default function FaqCrud({ initialFaqs }: FaqCrudProps) {
                     value={q}
                     onChange={(e) => setQ(e.target.value)}
                     placeholder="e.g. Do you offer international shipping?"
-                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
                     required
                   />
                 </div>
@@ -236,7 +236,7 @@ export default function FaqCrud({ initialFaqs }: FaqCrudProps) {
                     value={a}
                     onChange={(e) => setA(e.target.value)}
                     placeholder="Explain the process, timelines, certification guarantees, and instructions clearly."
-                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary resize-none"
+                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary resize-none"
                     required
                   />
                 </div>

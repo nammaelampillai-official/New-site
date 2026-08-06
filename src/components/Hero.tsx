@@ -38,7 +38,7 @@ export default async function Hero() {
           {heroTitle} <br />
           <span className="text-gold-gradient italic pr-4">{heroTitleHighlight}</span>
         </h1>
-        <p className="font-sans text-neutral-600 dark:text-gray-300 max-w-xl text-lg md:text-xl leading-relaxed mb-12 animate-fade-in-up">
+        <p className="font-sans text-slate-900 dark:text-slate-100 dark:text-slate-100 max-w-xl text-lg md:text-xl leading-relaxed mb-12 animate-fade-in-up">
           {heroDescription}
         </p>
       </div>

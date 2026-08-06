@@ -16,7 +16,7 @@ export default async function FAQPage() {
           {faqs.map((faq) => (
             <div key={faq.id} className="p-8 bg-silk/30 dark:bg-silk-light border border-black/10 dark:border-white/10 rounded-xl shadow-sm hover:shadow-md transition-shadow duration-300">
               <h3 className="font-serif text-2xl text-foreground dark:text-white mb-4 font-semibold">{faq.q}</h3>
-              <p className="font-sans text-neutral-600 dark:text-gray-400 leading-relaxed text-base">{faq.a}</p>
+              <p className="font-sans text-slate-900 dark:text-slate-100 dark:text-slate-200 leading-relaxed text-base">{faq.a}</p>
             </div>
           ))}
         </div>

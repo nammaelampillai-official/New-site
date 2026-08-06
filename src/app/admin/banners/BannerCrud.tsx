@@ -82,7 +82,7 @@ export default function BannerCrud({ initialBanners }: { initialBanners: Banner[
     <div className="space-y-6">
       {/* Action bar */}
       <div className="flex flex-col md:flex-row justify-between items-center gap-4 bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
-        <span className="text-slate-600 text-sm">{banners.length} banner{banners.length !== 1 ? "s" : ""} configured</span>
+        <span className="text-slate-900 dark:text-slate-100 text-sm">{banners.length} banner{banners.length !== 1 ? "s" : ""} configured</span>
         <button onClick={openAdd}
           className="w-full md:w-auto flex items-center justify-center gap-2 px-5 py-3 bg-primary hover:bg-primary-dark text-black font-sans uppercase tracking-widest text-xs font-bold transition-all shadow rounded-sm">
           <Plus className="w-4 h-4" /> Add Banner
@@ -110,7 +110,7 @@ export default function BannerCrud({ initialBanners }: { initialBanners: Banner[
 
             {/* Meta info */}
             <div className="bg-white p-4 flex flex-col gap-2">
-              <p className="text-slate-500 text-xs line-clamp-2">{banner.desc}</p>
+              <p className="text-slate-950 dark:text-white dark:text-slate-200 text-xs line-clamp-2">{banner.desc}</p>
               {banner.path && (
                 <div className="flex items-center gap-1.5 text-[10px] text-primary font-mono">
                   <ExternalLink className="w-3 h-3" />
@@ -139,8 +139,8 @@ export default function BannerCrud({ initialBanners }: { initialBanners: Banner[
           <div className="absolute inset-y-0 right-0 max-w-full flex pl-10">
             <div className="w-screen max-w-lg bg-white shadow-2xl border-l border-slate-200 flex flex-col">
               <div className="p-6 border-b border-slate-100 flex items-center justify-between">
-                <h3 className="font-serif text-xl text-slate-800 font-bold">{editing ? "Edit Banner" : "Add New Banner"}</h3>
-                <button onClick={() => setIsOpen(false)} className="p-2 hover:bg-slate-100 rounded text-slate-400 hover:text-slate-600"><X className="w-5 h-5" /></button>
+                <h3 className="font-serif text-xl text-slate-950 dark:text-white font-bold">{editing ? "Edit Banner" : "Add New Banner"}</h3>
+                <button onClick={() => setIsOpen(false)} className="p-2 hover:bg-slate-100 rounded text-slate-400 hover:text-slate-900 dark:text-slate-100"><X className="w-5 h-5" /></button>
               </div>
 
               <form onSubmit={handleSubmit} className="flex-1 overflow-y-auto p-6 space-y-5">
@@ -158,7 +158,7 @@ export default function BannerCrud({ initialBanners }: { initialBanners: Banner[
                   <div key={label}>
                     <label className="block text-slate-700 text-sm font-bold mb-2">{label}</label>
                     <input type="text" value={val} onChange={(e) => set(e.target.value)} placeholder={ph}
-                      className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary" />
+                      className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary" />
                   </div>
                 ))}
 
@@ -166,19 +166,19 @@ export default function BannerCrud({ initialBanners }: { initialBanners: Banner[
                   <label className="block text-slate-700 text-sm font-bold mb-2">Description</label>
                   <textarea rows={3} value={desc} onChange={(e) => setDesc(e.target.value)}
                     placeholder="Short promotional tagline for the banner..."
-                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary resize-none" />
+                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary resize-none" />
                 </div>
 
                 <div>
                   <label className="block text-slate-700 text-sm font-bold mb-2">Image Path / URL</label>
                   <input type="text" value={image} onChange={(e) => setImage(e.target.value)} placeholder="/hero-saree.png"
-                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary" />
+                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary" />
                 </div>
 
                 <div>
                   <label className="block text-slate-700 text-sm font-bold mb-2">Page Path (Offer Zone URL)</label>
                   <input type="text" value={path} onChange={(e) => setPath(e.target.value)} placeholder="/offers/my-offer-name"
-                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary font-mono" />
+                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary font-mono" />
                   <span className="text-[10px] text-slate-400 mt-1 block">Clicking this banner will create a dedicated page at this path.</span>
                 </div>
 
@@ -194,7 +194,7 @@ export default function BannerCrud({ initialBanners }: { initialBanners: Banner[
                     ))}
                   </div>
                   <input type="text" value={theme} onChange={(e) => setTheme(e.target.value)}
-                    className="mt-2 w-full bg-slate-50 border border-slate-200 rounded p-2 text-slate-800 text-xs outline-none focus:border-primary font-mono" />
+                    className="mt-2 w-full bg-slate-50 border border-slate-200 rounded p-2 text-slate-950 dark:text-white text-xs outline-none focus:border-primary font-mono" />
                 </div>
 
                 <label className="flex items-center gap-3 cursor-pointer pt-2">

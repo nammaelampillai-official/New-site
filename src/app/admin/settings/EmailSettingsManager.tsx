@@ -13,6 +13,7 @@ interface EmailCustomization {
   orderEmailSubject?: string;
   statusEmailSubject?: string;
   enquiryEmailSubject?: string;
+  emailLogoUrl?: string;
 }
 
 export default function EmailSettingsManager({ initialConfig }: { initialConfig?: EmailCustomization }) {
@@ -25,6 +26,7 @@ export default function EmailSettingsManager({ initialConfig }: { initialConfig?
     orderEmailSubject: initialConfig?.orderEmailSubject || "Order Confirmed: {orderId} — Namma Elampillai",
     statusEmailSubject: initialConfig?.statusEmailSubject || "{statusIcon} Order {statusLabel}: {orderId} — Namma Elampillai",
     enquiryEmailSubject: initialConfig?.enquiryEmailSubject || "New Enquiry from {name} — Namma Elampillai",
+    emailLogoUrl: initialConfig?.emailLogoUrl || "",
   });
 
   const [loading, setLoading] = useState(false);
@@ -53,7 +55,7 @@ export default function EmailSettingsManager({ initialConfig }: { initialConfig?
     <div className="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden font-sans">
       <div className="p-6 border-b border-slate-100 flex items-center justify-between">
         <div>
-          <h3 className="font-serif text-lg text-slate-800 font-bold flex items-center gap-2">
+          <h3 className="font-serif text-lg text-slate-950 dark:text-white font-bold flex items-center gap-2">
             <Mail className="w-5 h-5 text-primary" /> Email Design & Template Settings
           </h3>
           <p className="text-slate-400 text-xs mt-1">Customize the visual header banner, subjects, and color themes of automated emails sent to customers and admins.</p>
@@ -78,6 +80,9 @@ export default function EmailSettingsManager({ initialConfig }: { initialConfig?
             }}
             className="p-8 text-center rounded-xl shadow-md border border-slate-200 transition-all"
           >
+            {form.emailLogoUrl && (
+              <img src={form.emailLogoUrl} alt="Logo" className="h-12 mx-auto mb-3 object-contain" />
+            )}
             <h1 style={{ color: form.primaryColor }} className="font-serif text-2xl font-bold tracking-wider">
               {form.headerTitle || "Namma Elampillai"}
             </h1>
@@ -89,6 +94,19 @@ export default function EmailSettingsManager({ initialConfig }: { initialConfig?
 
         {/* Brand & Colors */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 border-t border-slate-100 pt-4">
+          <div className="col-span-1 md:col-span-2">
+            <label className="block text-slate-700 text-xs font-bold uppercase tracking-wider mb-2">
+              Email Logo Image URL (Optional)
+            </label>
+            <input
+              type="url"
+              placeholder="https://yourwebsite.com/logo.png"
+              value={form.emailLogoUrl}
+              onChange={(e) => setForm({ ...form, emailLogoUrl: e.target.value })}
+              className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary placeholder:text-slate-400"
+            />
+          </div>
+
           <div>
             <label className="block text-slate-700 text-xs font-bold uppercase tracking-wider mb-2">
               Email Header Title
@@ -97,7 +115,7 @@ export default function EmailSettingsManager({ initialConfig }: { initialConfig?
               type="text"
               value={form.headerTitle}
               onChange={(e) => setForm({ ...form, headerTitle: e.target.value })}
-              className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+              className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
               required
             />
           </div>
@@ -110,7 +128,7 @@ export default function EmailSettingsManager({ initialConfig }: { initialConfig?
               type="text"
               value={form.headerSubtitle}
               onChange={(e) => setForm({ ...form, headerSubtitle: e.target.value })}
-              className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+              className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
               required
             />
           </div>
@@ -130,7 +148,7 @@ export default function EmailSettingsManager({ initialConfig }: { initialConfig?
                 type="text"
                 value={form.headerBgStart}
                 onChange={(e) => setForm({ ...form, headerBgStart: e.target.value })}
-                className="flex-1 bg-slate-50 border border-slate-200 rounded p-2.5 text-slate-800 text-sm font-mono outline-none focus:border-primary"
+                className="flex-1 bg-slate-50 border border-slate-200 rounded p-2.5 text-slate-950 dark:text-white text-sm font-mono outline-none focus:border-primary"
               />
             </div>
           </div>
@@ -150,7 +168,7 @@ export default function EmailSettingsManager({ initialConfig }: { initialConfig?
                 type="text"
                 value={form.headerBgEnd}
                 onChange={(e) => setForm({ ...form, headerBgEnd: e.target.value })}
-                className="flex-1 bg-slate-50 border border-slate-200 rounded p-2.5 text-slate-800 text-sm font-mono outline-none focus:border-primary"
+                className="flex-1 bg-slate-50 border border-slate-200 rounded p-2.5 text-slate-950 dark:text-white text-sm font-mono outline-none focus:border-primary"
               />
             </div>
           </div>
@@ -158,7 +176,7 @@ export default function EmailSettingsManager({ initialConfig }: { initialConfig?
 
         {/* Email Subjects Templates */}
         <div className="space-y-4 border-t border-slate-100 pt-4">
-          <h4 className="font-serif text-sm font-bold text-slate-800">Email Subject Line Templates</h4>
+          <h4 className="font-serif text-sm font-bold text-slate-950 dark:text-white">Email Subject Line Templates</h4>
 
           <div>
             <label className="block text-slate-700 text-xs font-bold mb-1">
@@ -168,9 +186,9 @@ export default function EmailSettingsManager({ initialConfig }: { initialConfig?
               type="text"
               value={form.orderEmailSubject}
               onChange={(e) => setForm({ ...form, orderEmailSubject: e.target.value })}
-              className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+              className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
             />
-            <span className="text-[10px] text-slate-400">Placeholder tags available: <code className="text-slate-600 font-mono">&#123;orderId&#125;</code>, <code className="text-slate-600 font-mono">&#123;customerName&#125;</code></span>
+            <span className="text-[10px] text-slate-400">Placeholder tags available: <code className="text-slate-900 dark:text-slate-100 font-mono">&#123;orderId&#125;</code>, <code className="text-slate-900 dark:text-slate-100 font-mono">&#123;customerName&#125;</code></span>
           </div>
 
           <div>
@@ -181,9 +199,9 @@ export default function EmailSettingsManager({ initialConfig }: { initialConfig?
               type="text"
               value={form.statusEmailSubject}
               onChange={(e) => setForm({ ...form, statusEmailSubject: e.target.value })}
-              className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+              className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
             />
-            <span className="text-[10px] text-slate-400">Placeholder tags available: <code className="text-slate-600 font-mono">&#123;orderId&#125;</code>, <code className="text-slate-600 font-mono">&#123;statusLabel&#125;</code>, <code className="text-slate-600 font-mono">&#123;statusIcon&#125;</code></span>
+            <span className="text-[10px] text-slate-400">Placeholder tags available: <code className="text-slate-900 dark:text-slate-100 font-mono">&#123;orderId&#125;</code>, <code className="text-slate-900 dark:text-slate-100 font-mono">&#123;statusLabel&#125;</code>, <code className="text-slate-900 dark:text-slate-100 font-mono">&#123;statusIcon&#125;</code></span>
           </div>
 
           <div>
@@ -194,9 +212,9 @@ export default function EmailSettingsManager({ initialConfig }: { initialConfig?
               type="text"
               value={form.enquiryEmailSubject}
               onChange={(e) => setForm({ ...form, enquiryEmailSubject: e.target.value })}
-              className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+              className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
             />
-            <span className="text-[10px] text-slate-400">Placeholder tags available: <code className="text-slate-600 font-mono">&#123;name&#125;</code>, <code className="text-slate-600 font-mono">&#123;email&#125;</code></span>
+            <span className="text-[10px] text-slate-400">Placeholder tags available: <code className="text-slate-900 dark:text-slate-100 font-mono">&#123;name&#125;</code>, <code className="text-slate-900 dark:text-slate-100 font-mono">&#123;email&#125;</code></span>
           </div>
         </div>
 

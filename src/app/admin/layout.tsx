@@ -100,9 +100,9 @@ export default function AdminLayout({
       {/* Main Content */}
       <main className="flex-1 flex flex-col min-w-0">
         <header className="h-16 bg-white border-b border-slate-200 flex items-center justify-between px-8 shadow-sm relative z-20">
-          <h2 className="font-serif text-xl text-slate-800 font-semibold">Store Management</h2>
+          <h2 className="font-serif text-xl text-slate-950 dark:text-white font-semibold">Store Management</h2>
           <div className="flex items-center gap-6">
-             <span className="text-sm text-slate-500 font-medium">Welcome, Master Weaver</span>
+             <span className="text-sm text-slate-950 dark:text-white dark:text-slate-200 font-medium">Welcome, Master Weaver</span>
              <Link href="/" target="_blank" className="text-xs uppercase tracking-widest bg-primary text-black font-bold px-4 py-2 hover:bg-primary-dark transition-colors shadow-sm rounded-sm">View Storefront →</Link>
           </div>
         </header>

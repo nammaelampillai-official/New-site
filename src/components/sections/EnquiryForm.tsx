@@ -64,7 +64,7 @@ export default function EnquiryForm({ whatsAppNumber, compact = false }: Enquiry
             <span className="text-primary font-sans tracking-[0.3em] text-xs uppercase font-bold block mb-2">Get In Touch</span>
             <h2 className="font-serif text-4xl md:text-5xl text-foreground dark:text-white font-semibold mb-3">Enquire Now</h2>
             <div className="w-16 h-0.5 bg-primary mx-auto mb-4"></div>
-            <p className="text-neutral-600 dark:text-gray-400 text-sm max-w-md mx-auto font-sans">
+            <p className="text-slate-900 dark:text-slate-100 dark:text-slate-200 text-sm max-w-md mx-auto font-sans">
               Get in touch with us for bulk orders, custom designs, or any enquiries.
             </p>
           </div>
@@ -84,14 +84,14 @@ export default function EnquiryForm({ whatsAppNumber, compact = false }: Enquiry
                   <CheckCircle2 className="w-10 h-10 text-green-600" />
                 </div>
                 <h4 className="font-serif text-2xl text-foreground dark:text-white font-bold">Enquiry Received!</h4>
-                <p className="text-neutral-500 text-sm max-w-xs mx-auto">We will get back to you shortly. You can also reach us instantly on WhatsApp.</p>
+                <p className="text-slate-950 dark:text-white dark:text-slate-200 text-sm max-w-xs mx-auto">We will get back to you shortly. You can also reach us instantly on WhatsApp.</p>
                 <div className="flex gap-3 justify-center pt-2">
                   <a href={waUrl} target="_blank" rel="noopener noreferrer"
                     className="flex items-center gap-2 px-5 py-2.5 bg-[#25D366] text-white font-sans text-xs font-bold uppercase tracking-widest rounded shadow">
                     <MessageSquare className="w-4 h-4" /> Chat on WhatsApp
                   </a>
                   <button onClick={() => setSuccess(false)}
-                    className="px-5 py-2.5 border border-slate-200 dark:border-white/10 text-neutral-600 dark:text-gray-300 font-sans text-xs font-bold uppercase tracking-widest rounded hover:bg-slate-50 dark:hover:bg-white/5 transition-colors">
+                    className="px-5 py-2.5 border border-slate-200 dark:border-white/10 text-slate-900 dark:text-slate-100 dark:text-slate-100 font-sans text-xs font-bold uppercase tracking-widest rounded hover:bg-slate-50 dark:hover:bg-white/5 transition-colors">
                     New Enquiry
                   </button>
                 </div>
@@ -100,13 +100,13 @@ export default function EnquiryForm({ whatsAppNumber, compact = false }: Enquiry
               <form onSubmit={handleSubmit} className="space-y-5">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-xs font-bold text-neutral-600 dark:text-gray-400 uppercase tracking-widest mb-1.5">Your Name *</label>
+                    <label className="block text-xs font-bold text-slate-900 dark:text-slate-100 dark:text-slate-200 uppercase tracking-widest mb-1.5">Your Name *</label>
                     <input type="text" name="name" value={form.name} onChange={handleChange}
                       placeholder="Full Name"
                       className="w-full bg-slate-50 dark:bg-black/30 border border-slate-200 dark:border-white/10 rounded px-4 py-3 text-sm text-slate-900 dark:text-white outline-none focus:border-primary transition-colors" />
                   </div>
                   <div>
-                    <label className="block text-xs font-bold text-neutral-600 dark:text-gray-400 uppercase tracking-widest mb-1.5">Email Address</label>
+                    <label className="block text-xs font-bold text-slate-900 dark:text-slate-100 dark:text-slate-200 uppercase tracking-widest mb-1.5">Email Address</label>
                     <input type="email" name="email" value={form.email} onChange={handleChange}
                       placeholder="email@example.com"
                       className="w-full bg-slate-50 dark:bg-black/30 border border-slate-200 dark:border-white/10 rounded px-4 py-3 text-sm text-slate-900 dark:text-white outline-none focus:border-primary transition-colors" />
@@ -114,14 +114,14 @@ export default function EnquiryForm({ whatsAppNumber, compact = false }: Enquiry
                 </div>
 
                 <div>
-                  <label className="block text-xs font-bold text-neutral-600 dark:text-gray-400 uppercase tracking-widest mb-1.5">Phone Number (WhatsApp preferred) *</label>
+                  <label className="block text-xs font-bold text-slate-900 dark:text-slate-100 dark:text-slate-200 uppercase tracking-widest mb-1.5">Phone Number (WhatsApp preferred) *</label>
                   <input type="tel" name="phone" value={form.phone} onChange={handleChange}
                     placeholder="+91 XXXXX XXXXX"
                     className="w-full bg-slate-50 dark:bg-black/30 border border-slate-200 dark:border-white/10 rounded px-4 py-3 text-sm text-slate-900 dark:text-white outline-none focus:border-primary transition-colors" />
                 </div>
 
                 <div>
-                  <label className="block text-xs font-bold text-neutral-600 dark:text-gray-400 uppercase tracking-widest mb-1.5">Message / Enquiry Details *</label>
+                  <label className="block text-xs font-bold text-slate-900 dark:text-slate-100 dark:text-slate-200 uppercase tracking-widest mb-1.5">Message / Enquiry Details *</label>
                   <textarea name="message" value={form.message} onChange={handleChange} rows={4}
                     placeholder="Tell us what you are looking for — saree type, quantity, occasion, budget..."
                     className="w-full bg-slate-50 dark:bg-black/30 border border-slate-200 dark:border-white/10 rounded px-4 py-3 text-sm text-slate-900 dark:text-white outline-none focus:border-primary transition-colors resize-none" />

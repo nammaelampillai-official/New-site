@@ -130,8 +130,8 @@ export default function PagesManager({ initialPages }: { initialPages: CustomPag
       {/* Header */}
       <div className="flex items-center justify-between">
         <div>
-          <h1 className="font-serif text-3xl text-slate-800 font-bold">Custom Pages CMS</h1>
-          <p className="text-slate-500 text-sm mt-1">
+          <h1 className="font-serif text-3xl text-slate-950 dark:text-white font-bold">Custom Pages CMS</h1>
+          <p className="text-slate-950 dark:text-white dark:text-slate-200 text-sm mt-1">
             Create and publish custom information pages (e.g. Terms, Privacy, Custom Events) to the storefront.
           </p>
         </div>
@@ -172,8 +172,8 @@ export default function PagesManager({ initialPages }: { initialPages: CustomPag
             ) : (
               pages.map((p) => (
                 <tr key={p.id} className="hover:bg-slate-50/50 transition-colors">
-                  <td className="p-4 pl-6 font-semibold text-slate-800">{p.title}</td>
-                  <td className="p-4 font-mono text-xs text-slate-500">/{p.slug}</td>
+                  <td className="p-4 pl-6 font-semibold text-slate-950 dark:text-white">{p.title}</td>
+                  <td className="p-4 font-mono text-xs text-slate-950 dark:text-white dark:text-slate-200">/{p.slug}</td>
                   <td className="p-4">
                     <span
                       className={`inline-flex items-center px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider ${
@@ -203,7 +203,7 @@ export default function PagesManager({ initialPages }: { initialPages: CustomPag
                     <Link
                       href={`/${p.slug}`}
                       target="_blank"
-                      className="inline-flex items-center justify-center p-1.5 bg-slate-100 text-slate-600 rounded hover:bg-slate-200 hover:text-slate-800 transition-all"
+                      className="inline-flex items-center justify-center p-1.5 bg-slate-100 text-slate-900 dark:text-slate-100 rounded hover:bg-slate-200 hover:text-slate-950 dark:text-white transition-all"
                       title="View Page"
                     >
                       <Eye className="w-4 h-4" />
@@ -235,11 +235,11 @@ export default function PagesManager({ initialPages }: { initialPages: CustomPag
         <div className="fixed inset-0 bg-black/60 z-50 flex items-center justify-center p-4 overflow-y-auto">
           <div className="bg-white rounded-xl shadow-2xl w-full max-w-4xl p-6 space-y-4 my-8 relative max-h-[90vh] overflow-y-auto">
             <div className="flex items-center justify-between border-b border-slate-100 pb-3">
-              <h3 className="font-serif text-xl font-bold text-slate-800">
+              <h3 className="font-serif text-xl font-bold text-slate-950 dark:text-white">
                 {editing ? "Edit Custom Page" : "Create Custom Page"}
               </h3>
               <button onClick={() => setShowForm(false)}>
-                <X className="w-5 h-5 text-slate-400 hover:text-slate-600" />
+                <X className="w-5 h-5 text-slate-400 hover:text-slate-900 dark:text-slate-100" />
               </button>
             </div>
 
@@ -281,7 +281,7 @@ export default function PagesManager({ initialPages }: { initialPages: CustomPag
                     required
                   />
                   <span className="text-[10px] text-slate-400 mt-1 block">
-                    Your page will live at: <strong className="text-slate-500">nammaelampillai.com/{form.slug || "your-slug"}</strong>
+                    Your page will live at: <strong className="text-slate-950 dark:text-white dark:text-slate-200">nammaelampillai.com/{form.slug || "your-slug"}</strong>
                   </span>
                 </div>
 
@@ -321,7 +321,7 @@ export default function PagesManager({ initialPages }: { initialPages: CustomPag
                       className="w-4 h-4 text-primary focus:ring-primary border-slate-350 rounded"
                     />
                     <div>
-                      <span className="text-slate-800 text-xs font-bold uppercase tracking-wider block">
+                      <span className="text-slate-950 dark:text-white text-xs font-bold uppercase tracking-wider block">
                         Publish Immediately
                       </span>
                       <span className="text-[10px] text-slate-400">Make it visible on the website right away</span>
@@ -336,7 +336,7 @@ export default function PagesManager({ initialPages }: { initialPages: CustomPag
                       className="w-4 h-4 text-primary focus:ring-primary border-slate-350 rounded"
                     />
                     <div>
-                      <span className="text-slate-800 text-xs font-bold uppercase tracking-wider block">
+                      <span className="text-slate-950 dark:text-white text-xs font-bold uppercase tracking-wider block">
                         Display in Navbar
                       </span>
                       <span className="text-[10px] text-slate-400">Add link dynamically to top navigation bar</span>
@@ -410,7 +410,7 @@ export default function PagesManager({ initialPages }: { initialPages: CustomPag
               <button
                 type="button"
                 onClick={() => setShowForm(false)}
-                className="px-5 py-2.5 border border-slate-200 rounded-sm text-slate-500 font-bold text-xs uppercase tracking-widest hover:bg-slate-50 transition-all"
+                className="px-5 py-2.5 border border-slate-200 rounded-sm text-slate-950 dark:text-white dark:text-slate-200 font-bold text-xs uppercase tracking-widest hover:bg-slate-50 transition-all"
               >
                 Cancel
               </button>

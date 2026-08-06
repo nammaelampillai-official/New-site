@@ -43,6 +43,15 @@
       "showFAQ": true,
       "showSocialHub": true,
       "showGallery": true
+    },
+    "themeCustomization": {
+      "primaryColor": "#F472B6",
+      "primaryDarkColor": "#DB2777",
+      "lightBgColor": "#FFF1F2",
+      "darkBgColor": "#0A0A0A",
+      "textColor": "#831843",
+      "darkTextColor": "#FFFFFF",
+      "customPageColors": {}
     }
   },
   "products": [
@@ -338,12 +347,12 @@
         }
       ],
       "total": 15200,
-      "status": "confirmed",
+      "status": "out_for_delivery",
       "shippingMethod": "standard",
       "paymentMethod": "cod",
       "id": "NE-1784697456338-992",
       "createdAt": "2026-07-22T05:17:36.338Z",
-      "updatedAt": "2026-07-22T05:17:36.338Z"
+      "updatedAt": "2026-08-06T10:21:59.020Z"
     }
   ],
   "blogs": [],

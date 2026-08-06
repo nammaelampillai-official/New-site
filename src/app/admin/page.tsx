@@ -48,8 +48,8 @@ export default async function AdminDashboard() {
     <div className="space-y-8 font-sans">
       <div className="flex justify-between items-center">
         <div>
-          <h1 className="font-serif text-3xl text-slate-800 font-bold">Dashboard</h1>
-          <p className="text-slate-500 text-sm mt-1">Real-time statistics and overview of your luxury showroom.</p>
+          <h1 className="font-serif text-3xl text-slate-950 dark:text-white font-bold">Dashboard</h1>
+          <p className="text-slate-950 dark:text-white dark:text-slate-200 text-sm mt-1">Real-time statistics and overview of your luxury showroom.</p>
         </div>
       </div>
 
@@ -57,26 +57,26 @@ export default async function AdminDashboard() {
       <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
         <div className="bg-white p-6 rounded-xl border border-slate-200 shadow-sm flex flex-col justify-between">
           <span className="text-slate-400 text-xs font-bold uppercase tracking-wider">Total Catalog</span>
-          <h3 className="font-serif text-4xl text-slate-800 font-bold mt-2">{totalProducts}</h3>
-          <span className="text-slate-500 text-xs mt-2 font-medium">Saree designs on record</span>
+          <h3 className="font-serif text-4xl text-slate-950 dark:text-white font-bold mt-2">{totalProducts}</h3>
+          <span className="text-slate-950 dark:text-white dark:text-slate-200 text-xs mt-2 font-medium">Saree designs on record</span>
         </div>
 
         <div className="bg-white p-6 rounded-xl border border-slate-200 shadow-sm flex flex-col justify-between">
           <span className="text-slate-400 text-xs font-bold uppercase tracking-wider">Live & Dispatching</span>
           <h3 className="font-serif text-4xl text-emerald-600 font-bold mt-2">{liveProducts}</h3>
-          <span className="text-slate-500 text-xs mt-2 font-medium">Active on the storefront</span>
+          <span className="text-slate-950 dark:text-white dark:text-slate-200 text-xs mt-2 font-medium">Active on the storefront</span>
         </div>
 
         <div className="bg-white p-6 rounded-xl border border-slate-200 shadow-sm flex flex-col justify-between">
           <span className="text-slate-400 text-xs font-bold uppercase tracking-wider">Trending Masterpieces</span>
           <h3 className="font-serif text-4xl text-primary font-bold mt-2">{trendingProducts}</h3>
-          <span className="text-slate-500 text-xs mt-2 font-medium">Highlight-rich designs</span>
+          <span className="text-slate-950 dark:text-white dark:text-slate-200 text-xs mt-2 font-medium">Highlight-rich designs</span>
         </div>
 
         <div className="bg-white p-6 rounded-xl border border-slate-200 shadow-sm flex flex-col justify-between">
           <span className="text-slate-400 text-xs font-bold uppercase tracking-wider">Exclusive Signatures</span>
           <h3 className="font-serif text-4xl text-[#4A0E1B] dark:text-rose-800 font-bold mt-2">{exclusiveProducts}</h3>
-          <span className="text-slate-500 text-xs mt-2 font-medium">Limited signature weaving</span>
+          <span className="text-slate-950 dark:text-white dark:text-slate-200 text-xs mt-2 font-medium">Limited signature weaving</span>
         </div>
       </div>
 
@@ -86,8 +86,8 @@ export default async function AdminDashboard() {
         {/* Heritage Section Editor */}
         <div className="xl:col-span-2 bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
           <div className="p-6 border-b border-slate-100">
-            <h3 className="font-serif text-xl text-slate-800 font-bold">Heritage & History Page Editor</h3>
-            <p className="text-slate-500 text-xs mt-1">Directly control all introductory text, stories, and counters displayed on the &quot;Our Heritage&quot; page and the homepage background segment.</p>
+            <h3 className="font-serif text-xl text-slate-950 dark:text-white font-bold">Heritage & History Page Editor</h3>
+            <p className="text-slate-950 dark:text-white dark:text-slate-200 text-xs mt-1">Directly control all introductory text, stories, and counters displayed on the &quot;Our Heritage&quot; page and the homepage background segment.</p>
           </div>
           
           <form action={handleHeritageSubmit} className="p-6 space-y-6">
@@ -98,7 +98,7 @@ export default async function AdminDashboard() {
                   type="text" 
                   name="title"
                   defaultValue={db.heritageContent.title}
-                  className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+                  className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
                   required
                 />
               </div>
@@ -108,7 +108,7 @@ export default async function AdminDashboard() {
                   type="text" 
                   name="titleHighlight"
                   defaultValue={db.heritageContent.titleHighlight}
-                  className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+                  className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
                   required
                 />
               </div>
@@ -120,7 +120,7 @@ export default async function AdminDashboard() {
                 name="intro"
                 rows={3}
                 defaultValue={db.heritageContent.intro}
-                className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary resize-none"
+                className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary resize-none"
                 required
               />
             </div>
@@ -132,7 +132,7 @@ export default async function AdminDashboard() {
                   name="paragraph1"
                   rows={4}
                   defaultValue={db.heritageContent.paragraphs[0]}
-                  className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary resize-none"
+                  className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary resize-none"
                   required
                 />
               </div>
@@ -142,7 +142,7 @@ export default async function AdminDashboard() {
                   name="paragraph2"
                   rows={4}
                   defaultValue={db.heritageContent.paragraphs[1]}
-                  className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary resize-none"
+                  className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary resize-none"
                 />
               </div>
             </div>
@@ -158,14 +158,14 @@ export default async function AdminDashboard() {
                     name="stat1Value"
                     placeholder="e.g. 500+" 
                     defaultValue={db.heritageStats[0]?.value}
-                    className="w-full bg-white border border-slate-200 rounded px-2 py-1 text-slate-800 text-sm outline-none mt-2 focus:border-primary"
+                    className="w-full bg-white border border-slate-200 rounded px-2 py-1 text-slate-950 dark:text-white text-sm outline-none mt-2 focus:border-primary"
                   />
                   <input 
                     type="text" 
                     name="stat1Label"
                     placeholder="e.g. Master Weavers" 
                     defaultValue={db.heritageStats[0]?.label}
-                    className="w-full bg-white border border-slate-200 rounded px-2 py-1 text-slate-600 text-xs outline-none mt-2 focus:border-primary"
+                    className="w-full bg-white border border-slate-200 rounded px-2 py-1 text-slate-900 dark:text-slate-100 text-xs outline-none mt-2 focus:border-primary"
                   />
                 </div>
 
@@ -176,14 +176,14 @@ export default async function AdminDashboard() {
                     name="stat2Value"
                     placeholder="e.g. 10k+" 
                     defaultValue={db.heritageStats[1]?.value}
-                    className="w-full bg-white border border-slate-200 rounded px-2 py-1 text-slate-800 text-sm outline-none mt-2 focus:border-primary"
+                    className="w-full bg-white border border-slate-200 rounded px-2 py-1 text-slate-950 dark:text-white text-sm outline-none mt-2 focus:border-primary"
                   />
                   <input 
                     type="text" 
                     name="stat2Label"
                     placeholder="e.g. Happy Brides" 
                     defaultValue={db.heritageStats[1]?.label}
-                    className="w-full bg-white border border-slate-200 rounded px-2 py-1 text-slate-600 text-xs outline-none mt-2 focus:border-primary"
+                    className="w-full bg-white border border-slate-200 rounded px-2 py-1 text-slate-900 dark:text-slate-100 text-xs outline-none mt-2 focus:border-primary"
                   />
                 </div>
 
@@ -194,14 +194,14 @@ export default async function AdminDashboard() {
                     name="stat3Value"
                     placeholder="e.g. 1964" 
                     defaultValue={db.heritageStats[2]?.value}
-                    className="w-full bg-white border border-slate-200 rounded px-2 py-1 text-slate-800 text-sm outline-none mt-2 focus:border-primary"
+                    className="w-full bg-white border border-slate-200 rounded px-2 py-1 text-slate-950 dark:text-white text-sm outline-none mt-2 focus:border-primary"
                   />
                   <input 
                     type="text" 
                     name="stat3Label"
                     placeholder="e.g. Established" 
                     defaultValue={db.heritageStats[2]?.label}
-                    className="w-full bg-white border border-slate-200 rounded px-2 py-1 text-slate-600 text-xs outline-none mt-2 focus:border-primary"
+                    className="w-full bg-white border border-slate-200 rounded px-2 py-1 text-slate-900 dark:text-slate-100 text-xs outline-none mt-2 focus:border-primary"
                   />
                 </div>
               </div>
@@ -220,28 +220,28 @@ export default async function AdminDashboard() {
 
         {/* Quick Actions Side Card */}
         <div className="bg-white p-6 rounded-xl border border-slate-200 shadow-sm h-fit">
-          <h3 className="font-serif text-lg text-slate-800 font-bold mb-4">Quick Management Actions</h3>
+          <h3 className="font-serif text-lg text-slate-950 dark:text-white font-bold mb-4">Quick Management Actions</h3>
           <ul className="space-y-3">
             <li>
-              <a href="/admin/products" className="flex justify-between items-center p-3 bg-slate-50 hover:bg-primary/5 rounded border border-slate-100 hover:border-primary/20 text-slate-700 hover:text-slate-800 transition-all font-semibold text-sm">
+              <a href="/admin/products" className="flex justify-between items-center p-3 bg-slate-50 hover:bg-primary/5 rounded border border-slate-100 hover:border-primary/20 text-slate-700 hover:text-slate-950 dark:text-white transition-all font-semibold text-sm">
                 <span>➕ Add a New Saree</span>
                 <span>→</span>
               </a>
             </li>
             <li>
-              <a href="/admin/banners" className="flex justify-between items-center p-3 bg-slate-50 hover:bg-primary/5 rounded border border-slate-100 hover:border-primary/20 text-slate-700 hover:text-slate-800 transition-all font-semibold text-sm">
+              <a href="/admin/banners" className="flex justify-between items-center p-3 bg-slate-50 hover:bg-primary/5 rounded border border-slate-100 hover:border-primary/20 text-slate-700 hover:text-slate-950 dark:text-white transition-all font-semibold text-sm">
                 <span>🎨 Edit Slideshow Banners</span>
                 <span>→</span>
               </a>
             </li>
             <li>
-              <a href="/admin/faqs" className="flex justify-between items-center p-3 bg-slate-50 hover:bg-primary/5 rounded border border-slate-100 hover:border-primary/20 text-slate-700 hover:text-slate-800 transition-all font-semibold text-sm">
+              <a href="/admin/faqs" className="flex justify-between items-center p-3 bg-slate-50 hover:bg-primary/5 rounded border border-slate-100 hover:border-primary/20 text-slate-700 hover:text-slate-950 dark:text-white transition-all font-semibold text-sm">
                 <span>💬 Edit Help & FAQs</span>
                 <span>→</span>
               </a>
             </li>
             <li>
-              <a href="/admin/settings" className="flex justify-between items-center p-3 bg-slate-50 hover:bg-primary/5 rounded border border-slate-100 hover:border-primary/20 text-slate-700 hover:text-slate-800 transition-all font-semibold text-sm">
+              <a href="/admin/settings" className="flex justify-between items-center p-3 bg-slate-50 hover:bg-primary/5 rounded border border-slate-100 hover:border-primary/20 text-slate-700 hover:text-slate-950 dark:text-white transition-all font-semibold text-sm">
                 <span>⚙️ Store & Social Links Settings</span>
                 <span>→</span>
               </a>

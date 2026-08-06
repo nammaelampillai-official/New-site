@@ -59,22 +59,22 @@ export default function Footer() {
           <div className="flex flex-col items-center text-center">
             <svg className="w-10 h-10 text-primary mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
             <h4 className="font-sans font-bold text-foreground dark:text-white text-sm uppercase tracking-widest mb-2">World Wide Delivery</h4>
-            <p className="font-serif text-neutral-500 dark:text-gray-500 text-xs">Offering world wide delivery with lowest pricing.</p>
+            <p className="font-serif text-slate-950 dark:text-white dark:text-slate-200 dark:text-slate-950 dark:text-white dark:text-slate-200 text-xs">Offering world wide delivery with lowest pricing.</p>
           </div>
           <div className="flex flex-col items-center text-center">
             <svg className="w-10 h-10 text-primary mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
             <h4 className="font-sans font-bold text-foreground dark:text-white text-sm uppercase tracking-widest mb-2">100% Assurance</h4>
-            <p className="font-serif text-neutral-500 dark:text-gray-500 text-xs">We assure 100% customer satisfaction.</p>
+            <p className="font-serif text-slate-950 dark:text-white dark:text-slate-200 dark:text-slate-950 dark:text-white dark:text-slate-200 text-xs">We assure 100% customer satisfaction.</p>
           </div>
           <div className="flex flex-col items-center text-center">
             <svg className="w-10 h-10 text-primary mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
             <h4 className="font-sans font-bold text-foreground dark:text-white text-sm uppercase tracking-widest mb-2">Top-notch Support</h4>
-            <p className="font-serif text-neutral-500 dark:text-gray-500 text-xs">We give support via Email and WhatsApp.</p>
+            <p className="font-serif text-slate-950 dark:text-white dark:text-slate-200 dark:text-slate-950 dark:text-white dark:text-slate-200 text-xs">We give support via Email and WhatsApp.</p>
           </div>
           <div className="flex flex-col items-center text-center">
             <svg className="w-10 h-10 text-primary mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
             <h4 className="font-sans font-bold text-foreground dark:text-white text-sm uppercase tracking-widest mb-2">Secure Payments</h4>
-            <p className="font-serif text-neutral-500 dark:text-gray-500 text-xs">We accept all Cards, Netbanking, UPI.</p>
+            <p className="font-serif text-slate-950 dark:text-white dark:text-slate-200 dark:text-slate-950 dark:text-white dark:text-slate-200 text-xs">We accept all Cards, Netbanking, UPI.</p>
           </div>
         </div>
 
@@ -90,7 +90,7 @@ export default function Footer() {
                 {firstLogoPart} <span className="font-sans font-light opacity-90">{restLogoPart}</span>
               </span>
             </Link>
-            <p className="font-sans text-neutral-500 dark:text-gray-500 text-sm leading-relaxed mb-6">
+            <p className="font-sans text-slate-950 dark:text-white dark:text-slate-200 dark:text-slate-950 dark:text-white dark:text-slate-200 text-sm leading-relaxed mb-6">
               Preserving the sacred art of silk weaving from the heart of Tamil Nadu. Luxury heritage sarees for the modern connoisseur.
             </p>
           </div>
@@ -98,7 +98,7 @@ export default function Footer() {
           {/* Explore */}
           <div>
             <h4 className="font-sans text-foreground dark:text-white uppercase tracking-widest text-sm mb-6">Explore</h4>
-            <ul className="space-y-4 font-sans text-sm text-neutral-600 dark:text-gray-400">
+            <ul className="space-y-4 font-sans text-sm text-slate-900 dark:text-slate-100 dark:text-slate-200">
               <li><Link href="/collections" className="hover:text-primary transition-colors luxury-click inline-block">Collections</Link></li>
               <li><Link href="/#trending" className="hover:text-primary transition-colors luxury-click inline-block">Trending</Link></li>
               <li><Link href="/#exclusives" className="hover:text-primary transition-colors luxury-click inline-block">Exclusives</Link></li>
@@ -109,7 +109,7 @@ export default function Footer() {
           {/* Support */}
           <div>
             <h4 className="font-sans text-foreground dark:text-white uppercase tracking-widest text-sm mb-6">Support</h4>
-            <ul className="space-y-4 font-sans text-sm text-neutral-600 dark:text-gray-400">
+            <ul className="space-y-4 font-sans text-sm text-slate-900 dark:text-slate-100 dark:text-slate-200">
               <li><Link href="/faq" className="hover:text-primary transition-colors luxury-click inline-block">FAQ</Link></li>
               <li><Link href="/collections" className="hover:text-primary transition-colors luxury-click inline-block">Track Order</Link></li>
               <li>
@@ -129,7 +129,7 @@ export default function Footer() {
           {/* Policies */}
           <div>
             <h4 className="font-sans text-foreground dark:text-white uppercase tracking-widest text-sm mb-6">Policies</h4>
-            <ul className="space-y-4 font-sans text-sm text-neutral-600 dark:text-gray-400">
+            <ul className="space-y-4 font-sans text-sm text-slate-900 dark:text-slate-100 dark:text-slate-200">
               <li><Link href="#" className="hover:text-primary transition-colors luxury-click inline-block">Shipping Policy</Link></li>
               <li><Link href="#" className="hover:text-primary transition-colors luxury-click inline-block">Returns & Exchanges</Link></li>
               <li><Link href="#" className="hover:text-primary transition-colors luxury-click inline-block">Privacy Policy</Link></li>
@@ -141,7 +141,7 @@ export default function Footer() {
       </div>
 
       <div className="max-w-7xl mx-auto px-6 pt-8 border-t border-black/10 dark:border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
-        <div className="text-neutral-500 dark:text-gray-600 font-sans text-xs uppercase tracking-widest">
+        <div className="text-slate-950 dark:text-white dark:text-slate-200 dark:text-slate-900 dark:text-slate-100 font-sans text-xs uppercase tracking-widest">
           {copyrightText}
         </div>
         <div className="flex gap-4">
@@ -151,7 +151,7 @@ export default function Footer() {
               href={social.href} 
               target="_blank" 
               rel="noopener noreferrer" 
-              className="text-neutral-500 dark:text-gray-500 hover:text-primary transition-colors text-xs uppercase tracking-widest luxury-click"
+              className="text-slate-950 dark:text-white dark:text-slate-200 dark:text-slate-950 dark:text-white dark:text-slate-200 hover:text-primary transition-colors text-xs uppercase tracking-widest luxury-click"
             >
               {social.label}
             </a>

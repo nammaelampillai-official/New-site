@@ -13,8 +13,8 @@ export default async function AdminProductsPage() {
   return (
     <div className="space-y-6 font-sans">
       <div>
-        <h1 className="font-serif text-3xl text-slate-800 font-bold">Manage Saree Designs</h1>
-        <p className="text-slate-500 text-sm mt-1">
+        <h1 className="font-serif text-3xl text-slate-950 dark:text-white font-bold">Manage Saree Designs</h1>
+        <p className="text-slate-950 dark:text-white dark:text-slate-200 text-sm mt-1">
           Add new catalog products, edit details, or change section visibilities in one place.
         </p>
       </div>

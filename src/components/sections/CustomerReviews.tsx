@@ -25,14 +25,14 @@ export default async function CustomerReviews() {
                   </svg>
                 ))}
               </div>
-              <p className="font-sans text-neutral-600 dark:text-gray-300 text-sm leading-relaxed mb-8 italic">
+              <p className="font-sans text-slate-900 dark:text-slate-100 dark:text-slate-100 text-sm leading-relaxed mb-8 italic">
                 &quot;{review.text}&quot;
               </p>
               <div>
                 <h4 className="font-serif text-foreground dark:text-white text-lg group-hover:text-primary transition-colors font-semibold">
                   {review.name}
                 </h4>
-                <p className="font-sans text-xs text-neutral-500 dark:text-gray-500 uppercase tracking-widest font-bold">
+                <p className="font-sans text-xs text-slate-950 dark:text-white dark:text-slate-200 dark:text-slate-950 dark:text-white dark:text-slate-200 uppercase tracking-widest font-bold">
                   {review.location}
                 </p>
               </div>

@@ -60,10 +60,10 @@ export default function ResellersCornerClient({ whatsAppNumber, resellersContent
             <h2 className="font-serif text-4xl md:text-5xl text-slate-900 dark:text-white mb-3 font-semibold">
               {content.title} <span className="text-primary italic font-light">{content.titleHighlight}</span>
             </h2>
-            <p className="font-sans text-xs md:text-sm text-neutral-450 dark:text-gray-400 mb-8 tracking-widest uppercase font-bold">
+            <p className="font-sans text-xs md:text-sm text-neutral-450 dark:text-slate-200 mb-8 tracking-widest uppercase font-bold">
               {content.subtitle}
             </p>
-            <p className="font-serif text-neutral-600 dark:text-gray-300 text-sm leading-relaxed mb-8 max-w-xl mx-auto lg:mx-0">
+            <p className="font-serif text-slate-900 dark:text-slate-100 dark:text-slate-100 text-sm leading-relaxed mb-8 max-w-xl mx-auto lg:mx-0">
               {content.description}
             </p>
 
@@ -75,7 +75,7 @@ export default function ResellersCornerClient({ whatsAppNumber, resellersContent
                   </div>
                   <div>
                     <h4 className="text-foreground dark:text-white font-sans font-bold text-lg mb-1">{item.title}</h4>
-                    <p className="text-neutral-600 dark:text-gray-400 font-serif text-sm leading-relaxed">{item.desc}</p>
+                    <p className="text-slate-900 dark:text-slate-100 dark:text-slate-200 font-serif text-sm leading-relaxed">{item.desc}</p>
                   </div>
                 </div>
               ))}
@@ -110,7 +110,7 @@ export default function ResellersCornerClient({ whatsAppNumber, resellersContent
                   </svg>
                 </div>
                 <h3 className="font-serif text-2xl text-foreground dark:text-white font-semibold">Welcome, Partner!</h3>
-                <p className="font-sans text-neutral-500 dark:text-gray-400 text-sm">You now have access to our exclusive wholesale rates.</p>
+                <p className="font-sans text-slate-950 dark:text-white dark:text-slate-200 dark:text-slate-200 text-sm">You now have access to our exclusive wholesale rates.</p>
 
                 <div className="space-y-3 text-left bg-white/60 dark:bg-black/30 rounded-xl p-5 border border-black/5 dark:border-white/10">
                   {[
@@ -120,7 +120,7 @@ export default function ResellersCornerClient({ whatsAppNumber, resellersContent
                     { label: "Cotton Silk (Min 30 pcs)", price: "₹2,400 / piece" },
                   ].map((item) => (
                     <div key={item.label} className="flex justify-between items-center text-sm font-sans border-b border-black/5 dark:border-white/5 pb-2 last:border-0 last:pb-0">
-                      <span className="text-neutral-700 dark:text-gray-300 font-medium">{item.label}</span>
+                      <span className="text-neutral-700 dark:text-slate-100 font-medium">{item.label}</span>
                       <span className="text-primary font-bold">{item.price}</span>
                     </div>
                   ))}
@@ -142,7 +142,7 @@ export default function ResellersCornerClient({ whatsAppNumber, resellersContent
                   </svg>
                 </div>
                 <h3 className="font-serif text-3xl text-foreground dark:text-white font-semibold">Wholesale Portal</h3>
-                <p className="font-sans text-neutral-600 dark:text-gray-400 text-sm max-w-xs mx-auto">
+                <p className="font-sans text-slate-900 dark:text-slate-100 dark:text-slate-200 text-sm max-w-xs mx-auto">
                   Login to view exclusive bulk pricing, minimum order quantities, and partner terms.
                 </p>
                 <button
@@ -177,12 +177,12 @@ export default function ResellersCornerClient({ whatsAppNumber, resellersContent
                 </svg>
               </div>
               <h3 className="font-serif text-2xl text-neutral-900 dark:text-white font-bold">Partner Login</h3>
-              <p className="text-neutral-500 text-xs mt-1 font-sans">Enter your wholesale access password</p>
+              <p className="text-slate-950 dark:text-white dark:text-slate-200 text-xs mt-1 font-sans">Enter your wholesale access password</p>
             </div>
 
             <form onSubmit={handleLogin} className="space-y-4">
               <div>
-                <label className="block text-xs font-bold text-neutral-600 dark:text-gray-400 uppercase tracking-widest mb-1.5">Password</label>
+                <label className="block text-xs font-bold text-slate-900 dark:text-slate-100 dark:text-slate-200 uppercase tracking-widest mb-1.5">Password</label>
                 <input
                   type="password"
                   value={inputPassword}

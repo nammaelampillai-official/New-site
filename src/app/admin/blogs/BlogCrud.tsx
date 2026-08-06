@@ -80,7 +80,7 @@ export default function BlogCrud({ initialBlogs }: { initialBlogs: Blog[] }) {
   return (
     <div className="space-y-6">
       <div className="flex flex-col md:flex-row justify-between items-center gap-4 bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
-        <span className="text-slate-600 text-sm">{blogs.length} blog post{blogs.length !== 1 ? "s" : ""} · {blogs.filter(b => b.isPublished).length} published</span>
+        <span className="text-slate-900 dark:text-slate-100 text-sm">{blogs.length} blog post{blogs.length !== 1 ? "s" : ""} · {blogs.filter(b => b.isPublished).length} published</span>
         <button onClick={openAdd} className="w-full md:w-auto flex items-center justify-center gap-2 px-5 py-3 bg-primary hover:bg-primary-dark text-black font-sans uppercase tracking-widest text-xs font-bold transition-all shadow rounded-sm">
           <Plus className="w-4 h-4" /> New Blog Post
         </button>
@@ -103,10 +103,10 @@ export default function BlogCrud({ initialBlogs }: { initialBlogs: Blog[] }) {
                   <div className="flex items-center gap-2 mb-1">
                     {blog.isPublished
                       ? <span className="flex items-center gap-1 text-[9px] bg-emerald-50 text-emerald-700 border border-emerald-200 px-2 py-0.5 rounded-full font-bold uppercase"><Eye className="w-2.5 h-2.5" /> Published</span>
-                      : <span className="flex items-center gap-1 text-[9px] bg-slate-100 text-slate-500 border border-slate-200 px-2 py-0.5 rounded-full font-bold uppercase"><EyeOff className="w-2.5 h-2.5" /> Draft</span>}
+                      : <span className="flex items-center gap-1 text-[9px] bg-slate-100 text-slate-950 dark:text-white dark:text-slate-200 border border-slate-200 px-2 py-0.5 rounded-full font-bold uppercase"><EyeOff className="w-2.5 h-2.5" /> Draft</span>}
                     {blog.tags.slice(0, 2).map(t => <span key={t} className="text-[9px] bg-primary/10 text-primary px-2 py-0.5 rounded-full font-bold">{t}</span>)}
                   </div>
-                  <h4 className="font-serif font-bold text-slate-800 line-clamp-1">{blog.title}</h4>
+                  <h4 className="font-serif font-bold text-slate-950 dark:text-white line-clamp-1">{blog.title}</h4>
                   <p className="text-slate-400 text-xs mt-0.5 line-clamp-1">{blog.excerpt}</p>
                   <p className="text-slate-300 text-[10px] mt-1 font-mono">/blogs/{blog.slug}</p>
                 </div>
@@ -127,7 +127,7 @@ export default function BlogCrud({ initialBlogs }: { initialBlogs: Blog[] }) {
           <div className="absolute inset-y-0 right-0 max-w-full flex pl-10">
             <div className="w-screen max-w-lg bg-white shadow-2xl border-l border-slate-200 flex flex-col">
               <div className="p-6 border-b border-slate-100 flex items-center justify-between">
-                <h3 className="font-serif text-xl text-slate-800 font-bold">{editing ? "Edit Blog Post" : "New Blog Post"}</h3>
+                <h3 className="font-serif text-xl text-slate-950 dark:text-white font-bold">{editing ? "Edit Blog Post" : "New Blog Post"}</h3>
                 <button onClick={() => setIsOpen(false)} className="p-2 hover:bg-slate-100 rounded text-slate-400"><X className="w-5 h-5" /></button>
               </div>
 
@@ -142,7 +142,7 @@ export default function BlogCrud({ initialBlogs }: { initialBlogs: Blog[] }) {
                 <div>
                   <label className="block text-slate-700 text-sm font-bold mb-2">Post Title *</label>
                   <input type="text" value={title} onChange={e => handleTitleChange(e.target.value)} required placeholder="e.g. The Art of Kanchipuram Silk Weaving"
-                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary" />
+                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary" />
                 </div>
 
                 <div>
@@ -155,31 +155,31 @@ export default function BlogCrud({ initialBlogs }: { initialBlogs: Blog[] }) {
                 <div>
                   <label className="block text-slate-700 text-sm font-bold mb-2">Short Excerpt</label>
                   <textarea rows={2} value={excerpt} onChange={e => setExcerpt(e.target.value)} placeholder="Brief description shown on blog cards..."
-                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary resize-none" />
+                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary resize-none" />
                 </div>
 
                 <div>
                   <label className="block text-slate-700 text-sm font-bold mb-2">Full Content</label>
                   <textarea rows={8} value={content} onChange={e => setContent(e.target.value)} placeholder="Write the full blog article here. Use double line breaks (Enter twice) to separate paragraphs."
-                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary resize-y font-sans leading-relaxed" />
+                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary resize-y font-sans leading-relaxed" />
                 </div>
 
                 <div>
                   <label className="block text-slate-700 text-sm font-bold mb-2">Cover Image Path</label>
                   <input type="text" value={image} onChange={e => setImage(e.target.value)} placeholder="/hero-saree.png"
-                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary" />
+                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary" />
                 </div>
 
                 <div className="grid grid-cols-2 gap-4">
                   <div>
                     <label className="block text-slate-700 text-sm font-bold mb-2">Author</label>
                     <input type="text" value={author} onChange={e => setAuthor(e.target.value)} placeholder="Author name"
-                      className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary" />
+                      className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary" />
                   </div>
                   <div>
                     <label className="block text-slate-700 text-sm font-bold mb-2">Tags (comma-separated)</label>
                     <input type="text" value={tags} onChange={e => setTags(e.target.value)} placeholder="Silk, Heritage, Bridal"
-                      className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary" />
+                      className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary" />
                   </div>
                 </div>
 

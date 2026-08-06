@@ -150,7 +150,7 @@ export default function ProductCrud({ initialProducts, categories }: ProductCrud
             placeholder="Search sarees by name or category..."
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
-            className="w-full bg-slate-50 border border-slate-200 rounded p-2.5 pl-10 text-slate-800 text-sm outline-none focus:border-primary"
+            className="w-full bg-slate-50 border border-slate-200 rounded p-2.5 pl-10 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
           />
         </div>
         <button
@@ -194,7 +194,7 @@ export default function ProductCrud({ initialProducts, categories }: ProductCrud
                           />
                         </div>
                         <div>
-                          <h4 className="font-serif font-bold text-slate-800">{product.name}</h4>
+                          <h4 className="font-serif font-bold text-slate-950 dark:text-white">{product.name}</h4>
                           <p className="text-slate-400 text-xs mt-1 truncate max-w-sm">{product.description || "No description provided."}</p>
                         </div>
                       </div>
@@ -271,12 +271,12 @@ export default function ProductCrud({ initialProducts, categories }: ProductCrud
               
               {/* Header */}
               <div className="p-6 border-b border-slate-100 flex items-center justify-between">
-                <h3 className="font-serif text-xl text-slate-800 font-bold">
+                <h3 className="font-serif text-xl text-slate-950 dark:text-white font-bold">
                   {editingProduct ? "Edit Saree Design" : "Add Saree Design"}
                 </h3>
                 <button
                   onClick={() => setIsOpen(false)}
-                  className="p-2 hover:bg-slate-100 rounded text-slate-400 hover:text-slate-600"
+                  className="p-2 hover:bg-slate-100 rounded text-slate-400 hover:text-slate-900 dark:text-slate-100"
                 >
                   <X className="w-5 h-5" />
                 </button>
@@ -309,7 +309,7 @@ export default function ProductCrud({ initialProducts, categories }: ProductCrud
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     placeholder="e.g. Varanasi Rust Orange Checked Saree VN90"
-                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
                     required
                   />
                 </div>
@@ -322,7 +322,7 @@ export default function ProductCrud({ initialProducts, categories }: ProductCrud
                       value={price}
                       onChange={(e) => setPrice(e.target.value)}
                       placeholder="e.g. 15200"
-                      className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+                      className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
                       required
                     />
                   </div>
@@ -331,7 +331,7 @@ export default function ProductCrud({ initialProducts, categories }: ProductCrud
                     <select
                       value={category}
                       onChange={(e) => setCategory(e.target.value)}
-                      className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+                      className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
                     >
                       {categories.map((cat) => (
                         <option key={cat} value={cat}>
@@ -345,7 +345,7 @@ export default function ProductCrud({ initialProducts, categories }: ProductCrud
                 {/* Price Range Slider */}
                 <div className="bg-slate-50 border border-slate-200 rounded-lg p-4 space-y-3">
                   <div className="flex justify-between items-center">
-                    <label className="text-slate-600 text-xs font-bold uppercase tracking-widest">Price Slider (₹500 – ₹1,00,000)</label>
+                    <label className="text-slate-900 dark:text-slate-100 text-xs font-bold uppercase tracking-widest">Price Slider (₹500 – ₹1,00,000)</label>
                     <span className="text-primary font-bold text-sm font-sans">
                       {Number(price) > 0
                         ? Number(price).toLocaleString("en-IN", { style: "currency", currency: "INR", maximumFractionDigits: 0 })
@@ -377,7 +377,7 @@ export default function ProductCrud({ initialProducts, categories }: ProductCrud
                     value={image}
                     onChange={(e) => setImage(e.target.value)}
                     placeholder="e.g. /hero-saree.png"
-                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
                   />
                   <span className="text-slate-400 text-[10px] mt-1 block">Default local asset path is `/hero-saree.png`</span>
                 </div>
@@ -389,7 +389,7 @@ export default function ProductCrud({ initialProducts, categories }: ProductCrud
                     value={badge}
                     onChange={(e) => setBadge(e.target.value)}
                     placeholder="e.g. LIVE, Today Dispatch, 1 of 50"
-                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
                   />
                 </div>
 
@@ -400,7 +400,7 @@ export default function ProductCrud({ initialProducts, categories }: ProductCrud
                     value={description}
                     onChange={(e) => setDescription(e.target.value)}
                     placeholder="Provide details about the thread work, weave style, zari type, weight, and delivery timeline."
-                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary resize-none"
+                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary resize-none"
                   />
                 </div>
 

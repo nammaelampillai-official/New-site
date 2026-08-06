@@ -97,7 +97,7 @@ export default function CategoryManager({ initialCategories }: CategoryManagerPr
     <div className="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden font-sans">
       <div className="p-6 border-b border-slate-100 flex items-center justify-between">
         <div>
-          <h3 className="font-serif text-lg text-slate-800 font-bold flex items-center gap-2">
+          <h3 className="font-serif text-lg text-slate-950 dark:text-white font-bold flex items-center gap-2">
             <Tag className="w-5 h-5 text-primary" /> Store Categories
           </h3>
           <p className="text-slate-400 text-xs mt-1">Add, update, or remove saree category labels. Changes reflect instantly across product forms and storefront filters.</p>
@@ -114,7 +114,7 @@ export default function CategoryManager({ initialCategories }: CategoryManagerPr
               placeholder="e.g. Art Silk, Organza Sarees, Wedding Collections..."
               value={newCategoryName}
               onChange={(e) => setNewCategoryName(e.target.value)}
-              className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+              className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
               disabled={loading}
               required
             />
@@ -135,7 +135,7 @@ export default function CategoryManager({ initialCategories }: CategoryManagerPr
 
         {/* Categories List */}
         <div className="border border-slate-100 rounded-lg overflow-hidden">
-          <table className="w-full text-left text-sm text-slate-600">
+          <table className="w-full text-left text-sm text-slate-900 dark:text-slate-100">
             <thead className="bg-slate-50 text-slate-700 text-xs uppercase tracking-wider font-bold">
               <tr>
                 <th className="p-4">Category Name</th>
@@ -152,13 +152,13 @@ export default function CategoryManager({ initialCategories }: CategoryManagerPr
               ) : (
                 categories.map((cat) => (
                   <tr key={cat.id} className="hover:bg-slate-50/50 transition-colors">
-                    <td className="p-4 font-medium text-slate-800">
+                    <td className="p-4 font-medium text-slate-950 dark:text-white">
                       {editingId === cat.id ? (
                         <input
                           type="text"
                           value={editingName}
                           onChange={(e) => setEditingName(e.target.value)}
-                          className="bg-slate-50 border border-slate-300 rounded px-2 py-1 text-sm text-slate-800 outline-none focus:border-primary"
+                          className="bg-slate-50 border border-slate-300 rounded px-2 py-1 text-sm text-slate-950 dark:text-white outline-none focus:border-primary"
                           autoFocus
                         />
                       ) : (

@@ -13,7 +13,7 @@ export default async function ShopByCategory() {
           <h2 className="font-serif text-4xl md:text-5xl text-foreground dark:text-white font-semibold">Shop by Category</h2>
           <div className="w-16 h-0.5 bg-primary mt-3"></div>
         </div>
-        <Link href="/collections" className="luxury-click text-neutral-500 hover:text-primary dark:text-gray-400 dark:hover:text-primary mt-6 md:mt-0 font-sans uppercase tracking-widest text-xs border-b border-black/10 dark:border-gray-800 hover:border-primary pb-1 transition-all font-semibold">
+        <Link href="/collections" className="luxury-click text-slate-950 dark:text-white dark:text-slate-200 hover:text-primary dark:text-slate-200 dark:hover:text-primary mt-6 md:mt-0 font-sans uppercase tracking-widest text-xs border-b border-black/10 dark:border-gray-800 hover:border-primary pb-1 transition-all font-semibold">
           View All Categories
         </Link>
       </div>

@@ -50,13 +50,13 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ slu
           <ArrowLeft className="w-4 h-4" /> Back to Journal
         </Link>
 
-        <p className="font-serif text-lg text-neutral-700 dark:text-gray-300 leading-relaxed mb-8 font-medium italic border-l-4 border-primary pl-5">
+        <p className="font-serif text-lg text-neutral-700 dark:text-slate-100 leading-relaxed mb-8 font-medium italic border-l-4 border-primary pl-5">
           {blog.excerpt}
         </p>
 
-        <div className="prose prose-lg dark:prose-invert max-w-none font-sans leading-relaxed text-neutral-700 dark:text-gray-300 space-y-4">
+        <div className="prose prose-lg dark:prose-invert max-w-none font-sans leading-relaxed text-neutral-700 dark:text-slate-100 space-y-4">
           {blog.content.split("\n\n").map((para, idx) => (
-            <p key={idx} className="text-base leading-[1.8] text-neutral-600 dark:text-gray-400">{para}</p>
+            <p key={idx} className="text-base leading-[1.8] text-slate-900 dark:text-slate-100 dark:text-slate-200">{para}</p>
           ))}
         </div>
 

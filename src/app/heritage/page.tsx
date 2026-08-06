@@ -17,10 +17,10 @@ export default async function HeritagePage() {
             <span className="text-primary font-sans tracking-[0.3em] uppercase text-xs mb-4 inline-block font-bold">Established 1964</span>
             <h1 className="font-serif text-5xl md:text-7xl text-foreground dark:text-white mb-8 leading-tight">
               {title} <br />
-              <span className="italic text-neutral-500 dark:text-gray-400">{titleHighlight}</span>
+              <span className="italic text-slate-950 dark:text-white dark:text-slate-200 dark:text-slate-200">{titleHighlight}</span>
             </h1>
-            <div className="space-y-6 font-sans text-neutral-600 dark:text-gray-300 text-lg leading-relaxed">
-              <p className="font-semibold text-neutral-800 dark:text-white">
+            <div className="space-y-6 font-sans text-slate-900 dark:text-slate-100 dark:text-slate-100 text-lg leading-relaxed">
+              <p className="font-semibold text-slate-950 dark:text-white dark:text-white">
                 {intro}
               </p>
               {paragraphs.map((para, i) => (
@@ -42,7 +42,7 @@ export default async function HeritagePage() {
           {stats.map((stat) => (
             <div key={stat.id}>
               <h3 className="font-serif text-5xl text-primary mb-2 font-bold">{stat.value}</h3>
-              <p className="font-sans text-neutral-500 dark:text-gray-400 uppercase tracking-widest text-sm font-semibold">{stat.label}</p>
+              <p className="font-sans text-slate-950 dark:text-white dark:text-slate-200 dark:text-slate-200 uppercase tracking-widest text-sm font-semibold">{stat.label}</p>
             </div>
           ))}
         </div>

@@ -51,34 +51,34 @@ export default function SuperAdminShield({ children }: { children: React.ReactNo
 
   if (!isAuthenticated) {
     return (
-      <div className="min-h-screen bg-slate-950 flex flex-col items-center justify-center p-6 relative overflow-hidden font-sans">
+      <div className="min-h-screen bg-white flex flex-col items-center justify-center p-6 relative overflow-hidden font-sans">
         
         {/* Abstract background silk/smoke elements */}
         <div className="absolute top-[-20%] left-[-20%] w-[60%] h-[60%] bg-primary/10 rounded-full blur-[150px] pointer-events-none"></div>
-        <div className="absolute bottom-[-20%] right-[-20%] w-[60%] h-[60%] bg-red-900/15 rounded-full blur-[150px] pointer-events-none"></div>
+        <div className="absolute bottom-[-20%] right-[-20%] w-[60%] h-[60%] bg-amber-600/10 rounded-full blur-[150px] pointer-events-none"></div>
 
         {/* Lock Card Container */}
-        <div className="max-w-md w-full bg-slate-900/40 border border-white/10 backdrop-blur-xl p-8 md:p-10 rounded-2xl shadow-2xl flex flex-col items-center text-center relative z-10 hover:shadow-primary/5 transition-shadow duration-500">
+        <div className="max-w-md w-full bg-slate-50 border border-slate-200 p-8 md:p-10 rounded-2xl shadow-xl flex flex-col items-center text-center relative z-10 hover:shadow-primary/10 transition-shadow duration-500">
           
           {/* Logo Crest */}
           <div className="w-16 h-16 rounded-full bg-gradient-to-tr from-primary to-primary-dark flex items-center justify-center text-slate-950 font-serif font-bold text-2xl mb-6 shadow-lg shadow-primary/20 animate-pulse">
             இ
           </div>
 
-          <span className="text-[10px] text-primary tracking-[0.4em] uppercase font-bold mb-2">
+          <span className="text-[10px] text-primary-dark tracking-[0.4em] uppercase font-bold mb-2">
             Secure Crypt Shield
           </span>
-          <h1 className="font-serif text-3xl text-white mb-2 font-bold tracking-wide">
+          <h1 className="font-serif text-3xl text-slate-900 mb-2 font-bold tracking-wide">
             Super Admin Portal
           </h1>
-          <p className="text-slate-400 text-xs leading-relaxed mb-8 max-w-xs mx-auto">
+          <p className="text-slate-500 text-xs leading-relaxed mb-8 max-w-xs mx-auto">
             This dashboard contains master configurations. Please input your secure decryption key to access weaving records.
           </p>
 
           {/* Form */}
           <form onSubmit={handleLogin} className="w-full space-y-5">
             {error && (
-              <div className="p-3.5 bg-red-950/30 border border-red-500/20 text-red-400 text-xs rounded-sm font-semibold flex items-center gap-2 text-left">
+              <div className="p-3.5 bg-red-50 border border-red-200 text-red-600 text-xs rounded-sm font-semibold flex items-center gap-2 text-left">
                 <Lock className="w-4 h-4 text-red-500 shrink-0" />
                 <span>{error}</span>
               </div>
@@ -91,13 +91,13 @@ export default function SuperAdminShield({ children }: { children: React.ReactNo
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 disabled={loading}
-                className="w-full bg-black/40 border border-white/10 rounded-sm p-4 pr-12 text-white text-sm outline-none focus:border-primary placeholder:text-slate-600 transition-colors"
+                className="w-full bg-white border border-slate-300 rounded-sm p-4 pr-12 text-slate-900 text-sm outline-none focus:border-primary placeholder:text-slate-400 transition-colors shadow-sm"
                 required
               />
               <button
                 type="button"
                 onClick={() => setShowPassword(!showPassword)}
-                className="absolute right-4 top-1/2 -translate-y-1/2 text-slate-500 hover:text-white"
+                className="absolute right-4 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-700"
                 disabled={loading}
               >
                 {showPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
@@ -124,14 +124,14 @@ export default function SuperAdminShield({ children }: { children: React.ReactNo
           {/* Back link */}
           <Link 
             href="/" 
-            className="mt-8 flex items-center gap-2 text-slate-500 hover:text-white text-xs uppercase tracking-widest transition-colors font-bold"
+            className="mt-8 flex items-center gap-2 text-slate-500 hover:text-primary-dark text-xs uppercase tracking-widest transition-colors font-bold"
           >
             <ArrowLeft className="w-3.5 h-3.5" /> Back to Storefront
           </Link>
         </div>
 
         {/* Hints footnote */}
-        <p className="text-[10px] text-slate-600 mt-6 tracking-wide">
+        <p className="text-[10px] text-slate-400 mt-6 tracking-wide">
           Protected by Namma Elampillai Super Shield • Est. 1964
         </p>
       </div>
@@ -143,15 +143,15 @@ export default function SuperAdminShield({ children }: { children: React.ReactNo
     <>
       {children}
       {/* Floating dynamic status indicator */}
-      <div className="fixed bottom-4 right-4 z-40 bg-slate-900 border border-primary/30 py-2 px-4 rounded-full shadow-lg flex items-center gap-2">
+      <div className="fixed bottom-4 right-4 z-40 bg-white border border-slate-200 py-2 px-4 rounded-full shadow-lg flex items-center gap-2">
         <span className="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
         <ShieldCheck className="w-4 h-4 text-primary" />
-        <span className="text-[10px] text-white tracking-widest uppercase font-bold font-sans">
+        <span className="text-[10px] text-slate-800 tracking-widest uppercase font-bold font-sans">
           Super Admin Active
         </span>
         <button
           onClick={handleLogout}
-          className="ml-3 border-l border-white/10 pl-3 text-[10px] text-red-400 hover:text-red-300 tracking-widest uppercase font-bold font-sans transition-colors"
+          className="ml-3 border-l border-slate-200 pl-3 text-[10px] text-red-500 hover:text-red-700 tracking-widest uppercase font-bold font-sans transition-colors"
         >
           Lock
         </button>

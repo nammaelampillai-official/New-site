@@ -60,9 +60,9 @@ function OrderRow({ order, onUpdate }: { order: Order; onUpdate: (id: string, st
             <Package className="w-5 h-5 text-primary" />
           </div>
           <div>
-            <p className="font-serif font-bold text-slate-800 text-sm">{order.customerName}</p>
+            <p className="font-serif font-bold text-slate-950 dark:text-white text-sm">{order.customerName}</p>
             <p className="text-slate-400 text-xs font-mono">{order.id}</p>
-            <p className="text-slate-500 text-xs mt-0.5">{new Date(order.createdAt).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" })}</p>
+            <p className="text-slate-950 dark:text-white dark:text-slate-200 text-xs mt-0.5">{new Date(order.createdAt).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" })}</p>
           </div>
         </div>
         <div className="flex items-center gap-4">
@@ -82,15 +82,15 @@ function OrderRow({ order, onUpdate }: { order: Order; onUpdate: (id: string, st
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
             <div className="flex items-start gap-2 text-sm">
               <Mail className="w-4 h-4 text-slate-400 mt-0.5 shrink-0" />
-              <div><p className="text-slate-500 text-xs">Email</p><p className="text-slate-800 font-medium">{order.customerEmail || "—"}</p></div>
+              <div><p className="text-slate-950 dark:text-white dark:text-slate-200 text-xs">Email</p><p className="text-slate-950 dark:text-white font-medium">{order.customerEmail || "—"}</p></div>
             </div>
             <div className="flex items-start gap-2 text-sm">
               <Phone className="w-4 h-4 text-slate-400 mt-0.5 shrink-0" />
-              <div><p className="text-slate-500 text-xs">Phone</p><p className="text-slate-800 font-medium">{order.customerPhone}</p></div>
+              <div><p className="text-slate-950 dark:text-white dark:text-slate-200 text-xs">Phone</p><p className="text-slate-950 dark:text-white font-medium">{order.customerPhone}</p></div>
             </div>
             <div className="flex items-start gap-2 text-sm">
               <MapPin className="w-4 h-4 text-slate-400 mt-0.5 shrink-0" />
-              <div><p className="text-slate-500 text-xs">Address</p><p className="text-slate-800 font-medium">{order.address}{order.city ? `, ${order.city}` : ""}</p></div>
+              <div><p className="text-slate-950 dark:text-white dark:text-slate-200 text-xs">Address</p><p className="text-slate-950 dark:text-white font-medium">{order.address}{order.city ? `, ${order.city}` : ""}</p></div>
             </div>
           </div>
 
@@ -99,7 +99,7 @@ function OrderRow({ order, onUpdate }: { order: Order; onUpdate: (id: string, st
             {order.items.map((item, i) => (
               <div key={i} className="flex items-center justify-between px-4 py-2.5 border-b border-slate-200 last:border-0">
                 <span className="text-slate-700 text-sm">{item.name} <span className="text-slate-400">×{item.quantity}</span></span>
-                <span className="font-bold text-slate-800 text-sm">₹{(item.price * item.quantity).toLocaleString("en-IN")}</span>
+                <span className="font-bold text-slate-950 dark:text-white text-sm">₹{(item.price * item.quantity).toLocaleString("en-IN")}</span>
               </div>
             ))}
             <div className="flex justify-between px-4 py-3 bg-white border-t-2 border-primary/30">
@@ -110,11 +110,11 @@ function OrderRow({ order, onUpdate }: { order: Order; onUpdate: (id: string, st
 
           {/* Status update */}
           <div className="flex flex-col md:flex-row items-start md:items-center gap-3">
-            <span className="text-slate-600 text-sm font-bold whitespace-nowrap">Update Status:</span>
+            <span className="text-slate-900 dark:text-slate-100 text-sm font-bold whitespace-nowrap">Update Status:</span>
             <div className="flex flex-wrap gap-2">
               {STATUS_OPTIONS.map((opt) => (
                 <button key={opt.value} disabled={isPending || localStatus === opt.value} onClick={() => handleStatusChange(opt.value)}
-                  className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold border transition-all disabled:opacity-50 ${localStatus === opt.value ? "border-primary bg-primary/10 text-primary" : "border-slate-200 hover:border-primary hover:text-primary text-slate-600"}`}>
+                  className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold border transition-all disabled:opacity-50 ${localStatus === opt.value ? "border-primary bg-primary/10 text-primary" : "border-slate-200 hover:border-primary hover:text-primary text-slate-900 dark:text-slate-100"}`}>
                   {opt.icon} {opt.label}
                 </button>
               ))}
@@ -143,7 +143,7 @@ export default function OrderManager({ initialOrders }: { initialOrders: Order[]
       <div className="flex flex-wrap gap-2 bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
         {([{ value: "all", label: "All Orders" }, ...STATUS_OPTIONS] as Array<{ value: string; label: string; color?: string; icon?: React.ReactNode }>).map((opt) => (
           <button key={opt.value} onClick={() => setFilter(opt.value)}
-            className={`px-4 py-1.5 rounded-full text-xs font-bold transition-all ${filter === opt.value ? "bg-primary text-black shadow" : "bg-slate-100 text-slate-600 hover:bg-slate-200"}`}>
+            className={`px-4 py-1.5 rounded-full text-xs font-bold transition-all ${filter === opt.value ? "bg-primary text-black shadow" : "bg-slate-100 text-slate-900 dark:text-slate-100 hover:bg-slate-200"}`}>
             {opt.label}
             {opt.value !== "all" && <span className="ml-1.5 opacity-60">({orders.filter(o => o.status === opt.value).length})</span>}
             {opt.value === "all" && <span className="ml-1.5 opacity-60">({orders.length})</span>}

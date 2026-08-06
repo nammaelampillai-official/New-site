@@ -37,6 +37,14 @@ export function ThemeInjector() {
           root.style.setProperty("--background", theme.darkBgColor);
         }
 
+        // Apply text color overrides if configured
+        if (theme.textColor && !root.classList.contains("dark")) {
+          root.style.setProperty("--foreground", theme.textColor);
+        }
+        if (theme.darkTextColor && root.classList.contains("dark")) {
+          root.style.setProperty("--foreground", theme.darkTextColor);
+        }
+
         // Page-specific color override check
         if (theme.customPageColors && pathname) {
           const currentPath = pathname.replace(/^\//, "") || "home";

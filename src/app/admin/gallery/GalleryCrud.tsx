@@ -87,7 +87,7 @@ export default function GalleryCrud({ initialItems }: { initialItems: GalleryIte
       <div className="flex flex-col md:flex-row justify-between items-center gap-4 bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
         <div className="flex items-center gap-3">
           <Images className="w-5 h-5 text-primary" />
-          <span className="text-slate-600 text-sm font-medium">{items.length} gallery item{items.length !== 1 ? "s" : ""}</span>
+          <span className="text-slate-900 dark:text-slate-100 text-sm font-medium">{items.length} gallery item{items.length !== 1 ? "s" : ""}</span>
         </div>
         <button
           onClick={openAdd}
@@ -128,7 +128,7 @@ export default function GalleryCrud({ initialItems }: { initialItems: GalleryIte
               </div>
               <div className="p-4 space-y-1">
                 <span className="text-[10px] font-bold uppercase tracking-widest text-primary">{item.category}</span>
-                <h4 className="font-serif text-slate-800 font-bold text-sm line-clamp-1">{item.title}</h4>
+                <h4 className="font-serif text-slate-950 dark:text-white font-bold text-sm line-clamp-1">{item.title}</h4>
                 <p className="text-slate-400 text-[11px] line-clamp-2 leading-relaxed">{item.desc}</p>
                 <span className="text-[9px] text-slate-300 font-mono block pt-1">{item.gridSpan}</span>
               </div>
@@ -145,10 +145,10 @@ export default function GalleryCrud({ initialItems }: { initialItems: GalleryIte
             <div className="w-screen max-w-md bg-white shadow-2xl border-l border-slate-200 flex flex-col">
               {/* Panel header */}
               <div className="p-6 border-b border-slate-100 flex items-center justify-between">
-                <h3 className="font-serif text-xl text-slate-800 font-bold">
+                <h3 className="font-serif text-xl text-slate-950 dark:text-white font-bold">
                   {editing ? "Edit Gallery Item" : "Add Gallery Image"}
                 </h3>
-                <button onClick={() => setIsOpen(false)} className="p-2 hover:bg-slate-100 rounded text-slate-400 hover:text-slate-600">
+                <button onClick={() => setIsOpen(false)} className="p-2 hover:bg-slate-100 rounded text-slate-400 hover:text-slate-900 dark:text-slate-100">
                   <X className="w-5 h-5" />
                 </button>
               </div>
@@ -167,7 +167,7 @@ export default function GalleryCrud({ initialItems }: { initialItems: GalleryIte
                   <input
                     type="text" value={title} onChange={(e) => setTitle(e.target.value)} required
                     placeholder="e.g. Pure Gold Zari Closeup"
-                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
                   />
                 </div>
 
@@ -176,7 +176,7 @@ export default function GalleryCrud({ initialItems }: { initialItems: GalleryIte
                   <input
                     type="text" value={category} onChange={(e) => setCategory(e.target.value)} required
                     placeholder="e.g. Material Craft, Heritage Process, Drape Artistry"
-                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
                   />
                   <span className="text-slate-400 text-[10px] mt-1 block">This becomes a filter tab in the gallery slideshow.</span>
                 </div>
@@ -186,7 +186,7 @@ export default function GalleryCrud({ initialItems }: { initialItems: GalleryIte
                   <input
                     type="text" value={image} onChange={(e) => setImage(e.target.value)}
                     placeholder="e.g. /hero-saree.png or https://..."
-                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
                   />
                   {image && (
                     <div className="mt-2 relative h-24 w-full rounded overflow-hidden border border-slate-200">
@@ -200,7 +200,7 @@ export default function GalleryCrud({ initialItems }: { initialItems: GalleryIte
                   <textarea
                     rows={3} value={desc} onChange={(e) => setDesc(e.target.value)}
                     placeholder="Describe the craftsmanship, materials, or story behind this image."
-                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary resize-none"
+                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary resize-none"
                   />
                 </div>
 
@@ -208,7 +208,7 @@ export default function GalleryCrud({ initialItems }: { initialItems: GalleryIte
                   <label className="block text-slate-700 text-sm font-bold mb-2">Grid Layout Size</label>
                   <select
                     value={gridSpan} onChange={(e) => setGridSpan(e.target.value)}
-                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
                   >
                     {GRID_SPAN_OPTIONS.map((opt) => (
                       <option key={opt.value} value={opt.value}>{opt.label}</option>

@@ -69,13 +69,13 @@ export default function LiveCollections({ products, whatsAppNumber }: LiveCollec
                 </div>
                 
                 <div className="p-5 flex flex-col flex-1">
-                  <h3 className="font-sans text-sm text-neutral-700 dark:text-gray-300 mb-2 leading-relaxed flex-1 group-hover:text-primary dark:group-hover:text-white transition-colors">
+                  <h3 className="font-sans text-sm text-neutral-700 dark:text-slate-100 mb-2 leading-relaxed flex-1 group-hover:text-primary dark:group-hover:text-white transition-colors">
                     {product.name}
                   </h3>
                   
                   <div className="mt-4 flex flex-col gap-2">
                     <div className="flex justify-between items-center">
-                      <span className="text-[10px] text-neutral-400 dark:text-neutral-500 font-sans tracking-wide">Single Weave Price</span>
+                      <span className="text-[10px] text-neutral-400 dark:text-slate-950 dark:text-white dark:text-slate-200 font-sans tracking-wide">Single Weave Price</span>
                       <span className="font-sans text-foreground dark:text-white font-black text-lg">
                         {formattedPrice}
                       </span>

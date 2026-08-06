@@ -36,7 +36,7 @@ export default function FAQ() {
       <div className="max-w-4xl mx-auto px-6">
         <div className="text-center mb-16">
           <h2 className="font-serif text-4xl md:text-5xl text-foreground dark:text-white mb-4 font-semibold">Frequently Asked Questions</h2>
-          <p className="font-sans text-neutral-600 dark:text-gray-400">Everything you need to know about our heritage weaves.</p>
+          <p className="font-sans text-slate-900 dark:text-slate-100 dark:text-slate-200">Everything you need to know about our heritage weaves.</p>
         </div>
 
         <div className="space-y-4">
@@ -54,7 +54,7 @@ export default function FAQ() {
               <div 
                 className={`transition-all duration-500 ease-in-out ${openIndex === index ? 'max-h-48 opacity-100' : 'max-h-0 opacity-0'}`}
               >
-                <p className="p-6 pt-0 font-sans text-neutral-600 dark:text-gray-400 text-sm leading-relaxed border-t border-black/5 dark:border-white/5 mx-6">
+                <p className="p-6 pt-0 font-sans text-slate-900 dark:text-slate-100 dark:text-slate-200 text-sm leading-relaxed border-t border-black/5 dark:border-white/5 mx-6">
                   {faq.a}
                 </p>
               </div>

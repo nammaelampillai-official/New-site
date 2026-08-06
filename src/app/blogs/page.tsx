@@ -22,7 +22,7 @@ export default async function BlogsListPage() {
           <span className="text-primary font-sans tracking-[0.3em] text-xs uppercase font-bold block mb-3">Stories & Heritage</span>
           <h1 className="font-serif text-5xl md:text-6xl text-foreground dark:text-white font-semibold mb-4">Our Journal</h1>
           <div className="w-16 h-0.5 bg-primary mx-auto mb-5"></div>
-          <p className="text-neutral-600 dark:text-gray-400 max-w-xl mx-auto font-sans text-sm md:text-base">
+          <p className="text-slate-900 dark:text-slate-100 dark:text-slate-200 max-w-xl mx-auto font-sans text-sm md:text-base">
             Stories of silk, heritage, craft, and the artisans behind every masterpiece.
           </p>
         </div>
@@ -67,7 +67,7 @@ export default async function BlogsListPage() {
                     <span>· {blog.author}</span>
                   </div>
                   <h2 className="font-serif text-xl font-bold text-foreground dark:text-white mb-3 group-hover:text-primary transition-colors line-clamp-2">{blog.title}</h2>
-                  <p className="text-neutral-500 text-sm leading-relaxed line-clamp-3 flex-1">{blog.excerpt}</p>
+                  <p className="text-slate-950 dark:text-white dark:text-slate-200 text-sm leading-relaxed line-clamp-3 flex-1">{blog.excerpt}</p>
                   <div className="mt-5 flex items-center gap-1.5 text-primary text-xs font-bold uppercase tracking-widest group-hover:gap-3 transition-all">
                     Read Article <ArrowRight className="w-3.5 h-3.5" />
                   </div>

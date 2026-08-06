@@ -112,7 +112,7 @@ export default function CollectionsClient({ products, categories, whatsAppNumber
           Our Collections
         </h1>
         <div className="w-16 h-0.5 bg-primary mb-6"></div>
-        <p className="font-sans text-neutral-600 dark:text-gray-400 max-w-2xl text-base md:text-lg leading-relaxed">
+        <p className="font-sans text-slate-900 dark:text-slate-100 dark:text-slate-200 max-w-2xl text-base md:text-lg leading-relaxed">
           Step into our active digital showroom. Choose a category from the panel to filter, or browse our entire handloom catalog below.
         </p>
       </div>
@@ -136,7 +136,7 @@ export default function CollectionsClient({ products, categories, whatsAppNumber
             <div className="space-y-2">
               <button 
                 onClick={() => setSelectedCategory("all")}
-                className={`w-full flex justify-between items-center text-sm py-2 px-3 rounded transition-all text-left font-medium ${selectedCategory === "all" ? 'bg-primary text-black font-bold' : 'text-neutral-600 dark:text-gray-300 hover:bg-black/5 dark:hover:bg-white/5'}`}
+                className={`w-full flex justify-between items-center text-sm py-2 px-3 rounded transition-all text-left font-medium ${selectedCategory === "all" ? 'bg-primary text-black font-bold' : 'text-slate-900 dark:text-slate-100 dark:text-slate-100 hover:bg-black/5 dark:hover:bg-white/5'}`}
               >
                 <span>All Weaves</span>
                 <span className="text-xs opacity-75">({products.length})</span>
@@ -145,7 +145,7 @@ export default function CollectionsClient({ products, categories, whatsAppNumber
                 <button 
                   key={cat.id} 
                   onClick={() => setSelectedCategory(cat.name)}
-                  className={`w-full flex justify-between items-center text-sm py-2 px-3 rounded transition-all text-left font-medium ${selectedCategory === cat.name ? 'bg-primary text-black font-bold' : 'text-neutral-600 dark:text-gray-300 hover:bg-black/5 dark:hover:bg-white/5'}`}
+                  className={`w-full flex justify-between items-center text-sm py-2 px-3 rounded transition-all text-left font-medium ${selectedCategory === cat.name ? 'bg-primary text-black font-bold' : 'text-slate-900 dark:text-slate-100 dark:text-slate-100 hover:bg-black/5 dark:hover:bg-white/5'}`}
                 >
                   <span>{cat.name}</span>
                   <span className="text-xs opacity-75">({getCategoryCount(cat.name)})</span>
@@ -169,7 +169,7 @@ export default function CollectionsClient({ products, categories, whatsAppNumber
                 <button 
                   key={range.value} 
                   onClick={() => setSelectedPriceRange(range.value)}
-                  className={`w-full flex items-center gap-3 text-sm py-2 px-3 rounded transition-all text-left font-medium ${selectedPriceRange === range.value ? 'bg-primary text-black font-bold shadow-sm' : 'text-neutral-600 dark:text-gray-300 hover:bg-black/5 dark:hover:bg-white/5'}`}
+                  className={`w-full flex items-center gap-3 text-sm py-2 px-3 rounded transition-all text-left font-medium ${selectedPriceRange === range.value ? 'bg-primary text-black font-bold shadow-sm' : 'text-slate-900 dark:text-slate-100 dark:text-slate-100 hover:bg-black/5 dark:hover:bg-white/5'}`}
                 >
                   {selectedPriceRange === range.value && <Check className="w-3.5 h-3.5 shrink-0" />}
                   <span>{range.label}</span>
@@ -192,7 +192,7 @@ export default function CollectionsClient({ products, categories, whatsAppNumber
                 <button 
                   key={sortOption.value} 
                   onClick={() => setSortBy(sortOption.value)}
-                  className={`w-full flex items-center gap-3 text-sm py-2 px-3 rounded transition-all text-left font-medium ${sortBy === sortOption.value ? 'bg-primary text-black font-bold shadow-sm' : 'text-neutral-600 dark:text-gray-300 hover:bg-black/5 dark:hover:bg-white/5'}`}
+                  className={`w-full flex items-center gap-3 text-sm py-2 px-3 rounded transition-all text-left font-medium ${sortBy === sortOption.value ? 'bg-primary text-black font-bold shadow-sm' : 'text-slate-900 dark:text-slate-100 dark:text-slate-100 hover:bg-black/5 dark:hover:bg-white/5'}`}
                 >
                   {sortBy === sortOption.value && <Check className="w-3.5 h-3.5 shrink-0" />}
                   <span>{sortOption.label}</span>
@@ -215,7 +215,7 @@ export default function CollectionsClient({ products, categories, whatsAppNumber
             <div className="text-center py-24 bg-silk/10 border border-dashed border-black/10 dark:border-white/10 rounded-xl">
               <span className="text-4xl">🏷️</span>
               <h3 className="font-serif text-2xl font-bold text-foreground dark:text-white mt-4 mb-2">No Weaves Match Selection</h3>
-              <p className="font-sans text-neutral-500 dark:text-gray-400 text-sm max-w-sm mx-auto mb-6">
+              <p className="font-sans text-slate-950 dark:text-white dark:text-slate-200 dark:text-slate-200 text-sm max-w-sm mx-auto mb-6">
                 We couldn&apos;t find any sarees matching your active price range or category filters. Try expanding your search.
               </p>
               <button 
@@ -251,17 +251,17 @@ export default function CollectionsClient({ products, categories, whatsAppNumber
                     
                     <div className="p-5 flex flex-col flex-1">
                       <span className="text-[10px] text-primary tracking-widest font-sans uppercase font-bold mb-1">{product.category}</span>
-                      <h3 className="font-sans text-sm text-neutral-800 dark:text-gray-200 mb-2 leading-relaxed flex-1 group-hover:text-primary dark:group-hover:text-white transition-colors">
+                      <h3 className="font-sans text-sm text-slate-950 dark:text-white dark:text-gray-200 mb-2 leading-relaxed flex-1 group-hover:text-primary dark:group-hover:text-white transition-colors">
                         {product.name}
                       </h3>
                       
                       {product.description && (
-                        <p className="text-xs text-neutral-500 dark:text-gray-400 line-clamp-2 leading-relaxed mb-4">{product.description}</p>
+                        <p className="text-xs text-slate-950 dark:text-white dark:text-slate-200 dark:text-slate-200 line-clamp-2 leading-relaxed mb-4">{product.description}</p>
                       )}
 
                       <div className="mt-4 flex flex-col gap-2">
                         <div className="flex justify-between items-center mb-1">
-                          <span className="text-[10px] text-neutral-400 dark:text-neutral-500 font-sans tracking-wide">Pure Handloom Price</span>
+                          <span className="text-[10px] text-neutral-400 dark:text-slate-950 dark:text-white dark:text-slate-200 font-sans tracking-wide">Pure Handloom Price</span>
                           <span className="font-sans text-foreground dark:text-white font-black text-lg">
                             {formattedPrice}
                           </span>
@@ -325,7 +325,7 @@ export default function CollectionsClient({ products, categories, whatsAppNumber
                   <div className="space-y-1">
                     <button 
                       onClick={() => { setSelectedCategory("all"); setIsMobileFilterOpen(false); }}
-                      className={`w-full text-left text-sm py-2 px-3 rounded ${selectedCategory === "all" ? 'bg-primary text-black font-bold' : 'text-neutral-600 dark:text-gray-300'}`}
+                      className={`w-full text-left text-sm py-2 px-3 rounded ${selectedCategory === "all" ? 'bg-primary text-black font-bold' : 'text-slate-900 dark:text-slate-100 dark:text-slate-100'}`}
                     >
                       All Weaves ({products.length})
                     </button>
@@ -333,7 +333,7 @@ export default function CollectionsClient({ products, categories, whatsAppNumber
                       <button 
                         key={cat.id} 
                         onClick={() => { setSelectedCategory(cat.name); setIsMobileFilterOpen(false); }}
-                        className={`w-full text-left text-sm py-2 px-3 rounded ${selectedCategory === cat.name ? 'bg-primary text-black font-bold' : 'text-neutral-600 dark:text-gray-300'}`}
+                        className={`w-full text-left text-sm py-2 px-3 rounded ${selectedCategory === cat.name ? 'bg-primary text-black font-bold' : 'text-slate-900 dark:text-slate-100 dark:text-slate-100'}`}
                       >
                         {cat.name} ({getCategoryCount(cat.name)})
                       </button>
@@ -354,7 +354,7 @@ export default function CollectionsClient({ products, categories, whatsAppNumber
                       <button 
                         key={range.value} 
                         onClick={() => { setSelectedPriceRange(range.value); setIsMobileFilterOpen(false); }}
-                        className={`w-full text-left text-sm py-2 px-3 rounded ${selectedPriceRange === range.value ? 'bg-primary text-black font-bold' : 'text-neutral-600 dark:text-gray-300'}`}
+                        className={`w-full text-left text-sm py-2 px-3 rounded ${selectedPriceRange === range.value ? 'bg-primary text-black font-bold' : 'text-slate-900 dark:text-slate-100 dark:text-slate-100'}`}
                       >
                         {range.label}
                       </button>
@@ -374,7 +374,7 @@ export default function CollectionsClient({ products, categories, whatsAppNumber
                       <button 
                         key={sortOption.value} 
                         onClick={() => { setSortBy(sortOption.value); setIsMobileFilterOpen(false); }}
-                        className={`w-full text-left text-sm py-2 px-3 rounded ${sortBy === sortOption.value ? 'bg-primary text-black font-bold' : 'text-neutral-600 dark:text-gray-300'}`}
+                        className={`w-full text-left text-sm py-2 px-3 rounded ${sortBy === sortOption.value ? 'bg-primary text-black font-bold' : 'text-slate-900 dark:text-slate-100 dark:text-slate-100'}`}
                       >
                         {sortOption.label}
                       </button>

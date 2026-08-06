@@ -31,12 +31,12 @@ export default function NammaElampillaiExclusives({ products, whatsAppNumber }: 
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary/10 blur-[120px] rounded-full pointer-events-none z-0"></div>
       
       <div className="max-w-7xl mx-auto px-6 relative z-10 flex flex-col items-center text-center">
-        <span className="text-neutral-500 dark:text-white/50 font-sans tracking-[0.3em] uppercase text-xs mb-4 font-bold">Signature Weaves</span>
+        <span className="text-slate-950 dark:text-white dark:text-slate-200 dark:text-white/50 font-sans tracking-[0.3em] uppercase text-xs mb-4 font-bold">Signature Weaves</span>
         <h2 className="font-serif text-4xl md:text-6xl lg:text-7xl exclusive-title-gradient mb-4 font-black uppercase tracking-wide">
           Namma Elampillai <span className="text-primary italic font-light capitalize">Exclusives</span>
         </h2>
         <div className="w-16 h-0.5 bg-primary mx-auto mb-8"></div>
-        <p className="font-sans text-neutral-600 dark:text-gray-300 max-w-2xl text-lg mb-12">
+        <p className="font-sans text-slate-900 dark:text-slate-100 dark:text-slate-100 max-w-2xl text-lg mb-12">
           Each piece is marked with its unique weave number (e.g., &apos;1 of 50&apos;), signifying its rarity and value. These exclusive sarees are the culmination of our master weavers&apos; lifetimes of experience, featuring innovative motifs and unparalleled silk quality.
         </p>
 

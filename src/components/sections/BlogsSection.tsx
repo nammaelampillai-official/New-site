@@ -59,7 +59,7 @@ export default function BlogsSection({ blogs, limit = 3 }: BlogsSectionProps) {
 
               {/* Content */}
               <div className="p-6 flex flex-col flex-1">
-                <div className="flex items-center gap-3 text-[10px] text-neutral-400 dark:text-gray-500 font-sans mb-3">
+                <div className="flex items-center gap-3 text-[10px] text-neutral-400 dark:text-slate-950 dark:text-white dark:text-slate-200 font-sans mb-3">
                   <span className="flex items-center gap-1"><Calendar className="w-3 h-3" />{new Date(blog.createdAt).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" })}</span>
                   <span>·</span>
                   <span>{blog.author}</span>
@@ -69,7 +69,7 @@ export default function BlogsSection({ blogs, limit = 3 }: BlogsSectionProps) {
                   {blog.title}
                 </h3>
 
-                <p className="text-neutral-500 dark:text-gray-400 text-sm font-sans leading-relaxed line-clamp-3 flex-1">
+                <p className="text-slate-950 dark:text-white dark:text-slate-200 dark:text-slate-200 text-sm font-sans leading-relaxed line-clamp-3 flex-1">
                   {blog.excerpt}
                 </p>
 

@@ -60,7 +60,7 @@ export default function MarqueeManager({ initialMarquees }: { initialMarquees: M
     <div className="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden font-sans">
       <div className="p-6 border-b border-slate-100 flex items-center justify-between">
         <div>
-          <h3 className="font-serif text-lg text-slate-800 font-bold flex items-center gap-2">
+          <h3 className="font-serif text-lg text-slate-950 dark:text-white font-bold flex items-center gap-2">
             <Megaphone className="w-5 h-5 text-primary" /> Scrolling Marquee Banners
           </h3>
           <p className="text-slate-400 text-xs mt-1">Configure announcement banners flitting across the top header marquee. Add as many items as you want!</p>
@@ -93,7 +93,7 @@ export default function MarqueeManager({ initialMarquees }: { initialMarquees: M
                 value={m.label}
                 onChange={(e) => handleTextChange(idx, e.target.value)}
                 placeholder="Enter marquee announcement..."
-                className="flex-1 bg-white border border-slate-200 rounded px-3 py-2 text-sm text-slate-800 outline-none focus:border-primary"
+                className="flex-1 bg-white border border-slate-200 rounded px-3 py-2 text-sm text-slate-950 dark:text-white outline-none focus:border-primary"
               />
               <button
                 type="button"
@@ -115,7 +115,7 @@ export default function MarqueeManager({ initialMarquees }: { initialMarquees: M
             value={newLabel}
             onChange={(e) => setNewLabel(e.target.value)}
             onKeyDown={(e) => { if (e.key === 'Enter') { e.preventDefault(); handleAdd(); } }}
-            className="flex-1 bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+            className="flex-1 bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
           />
           <button
             type="button"

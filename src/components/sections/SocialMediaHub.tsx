@@ -73,7 +73,7 @@ export default function SocialMediaHub({ instagram, facebook, youtube, twitter, 
           <span className="text-primary font-sans tracking-[0.3em] text-xs uppercase font-bold block mb-2">Connect With Us</span>
           <h2 className="font-serif text-4xl md:text-5xl text-foreground dark:text-white font-semibold mb-3">Follow Our Journey</h2>
           <div className="w-16 h-0.5 bg-primary mx-auto mb-4"></div>
-          <p className="text-neutral-500 dark:text-gray-400 text-sm max-w-lg mx-auto font-sans">
+          <p className="text-slate-950 dark:text-white dark:text-slate-200 dark:text-slate-200 text-sm max-w-lg mx-auto font-sans">
             Stay connected with Namma Elampillai across all platforms for the latest collections, weaving stories, and exclusive offers.
           </p>
         </div>
@@ -99,7 +99,7 @@ export default function SocialMediaHub({ instagram, facebook, youtube, twitter, 
 
                 <h3 className="font-serif text-xl font-bold text-foreground dark:text-white mb-1">{social.name}</h3>
                 <p className="text-primary text-xs font-bold font-sans tracking-widest mb-2">{social.handle}</p>
-                <p className="text-neutral-500 dark:text-gray-400 text-xs font-sans leading-relaxed">{social.desc}</p>
+                <p className="text-slate-950 dark:text-white dark:text-slate-200 dark:text-slate-200 text-xs font-sans leading-relaxed">{social.desc}</p>
 
                 <div className={`mt-5 py-2 px-4 rounded-full bg-gradient-to-r ${social.gradient} text-white text-[10px] font-bold uppercase tracking-widest text-center opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0`}>
                   Follow Now →

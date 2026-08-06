@@ -9,6 +9,8 @@ interface ThemeCustomization {
   primaryDarkColor?: string;
   lightBgColor?: string;
   darkBgColor?: string;
+  textColor?: string;
+  darkTextColor?: string;
   customPageColors?: Record<string, { primary?: string; bg?: string }>;
 }
 
@@ -20,6 +22,7 @@ const PRESET_PALETTES = [
   { name: "Rose Gold", primary: "#E0A96D", primaryDark: "#C48A4E" },
   { name: "Royal Purple", primary: "#7C3AED", primaryDark: "#6D28D9" },
   { name: "Sunset Orange", primary: "#EA580C", primaryDark: "#C2410C" },
+  { name: "Blush Pink", primary: "#F472B6", primaryDark: "#DB2777", lightBg: "#FFF1F2", text: "#831843" },
 ];
 
 export default function ThemeSettingsManager({ initialTheme }: { initialTheme?: ThemeCustomization }) {
@@ -28,6 +31,8 @@ export default function ThemeSettingsManager({ initialTheme }: { initialTheme?: 
     primaryDarkColor: initialTheme?.primaryDarkColor || "#B5952F",
     lightBgColor: initialTheme?.lightBgColor || "#FFFFFF",
     darkBgColor: initialTheme?.darkBgColor || "#0A0A0A",
+    textColor: initialTheme?.textColor || "#1A1A1A",
+    darkTextColor: initialTheme?.darkTextColor || "#FFFFFF",
     customPageColors: initialTheme?.customPageColors || {},
   });
 
@@ -43,6 +48,8 @@ export default function ThemeSettingsManager({ initialTheme }: { initialTheme?: 
       ...form,
       primaryColor: preset.primary,
       primaryDarkColor: preset.primaryDark,
+      ...(preset.lightBg ? { lightBgColor: preset.lightBg } : {}),
+      ...(preset.text ? { textColor: preset.text } : {}),
     });
   };
 
@@ -89,7 +96,7 @@ export default function ThemeSettingsManager({ initialTheme }: { initialTheme?: 
     <div className="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden font-sans">
       <div className="p-6 border-b border-slate-100 flex items-center justify-between">
         <div>
-          <h3 className="font-serif text-lg text-slate-800 font-bold flex items-center gap-2">
+          <h3 className="font-serif text-lg text-slate-950 dark:text-white font-bold flex items-center gap-2">
             <Palette className="w-5 h-5 text-primary" /> Full Website Theme & Page Color Customizer
           </h3>
           <p className="text-slate-400 text-xs mt-1">
@@ -126,7 +133,7 @@ export default function ThemeSettingsManager({ initialTheme }: { initialTheme?: 
                   <span className="w-5 h-5 rounded-full border border-black/10" style={{ background: preset.primary }} />
                   <span className="w-5 h-5 rounded-full border border-black/10" style={{ background: preset.primaryDark }} />
                 </div>
-                <span className="text-xs font-bold text-slate-800">{preset.name}</span>
+                <span className="text-xs font-bold text-slate-950 dark:text-white">{preset.name}</span>
               </button>
             ))}
           </div>
@@ -136,7 +143,7 @@ export default function ThemeSettingsManager({ initialTheme }: { initialTheme?: 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 border-t border-slate-100 pt-4">
           <div>
             <label className="block text-slate-700 text-xs font-bold uppercase tracking-wider mb-2">
-              Primary Accent Color (Buttons, Borders, Highlights)
+              Primary Accent Color (Buttons, Highlights)
             </label>
             <div className="flex gap-2">
               <input
@@ -149,7 +156,7 @@ export default function ThemeSettingsManager({ initialTheme }: { initialTheme?: 
                 type="text"
                 value={form.primaryColor}
                 onChange={(e) => setForm({ ...form, primaryColor: e.target.value })}
-                className="flex-1 bg-slate-50 border border-slate-200 rounded p-2.5 text-slate-800 text-sm font-mono outline-none focus:border-primary"
+                className="flex-1 bg-slate-50 border border-slate-200 rounded p-2.5 text-slate-900 text-sm font-mono outline-none focus:border-primary"
               />
             </div>
           </div>
@@ -169,8 +176,93 @@ export default function ThemeSettingsManager({ initialTheme }: { initialTheme?: 
                 type="text"
                 value={form.primaryDarkColor}
                 onChange={(e) => setForm({ ...form, primaryDarkColor: e.target.value })}
-                className="flex-1 bg-slate-50 border border-slate-200 rounded p-2.5 text-slate-800 text-sm font-mono outline-none focus:border-primary"
+                className="flex-1 bg-slate-50 border border-slate-200 rounded p-2.5 text-slate-900 text-sm font-mono outline-none focus:border-primary"
               />
+            </div>
+          </div>
+        </div>
+
+        {/* Base Background & Text Colors */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 border-t border-slate-100 pt-4">
+          <div className="space-y-4">
+            <div>
+              <label className="block text-slate-700 text-xs font-bold uppercase tracking-wider mb-2">
+                Website Background Color (Light Mode)
+              </label>
+              <div className="flex gap-2">
+                <input
+                  type="color"
+                  value={form.lightBgColor}
+                  onChange={(e) => setForm({ ...form, lightBgColor: e.target.value })}
+                  className="w-10 h-10 rounded cursor-pointer border border-slate-200"
+                />
+                <input
+                  type="text"
+                  value={form.lightBgColor}
+                  onChange={(e) => setForm({ ...form, lightBgColor: e.target.value })}
+                  className="flex-1 bg-slate-50 border border-slate-200 rounded p-2.5 text-slate-900 text-sm font-mono outline-none focus:border-primary"
+                />
+              </div>
+            </div>
+            <div>
+              <label className="block text-slate-700 text-xs font-bold uppercase tracking-wider mb-2">
+                Website Background Color (Dark Mode)
+              </label>
+              <div className="flex gap-2">
+                <input
+                  type="color"
+                  value={form.darkBgColor}
+                  onChange={(e) => setForm({ ...form, darkBgColor: e.target.value })}
+                  className="w-10 h-10 rounded cursor-pointer border border-slate-200"
+                />
+                <input
+                  type="text"
+                  value={form.darkBgColor}
+                  onChange={(e) => setForm({ ...form, darkBgColor: e.target.value })}
+                  className="flex-1 bg-slate-50 border border-slate-200 rounded p-2.5 text-slate-900 text-sm font-mono outline-none focus:border-primary"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div className="space-y-4">
+            <div>
+              <label className="block text-slate-700 text-xs font-bold uppercase tracking-wider mb-2">
+                Primary Text Color (Light Mode)
+              </label>
+              <div className="flex gap-2">
+                <input
+                  type="color"
+                  value={form.textColor}
+                  onChange={(e) => setForm({ ...form, textColor: e.target.value })}
+                  className="w-10 h-10 rounded cursor-pointer border border-slate-200"
+                />
+                <input
+                  type="text"
+                  value={form.textColor}
+                  onChange={(e) => setForm({ ...form, textColor: e.target.value })}
+                  className="flex-1 bg-slate-50 border border-slate-200 rounded p-2.5 text-slate-900 text-sm font-mono outline-none focus:border-primary"
+                />
+              </div>
+            </div>
+            <div>
+              <label className="block text-slate-700 text-xs font-bold uppercase tracking-wider mb-2">
+                Primary Text Color (Dark Mode)
+              </label>
+              <div className="flex gap-2">
+                <input
+                  type="color"
+                  value={form.darkTextColor}
+                  onChange={(e) => setForm({ ...form, darkTextColor: e.target.value })}
+                  className="w-10 h-10 rounded cursor-pointer border border-slate-200"
+                />
+                <input
+                  type="text"
+                  value={form.darkTextColor}
+                  onChange={(e) => setForm({ ...form, darkTextColor: e.target.value })}
+                  className="flex-1 bg-slate-50 border border-slate-200 rounded p-2.5 text-slate-900 text-sm font-mono outline-none focus:border-primary"
+                />
+              </div>
             </div>
           </div>
         </div>
@@ -178,8 +270,8 @@ export default function ThemeSettingsManager({ initialTheme }: { initialTheme?: 
         {/* Dedicated Per-Page Color Overrides */}
         <div className="space-y-4 border-t border-slate-100 pt-4">
           <div>
-            <h4 className="font-serif text-sm font-bold text-slate-800">Dedicated Per-Page Color Overrides</h4>
-            <p className="text-slate-400 text-xs mt-0.5">Customize theme colors for specific pages (e.g. <code className="text-slate-600 font-mono">about</code>, <code className="text-slate-600 font-mono">collections</code>, <code className="text-slate-600 font-mono">heritage</code>, <code className="text-slate-600 font-mono">faq</code>, or custom slugs).</p>
+            <h4 className="font-serif text-sm font-bold text-slate-950 dark:text-white">Dedicated Per-Page Color Overrides</h4>
+            <p className="text-slate-400 text-xs mt-0.5">Customize theme colors for specific pages (e.g. <code className="text-slate-900 dark:text-slate-100 font-mono">about</code>, <code className="text-slate-900 dark:text-slate-100 font-mono">collections</code>, <code className="text-slate-900 dark:text-slate-100 font-mono">heritage</code>, <code className="text-slate-900 dark:text-slate-100 font-mono">faq</code>, or custom slugs).</p>
           </div>
 
           {/* Add Page Override Row */}
@@ -189,10 +281,10 @@ export default function ThemeSettingsManager({ initialTheme }: { initialTheme?: 
               placeholder="Page slug (e.g. about, collections)"
               value={pageSlug}
               onChange={(e) => setPageSlug(e.target.value)}
-              className="bg-white border border-slate-200 rounded px-3 py-2 text-sm text-slate-800 outline-none focus:border-primary"
+              className="bg-white border border-slate-200 rounded px-3 py-2 text-sm text-slate-950 dark:text-white outline-none focus:border-primary"
             />
             <div className="flex items-center gap-2">
-              <label className="text-xs text-slate-500 font-semibold">Primary:</label>
+              <label className="text-xs text-slate-950 dark:text-white dark:text-slate-200 font-semibold">Primary:</label>
               <input
                 type="color"
                 value={pagePrimary}
@@ -207,7 +299,7 @@ export default function ThemeSettingsManager({ initialTheme }: { initialTheme?: 
               />
             </div>
             <div className="flex items-center gap-2">
-              <label className="text-xs text-slate-500 font-semibold">Bg:</label>
+              <label className="text-xs text-slate-950 dark:text-white dark:text-slate-200 font-semibold">Bg:</label>
               <input
                 type="color"
                 value={pageBg}
@@ -246,7 +338,7 @@ export default function ThemeSettingsManager({ initialTheme }: { initialTheme?: 
                 <tbody className="divide-y divide-slate-100">
                   {Object.entries(form.customPageColors).map(([slug, colors]) => (
                     <tr key={slug}>
-                      <td className="p-3 font-mono font-bold text-slate-800">/{slug}</td>
+                      <td className="p-3 font-mono font-bold text-slate-950 dark:text-white">/{slug}</td>
                       <td className="p-3 flex items-center gap-2">
                         <span className="w-4 h-4 rounded-full border border-black/10" style={{ background: colors.primary || form.primaryColor }} />
                         <span className="font-mono text-xs">{colors.primary || "Default"}</span>

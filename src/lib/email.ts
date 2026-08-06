@@ -60,9 +60,12 @@ async function brandHeader() {
   const primary = cfg.primaryColor || "#D4AF37";
   const bgStart = cfg.headerBgStart || "#4A0E1B";
   const bgEnd = cfg.headerBgEnd || "#8C132E";
+  const logo = cfg.emailLogoUrl || "";
+  const logoHtml = logo ? `<img src="${logo}" alt="${title}" style="height:48px;margin-bottom:12px;display:inline-block;" />` : "";
 
   return `
     <div style="background:linear-gradient(135deg,${bgStart},${bgEnd});padding:32px 24px;text-align:center;border-radius:12px 12px 0 0;">
+      ${logoHtml}
       <h1 style="color:${primary};font-family:Georgia,serif;font-size:28px;margin:0;letter-spacing:2px;">${title}</h1>
       <p style="color:${primary};opacity:0.8;margin:6px 0 0;font-size:12px;letter-spacing:3px;font-family:Arial,sans-serif;text-transform:uppercase;">${subtitle}</p>
     </div>`;

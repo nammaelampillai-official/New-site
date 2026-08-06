@@ -126,8 +126,8 @@ export default async function AdminSettingsPage() {
   return (
     <div className="space-y-8 font-sans pb-16">
       <div>
-        <h1 className="font-serif text-3xl text-slate-800 font-bold">Global Settings & Customization</h1>
-        <p className="text-slate-500 text-sm mt-1">
+        <h1 className="font-serif text-3xl text-slate-950 dark:text-white font-bold">Global Settings & Customization</h1>
+        <p className="text-slate-950 dark:text-white dark:text-slate-200 text-sm mt-1">
           Configure announce marquees, contact support channels, website section visibility flags, social accounts, website theme colors, and SMTP email profiles.
         </p>
       </div>
@@ -147,14 +147,14 @@ export default async function AdminSettingsPage() {
           <HelpCircle className="w-5 h-5" />
         </div>
         <div className="space-y-2 text-slate-700 text-xs">
-          <h4 className="font-bold text-slate-800 text-sm">Gmail SMTP Server Integration Guidelines</h4>
+          <h4 className="font-bold text-slate-950 dark:text-white text-sm">Gmail SMTP Server Integration Guidelines</h4>
           <p className="leading-relaxed">
             Transactional messages (enquiry notifications and order confirmations) use Google Mail. To permit transmission:
           </p>
           <ol className="list-decimal pl-4 space-y-1">
             <li>Ensure your target Gmail account has <strong className="text-amber-800">2-Step Verification</strong> enabled.</li>
-            <li>Go to: <strong className="text-slate-800">Google Account → Security → 2-Step Verification → App Passwords</strong>.</li>
-            <li>Generate a new App Password named <strong className="text-slate-800">"Mail"</strong>.</li>
+            <li>Go to: <strong className="text-slate-950 dark:text-white">Google Account → Security → 2-Step Verification → App Passwords</strong>.</li>
+            <li>Generate a new App Password named <strong className="text-slate-950 dark:text-white">"Mail"</strong>.</li>
             <li>Create or edit the file <strong className="font-mono text-slate-900 bg-slate-100 px-1 py-0.5 rounded">.env.local</strong> in the project root directory, and set:
               <br />
               <code className="font-mono bg-slate-100 text-amber-850 px-1 py-0.5 rounded block my-1">
@@ -174,7 +174,7 @@ export default async function AdminSettingsPage() {
           <div className="p-6 border-b border-slate-100 flex items-center gap-2">
             <SettingsIcon className="w-5 h-5 text-primary" />
             <div>
-              <h3 className="font-serif text-lg text-slate-800 font-bold">Brand & Contact Channels</h3>
+              <h3 className="font-serif text-lg text-slate-950 dark:text-white font-bold">Brand & Contact Channels</h3>
               <p className="text-slate-400 text-xs mt-0.5">Essential parameters including logo labels, WhatsApp support and enquiry email routing.</p>
             </div>
           </div>
@@ -185,7 +185,7 @@ export default async function AdminSettingsPage() {
                 type="text" 
                 name="logoText"
                 defaultValue={settings.logoText}
-                className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+                className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
                 required
               />
             </div>
@@ -196,7 +196,7 @@ export default async function AdminSettingsPage() {
                 name="whatsAppNumber"
                 defaultValue={settings.whatsAppNumber}
                 placeholder="e.g. 919025816997"
-                className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+                className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
                 required
               />
               <span className="text-[10px] text-slate-400 mt-1 block">Include country code without symbols (e.g. 91 for India)</span>
@@ -208,7 +208,7 @@ export default async function AdminSettingsPage() {
                 name="enquiryEmail"
                 defaultValue={settings.enquiryEmail || "info.nammaelampillai@gmail.com"}
                 placeholder="info.nammaelampillai@gmail.com"
-                className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+                className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
                 required
               />
               <span className="text-[10px] text-slate-400 mt-1 block">Receives notification of enquiries and purchases</span>
@@ -221,7 +221,7 @@ export default async function AdminSettingsPage() {
           <div className="p-6 border-b border-slate-100 flex items-center gap-2">
             <LayoutGrid className="w-5 h-5 text-primary" />
             <div>
-              <h3 className="font-serif text-lg text-slate-800 font-bold">Homepage Section Visibility</h3>
+              <h3 className="font-serif text-lg text-slate-950 dark:text-white font-bold">Homepage Section Visibility</h3>
               <p className="text-slate-400 text-xs mt-0.5">Toggle which blocks are displayed or hidden on the storefront landing page.</p>
             </div>
           </div>
@@ -234,7 +234,7 @@ export default async function AdminSettingsPage() {
                 className="w-4.5 h-4.5 text-primary focus:ring-primary border-slate-300 rounded"
               />
               <div>
-                <span className="text-slate-800 text-xs font-bold uppercase tracking-wider block">Resellers Section</span>
+                <span className="text-slate-950 dark:text-white text-xs font-bold uppercase tracking-wider block">Resellers Section</span>
                 <span className="text-[9px] text-slate-400">Wholesale corner block</span>
               </div>
             </label>
@@ -247,7 +247,7 @@ export default async function AdminSettingsPage() {
                 className="w-4.5 h-4.5 text-primary focus:ring-primary border-slate-300 rounded"
               />
               <div>
-                <span className="text-slate-800 text-xs font-bold uppercase tracking-wider block">Reviews Block</span>
+                <span className="text-slate-950 dark:text-white text-xs font-bold uppercase tracking-wider block">Reviews Block</span>
                 <span className="text-[9px] text-slate-400">Words of Grace slider</span>
               </div>
             </label>
@@ -260,7 +260,7 @@ export default async function AdminSettingsPage() {
                 className="w-4.5 h-4.5 text-primary focus:ring-primary border-slate-300 rounded"
               />
               <div>
-                <span className="text-slate-800 text-xs font-bold uppercase tracking-wider block">Journal Blogs</span>
+                <span className="text-slate-950 dark:text-white text-xs font-bold uppercase tracking-wider block">Journal Blogs</span>
                 <span className="text-[9px] text-slate-400">Stories from Loom list</span>
               </div>
             </label>
@@ -273,7 +273,7 @@ export default async function AdminSettingsPage() {
                 className="w-4.5 h-4.5 text-primary focus:ring-primary border-slate-300 rounded"
               />
               <div>
-                <span className="text-slate-800 text-xs font-bold uppercase tracking-wider block">Newsletter Banner</span>
+                <span className="text-slate-950 dark:text-white text-xs font-bold uppercase tracking-wider block">Newsletter Banner</span>
                 <span className="text-[9px] text-slate-400">Inner Circle subscriber block</span>
               </div>
             </label>
@@ -286,7 +286,7 @@ export default async function AdminSettingsPage() {
                 className="w-4.5 h-4.5 text-primary focus:ring-primary border-slate-300 rounded"
               />
               <div>
-                <span className="text-slate-800 text-xs font-bold uppercase tracking-wider block">FAQs Accordion</span>
+                <span className="text-slate-950 dark:text-white text-xs font-bold uppercase tracking-wider block">FAQs Accordion</span>
                 <span className="text-[9px] text-slate-400">Common customer questions</span>
               </div>
             </label>
@@ -299,7 +299,7 @@ export default async function AdminSettingsPage() {
                 className="w-4.5 h-4.5 text-primary focus:ring-primary border-slate-300 rounded"
               />
               <div>
-                <span className="text-slate-800 text-xs font-bold uppercase tracking-wider block">Social Media Hub</span>
+                <span className="text-slate-950 dark:text-white text-xs font-bold uppercase tracking-wider block">Social Media Hub</span>
                 <span className="text-[9px] text-slate-400">YouTube videoclips list</span>
               </div>
             </label>
@@ -312,7 +312,7 @@ export default async function AdminSettingsPage() {
                 className="w-4.5 h-4.5 text-primary focus:ring-primary border-slate-300 rounded"
               />
               <div>
-                <span className="text-slate-800 text-xs font-bold uppercase tracking-wider block">Artisan Gallery</span>
+                <span className="text-slate-950 dark:text-white text-xs font-bold uppercase tracking-wider block">Artisan Gallery</span>
                 <span className="text-[9px] text-slate-400">Weaving gallery showcase</span>
               </div>
             </label>
@@ -322,7 +322,7 @@ export default async function AdminSettingsPage() {
         {/* Hero Section Banner CMS */}
         <div className="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
           <div className="p-6 border-b border-slate-100">
-            <h3 className="font-serif text-lg text-slate-800 font-bold">Hero Slide Content</h3>
+            <h3 className="font-serif text-lg text-slate-950 dark:text-white font-bold">Hero Slide Content</h3>
             <p className="text-slate-400 text-xs mt-1">Modify titles and text blocks displayed on the prime screen hero background.</p>
           </div>
           <div className="p-6 space-y-6">
@@ -333,7 +333,7 @@ export default async function AdminSettingsPage() {
                   type="text" 
                   name="heroTitle"
                   defaultValue={settings.heroTitle}
-                  className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+                  className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
                   required
                 />
               </div>
@@ -343,7 +343,7 @@ export default async function AdminSettingsPage() {
                   type="text" 
                   name="heroTitleHighlight"
                   defaultValue={settings.heroTitleHighlight}
-                  className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+                  className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
                   required
                 />
               </div>
@@ -356,7 +356,7 @@ export default async function AdminSettingsPage() {
                   type="text" 
                   name="heroSubtitle"
                   defaultValue={settings.heroSubtitle}
-                  className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+                  className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
                   required
                 />
               </div>
@@ -366,7 +366,7 @@ export default async function AdminSettingsPage() {
                   name="heroDescription"
                   rows={2}
                   defaultValue={settings.heroDescription}
-                  className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary resize-none"
+                  className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary resize-none"
                   required
                 />
               </div>
@@ -379,7 +379,7 @@ export default async function AdminSettingsPage() {
                 name="heroImage"
                 defaultValue={settings.heroImage || "/hero-saree.png"}
                 placeholder="e.g. /hero-saree.png"
-                className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+                className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
                 required
               />
               <span className="text-slate-400 text-[10px] mt-1 block">Default local asset path is `/hero-saree.png`</span>
@@ -390,7 +390,7 @@ export default async function AdminSettingsPage() {
         {/* Social Presence Settings */}
         <div className="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
           <div className="p-6 border-b border-slate-100">
-            <h3 className="font-serif text-lg text-slate-800 font-bold">Social Accounts & Footer</h3>
+            <h3 className="font-serif text-lg text-slate-950 dark:text-white font-bold">Social Accounts & Footer</h3>
             <p className="text-slate-400 text-xs mt-1">Configure active social accounts links and copy lines reflecting in the page footer.</p>
           </div>
           <div className="p-6 space-y-6">
@@ -401,7 +401,7 @@ export default async function AdminSettingsPage() {
                   type="url" 
                   name="instagram"
                   defaultValue={settings.instagram}
-                  className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+                  className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
                 />
               </div>
               <div>
@@ -410,7 +410,7 @@ export default async function AdminSettingsPage() {
                   type="url" 
                   name="facebook"
                   defaultValue={settings.facebook}
-                  className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+                  className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
                 />
               </div>
               <div>
@@ -419,7 +419,7 @@ export default async function AdminSettingsPage() {
                   type="url" 
                   name="pinterest"
                   defaultValue={settings.pinterest}
-                  className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+                  className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
                 />
               </div>
               <div>
@@ -428,7 +428,7 @@ export default async function AdminSettingsPage() {
                   type="url" 
                   name="youtube"
                   defaultValue={settings.youtube || "https://youtube.com/@placeholder"}
-                  className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+                  className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
                 />
               </div>
               <div>
@@ -437,7 +437,7 @@ export default async function AdminSettingsPage() {
                   type="url" 
                   name="twitter"
                   defaultValue={settings.twitter || "https://x.com/placeholder"}
-                  className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+                  className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
                 />
               </div>
             </div>
@@ -448,7 +448,7 @@ export default async function AdminSettingsPage() {
                 type="text" 
                 name="copyrightText"
                 defaultValue={settings.copyrightText}
-                className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+                className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
                 required
               />
             </div>
@@ -473,7 +473,7 @@ export default async function AdminSettingsPage() {
           <div className="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
             <div className="p-6 border-b border-slate-100 flex justify-between items-center bg-slate-50/50">
               <div>
-                <h3 className="font-serif text-lg text-slate-800 font-bold">Resellers Corner Content Editor</h3>
+                <h3 className="font-serif text-lg text-slate-950 dark:text-white font-bold">Resellers Corner Content Editor</h3>
                 <p className="text-slate-400 text-xs mt-0.5">Edit texts, call-to-actions, and wholesaler benefits for the reseller block.</p>
               </div>
               <button 
@@ -491,7 +491,7 @@ export default async function AdminSettingsPage() {
                     type="text" 
                     name="resellerTitle"
                     defaultValue={resellers.title || "Become a"}
-                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
                     required
                   />
                 </div>
@@ -501,7 +501,7 @@ export default async function AdminSettingsPage() {
                     type="text" 
                     name="resellerTitleHighlight"
                     defaultValue={resellers.titleHighlight || "Reseller Partner"}
-                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
                     required
                   />
                 </div>
@@ -511,7 +511,7 @@ export default async function AdminSettingsPage() {
                     type="text" 
                     name="resellerSubtitle"
                     defaultValue={resellers.subtitle || "Bulk & Wholesale"}
-                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
                     required
                   />
                 </div>
@@ -523,7 +523,7 @@ export default async function AdminSettingsPage() {
                   name="resellerDescription"
                   rows={2}
                   defaultValue={resellers.description}
-                  className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary resize-none"
+                  className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary resize-none"
                   required
                 />
               </div>
@@ -611,7 +611,7 @@ export default async function AdminSettingsPage() {
                     type="text" 
                     name="resellerCtaText"
                     defaultValue={resellers.ctaText || "Enquire on WhatsApp"}
-                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
                     required
                   />
                 </div>
@@ -621,7 +621,7 @@ export default async function AdminSettingsPage() {
                     type="text" 
                     name="resellerCtaNote"
                     defaultValue={resellers.ctaNote || "Minimum order: 10 sarees. Custom branding available."}
-                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-800 text-sm outline-none focus:border-primary"
+                    className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-slate-950 dark:text-white text-sm outline-none focus:border-primary"
                   />
                 </div>
               </div>

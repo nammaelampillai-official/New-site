@@ -73,7 +73,7 @@ export default function CartDrawer() {
           </div>
           <button 
             onClick={() => setIsCartOpen(false)}
-            className="p-1.5 hover:bg-neutral-100 dark:hover:bg-white/5 rounded-full text-neutral-400 hover:text-neutral-800 dark:hover:text-white transition-colors"
+            className="p-1.5 hover:bg-neutral-100 dark:hover:bg-white/5 rounded-full text-neutral-400 hover:text-slate-950 dark:text-white dark:hover:text-white transition-colors"
           >
             <X className="w-5 h-5" />
           </button>
@@ -86,8 +86,8 @@ export default function CartDrawer() {
               <div className="w-16 h-16 rounded-full bg-slate-50 dark:bg-neutral-900 flex items-center justify-center border border-dashed border-neutral-200 dark:border-white/10">
                 <ShoppingBag className="w-8 h-8 text-neutral-300" />
               </div>
-              <h3 className="font-serif text-lg text-neutral-700 dark:text-gray-300 font-semibold">Your Cart is Empty</h3>
-              <p className="text-xs text-neutral-500 dark:text-gray-400 max-w-xs leading-relaxed">
+              <h3 className="font-serif text-lg text-neutral-700 dark:text-slate-100 font-semibold">Your Cart is Empty</h3>
+              <p className="text-xs text-slate-950 dark:text-white dark:text-slate-200 dark:text-slate-200 max-w-xs leading-relaxed">
                 Explore our rich traditional handlooms and add some masterpiece sarees to your personal registry!
               </p>
               <button 
@@ -114,7 +114,7 @@ export default function CartDrawer() {
                 <div className="flex-1 flex flex-col justify-between py-0.5">
                   <div>
                     <span className="text-[9px] text-primary tracking-widest uppercase font-bold">{item.category}</span>
-                    <h4 className="text-xs font-bold text-neutral-800 dark:text-gray-200 line-clamp-1 leading-snug group-hover:text-primary transition-colors">
+                    <h4 className="text-xs font-bold text-slate-950 dark:text-white dark:text-gray-200 line-clamp-1 leading-snug group-hover:text-primary transition-colors">
                       {item.name}
                     </h4>
                     <span className="text-xs font-bold text-neutral-900 dark:text-white mt-1 block">
@@ -127,16 +127,16 @@ export default function CartDrawer() {
                     <div className="flex items-center border border-neutral-200 dark:border-white/10 rounded-sm bg-white dark:bg-black">
                       <button 
                         onClick={() => updateQuantity(item.id, item.quantity - 1)}
-                        className="p-1 hover:bg-neutral-50 dark:hover:bg-white/5 text-neutral-500 dark:text-gray-400"
+                        className="p-1 hover:bg-neutral-50 dark:hover:bg-white/5 text-slate-950 dark:text-white dark:text-slate-200 dark:text-slate-200"
                       >
                         <Minus className="w-3.5 h-3.5" />
                       </button>
-                      <span className="px-2.5 text-xs font-bold text-neutral-800 dark:text-gray-200">
+                      <span className="px-2.5 text-xs font-bold text-slate-950 dark:text-white dark:text-gray-200">
                         {item.quantity}
                       </span>
                       <button 
                         onClick={() => updateQuantity(item.id, item.quantity + 1)}
-                        className="p-1 hover:bg-neutral-50 dark:hover:bg-white/5 text-neutral-500 dark:text-gray-400"
+                        className="p-1 hover:bg-neutral-50 dark:hover:bg-white/5 text-slate-950 dark:text-white dark:text-slate-200 dark:text-slate-200"
                       >
                         <Plus className="w-3.5 h-3.5" />
                       </button>
@@ -162,12 +162,12 @@ export default function CartDrawer() {
           <footer className="p-6 border-t border-neutral-100 dark:border-white/10 bg-neutral-50/50 dark:bg-neutral-950 space-y-4">
             
             {/* Calculation */}
-            <div className="flex justify-between items-center text-sm font-semibold text-neutral-800 dark:text-gray-200">
+            <div className="flex justify-between items-center text-sm font-semibold text-slate-950 dark:text-white dark:text-gray-200">
               <span className="font-serif">Subtotal:</span>
               <span className="text-lg font-bold text-neutral-950 dark:text-white">{formattedSubtotal}</span>
             </div>
             
-            <p className="text-[10px] text-neutral-500 dark:text-gray-400 leading-relaxed font-sans">
+            <p className="text-[10px] text-slate-950 dark:text-white dark:text-slate-200 dark:text-slate-200 leading-relaxed font-sans">
               * Delivery fees and local conversion rates are automatically calculated securely during checkouts.
             </p>
 

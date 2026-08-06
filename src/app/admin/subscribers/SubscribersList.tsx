@@ -52,8 +52,8 @@ export default function SubscribersList({ initialSubscribers }: { initialSubscri
       {/* Header */}
       <div className="flex items-center justify-between">
         <div>
-          <h1 className="font-serif text-3xl text-slate-800 font-bold">Newsletter Subscribers</h1>
-          <p className="text-slate-500 text-sm mt-1">
+          <h1 className="font-serif text-3xl text-slate-950 dark:text-white font-bold">Newsletter Subscribers</h1>
+          <p className="text-slate-950 dark:text-white dark:text-slate-200 text-sm mt-1">
             View and manage active email accounts signed up through the website newsletter block.
           </p>
         </div>
@@ -80,7 +80,7 @@ export default function SubscribersList({ initialSubscribers }: { initialSubscri
             placeholder="Search email subscribers..."
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
-            className="w-full bg-slate-50 border border-slate-200 rounded-lg pl-10 pr-4 py-2 text-slate-800 text-sm outline-none focus:border-primary transition-all"
+            className="w-full bg-slate-50 border border-slate-200 rounded-lg pl-10 pr-4 py-2 text-slate-950 dark:text-white text-sm outline-none focus:border-primary transition-all"
           />
         </div>
         <div className="text-xs font-bold text-slate-400 uppercase tracking-widest shrink-0">
@@ -110,11 +110,11 @@ export default function SubscribersList({ initialSubscribers }: { initialSubscri
               filteredSubscribers.map((s, idx) => (
                 <tr key={s.id} className="hover:bg-slate-50/50 transition-colors">
                   <td className="p-4 pl-6 text-slate-400 text-xs font-mono">#{idx + 1}</td>
-                  <td className="p-4 font-semibold text-slate-800 flex items-center gap-2">
+                  <td className="p-4 font-semibold text-slate-950 dark:text-white flex items-center gap-2">
                     <Mail className="w-4 h-4 text-slate-450" />
                     <span>{s.email}</span>
                   </td>
-                  <td className="p-4 text-xs text-slate-500">
+                  <td className="p-4 text-xs text-slate-950 dark:text-white dark:text-slate-200">
                     {new Date(s.createdAt).toLocaleString("en-IN", { timeZone: "Asia/Kolkata" })} IST
                   </td>
                   <td className="p-4 pr-6 text-right">

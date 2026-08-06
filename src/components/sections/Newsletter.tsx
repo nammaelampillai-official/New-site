@@ -43,7 +43,7 @@ export default function Newsletter() {
       
       <div className="max-w-4xl mx-auto px-6 text-center relative z-10">
         <h2 className="font-serif text-3xl md:text-5xl text-foreground dark:text-white mb-6 font-semibold">Join Our Inner Circle</h2>
-        <p className="font-sans text-neutral-600 dark:text-gray-400 mb-10 text-sm md:text-base max-w-xl mx-auto">
+        <p className="font-sans text-slate-900 dark:text-slate-100 dark:text-slate-200 mb-10 text-sm md:text-base max-w-xl mx-auto">
           Subscribe to our newsletter to receive early access to new collections, exclusive private viewings, and stories from the looms of Elampillai.
         </p>
         
@@ -58,7 +58,7 @@ export default function Newsletter() {
               placeholder="Enter your email address" 
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              className="flex-1 bg-white dark:bg-black/50 border border-black/10 dark:border-white/20 text-neutral-900 dark:text-white px-6 py-4 font-sans text-sm outline-none focus:border-primary transition-all placeholder:text-neutral-400 dark:placeholder:text-gray-600 rounded-sm shadow-sm"
+              className="flex-1 bg-white dark:bg-black/50 border border-black/10 dark:border-white/20 text-neutral-900 dark:text-white px-6 py-4 font-sans text-sm outline-none focus:border-primary transition-all placeholder:text-neutral-400 dark:placeholder:text-slate-900 dark:text-slate-100 rounded-sm shadow-sm"
               required
               disabled={loading}
             />

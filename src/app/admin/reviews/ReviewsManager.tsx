@@ -74,8 +74,8 @@ export default function ReviewsManager({ initialReviews }: { initialReviews: Rev
       {/* Header */}
       <div className="flex items-center justify-between">
         <div>
-          <h1 className="font-serif text-3xl text-slate-800 font-bold">Customer Reviews</h1>
-          <p className="text-slate-500 text-sm mt-1">Manage testimonials displayed in the "Words of Grace" section.</p>
+          <h1 className="font-serif text-3xl text-slate-950 dark:text-white font-bold">Customer Reviews</h1>
+          <p className="text-slate-950 dark:text-white dark:text-slate-200 text-sm mt-1">Manage testimonials displayed in the "Words of Grace" section.</p>
         </div>
         <button onClick={openNew} className="flex items-center gap-2 px-5 py-2.5 bg-primary text-black font-bold text-xs uppercase tracking-widest rounded-sm shadow hover:bg-primary-dark transition-all">
           <Plus className="w-4 h-4" /> Add Review
@@ -93,26 +93,26 @@ export default function ReviewsManager({ initialReviews }: { initialReviews: Rev
         <div className="fixed inset-0 bg-black/50 z-50 flex items-center justify-center p-4">
           <div className="bg-white rounded-xl shadow-2xl w-full max-w-lg p-6 space-y-4">
             <div className="flex items-center justify-between">
-              <h3 className="font-serif text-xl font-bold text-slate-800">{editing ? "Edit Review" : "New Review"}</h3>
-              <button onClick={() => setShowForm(false)}><X className="w-5 h-5 text-slate-400 hover:text-slate-600" /></button>
+              <h3 className="font-serif text-xl font-bold text-slate-950 dark:text-white">{editing ? "Edit Review" : "New Review"}</h3>
+              <button onClick={() => setShowForm(false)}><X className="w-5 h-5 text-slate-400 hover:text-slate-900 dark:text-slate-100" /></button>
             </div>
 
             <div className="grid grid-cols-2 gap-4">
               <div>
-                <label className="block text-xs font-bold text-slate-600 uppercase tracking-wider mb-1">Customer Name *</label>
+                <label className="block text-xs font-bold text-slate-900 dark:text-slate-100 uppercase tracking-wider mb-1">Customer Name *</label>
                 <input value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })}
-                  className="w-full bg-slate-50 border border-slate-200 rounded px-3 py-2 text-sm text-slate-800 outline-none focus:border-primary" />
+                  className="w-full bg-slate-50 border border-slate-200 rounded px-3 py-2 text-sm text-slate-950 dark:text-white outline-none focus:border-primary" />
               </div>
               <div>
-                <label className="block text-xs font-bold text-slate-600 uppercase tracking-wider mb-1">Location</label>
+                <label className="block text-xs font-bold text-slate-900 dark:text-slate-100 uppercase tracking-wider mb-1">Location</label>
                 <input value={form.location} onChange={(e) => setForm({ ...form, location: e.target.value })}
                   placeholder="e.g. Chennai"
-                  className="w-full bg-slate-50 border border-slate-200 rounded px-3 py-2 text-sm text-slate-800 outline-none focus:border-primary" />
+                  className="w-full bg-slate-50 border border-slate-200 rounded px-3 py-2 text-sm text-slate-950 dark:text-white outline-none focus:border-primary" />
               </div>
             </div>
 
             <div>
-              <label className="block text-xs font-bold text-slate-600 uppercase tracking-wider mb-1">Rating</label>
+              <label className="block text-xs font-bold text-slate-900 dark:text-slate-100 uppercase tracking-wider mb-1">Rating</label>
               <div className="flex gap-2">
                 {[1, 2, 3, 4, 5].map((s) => (
                   <button key={s} type="button" onClick={() => setForm({ ...form, rating: s })}>
@@ -123,10 +123,10 @@ export default function ReviewsManager({ initialReviews }: { initialReviews: Rev
             </div>
 
             <div>
-              <label className="block text-xs font-bold text-slate-600 uppercase tracking-wider mb-1">Review Text *</label>
+              <label className="block text-xs font-bold text-slate-900 dark:text-slate-100 uppercase tracking-wider mb-1">Review Text *</label>
               <textarea value={form.text} onChange={(e) => setForm({ ...form, text: e.target.value })}
                 rows={4} placeholder="Customer's testimonial..."
-                className="w-full bg-slate-50 border border-slate-200 rounded px-3 py-2 text-sm text-slate-800 outline-none focus:border-primary resize-none" />
+                className="w-full bg-slate-50 border border-slate-200 rounded px-3 py-2 text-sm text-slate-950 dark:text-white outline-none focus:border-primary resize-none" />
             </div>
 
             <div className="flex gap-3 pt-2">
@@ -135,7 +135,7 @@ export default function ReviewsManager({ initialReviews }: { initialReviews: Rev
                 {isPending ? "Saving..." : "Save Review"}
               </button>
               <button onClick={() => setShowForm(false)}
-                className="px-5 py-3 border border-slate-200 text-slate-600 text-xs font-bold uppercase tracking-widest rounded hover:bg-slate-50 transition-colors">
+                className="px-5 py-3 border border-slate-200 text-slate-900 dark:text-slate-100 text-xs font-bold uppercase tracking-widest rounded hover:bg-slate-50 transition-colors">
                 Cancel
               </button>
             </div>
@@ -161,14 +161,14 @@ export default function ReviewsManager({ initialReviews }: { initialReviews: Rev
                   <Star key={j} className="w-3.5 h-3.5 text-slate-200" />
                 ))}
               </div>
-              <p className="text-slate-600 text-sm italic leading-relaxed mb-4 line-clamp-3">"{review.text}"</p>
+              <p className="text-slate-900 dark:text-slate-100 text-sm italic leading-relaxed mb-4 line-clamp-3">"{review.text}"</p>
               <div className="flex items-end justify-between">
                 <div>
-                  <p className="font-serif text-slate-800 font-semibold">{review.name}</p>
+                  <p className="font-serif text-slate-950 dark:text-white font-semibold">{review.name}</p>
                   <p className="text-xs text-slate-400 uppercase tracking-widest font-bold">{review.location}</p>
                 </div>
                 <div className="flex gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
-                  <button onClick={() => openEdit(review)} className="p-2 rounded hover:bg-slate-100 text-slate-500 hover:text-slate-800 transition-colors">
+                  <button onClick={() => openEdit(review)} className="p-2 rounded hover:bg-slate-100 text-slate-950 dark:text-white dark:text-slate-200 hover:text-slate-950 dark:text-white transition-colors">
                     <Pencil className="w-4 h-4" />
                   </button>
                   <button onClick={() => handleDelete(review.id)} className="p-2 rounded hover:bg-red-50 text-slate-400 hover:text-red-600 transition-colors">

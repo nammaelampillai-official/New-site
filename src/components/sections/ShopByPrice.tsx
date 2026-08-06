@@ -14,7 +14,7 @@ export default function ShopByPrice() {
         <div className="text-center mb-16">
           <h2 className="font-serif text-4xl md:text-5xl text-foreground dark:text-white mb-2 font-semibold">Shop By Range</h2>
           <div className="w-16 h-0.5 bg-primary mx-auto mb-4"></div>
-          <p className="font-sans text-neutral-600 dark:text-gray-400">Find the perfect masterpiece within your budget.</p>
+          <p className="font-sans text-slate-900 dark:text-slate-100 dark:text-slate-200">Find the perfect masterpiece within your budget.</p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
