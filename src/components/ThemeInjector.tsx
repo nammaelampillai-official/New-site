@@ -8,6 +8,8 @@ interface ThemeCustomization {
   primaryDarkColor?: string;
   lightBgColor?: string;
   darkBgColor?: string;
+  textColor?: string;
+  darkTextColor?: string;
   customPageColors?: Record<string, { primary?: string; bg?: string }>;
 }
 
