@@ -39,6 +39,7 @@ export interface Database {
       orderEmailSubject?: string;
       statusEmailSubject?: string;
       enquiryEmailSubject?: string;
+      emailLogoUrl?: string;
     };
     themeCustomization?: {
       primaryColor?: string;
